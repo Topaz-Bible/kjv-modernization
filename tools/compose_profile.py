@@ -101,6 +101,22 @@ def split_rules():
              'match': {'text': r['joined']}, 'replace': {'text': r['split']}} for r in rows]
 
 
+def hyphen_rules():
+    """Compound names the package prints with an en dash ("Beth–horon"): today a
+    hyphen joins them ("Beth-horon", as the BSB has it). EJ 2026-11-30."""
+    kjv = zipfile.ZipFile(PKG / 'eng.bible.kjv.zip')
+    words = set()
+    for b in json.loads(kjv.read('manifest.json'))['books']:
+        for c in json.loads(kjv.read(f"{b['book_id']}.json"))['chapters']:
+            for v in c['verses']:
+                words.update(t['t'] for t in v['tokens'] if re.search(r'\w–\w', t['t']))
+    out = {}
+    for w in sorted(words):
+        out.setdefault(w.lower(), w)
+    return [{'id': f"hyphen-{k}", 'enabled': True, 'category': 'hyphen',
+             'match': {'text': w}, 'replace': {'text': w.replace('–', '-')}} for k, w in sorted(out.items())]
+
+
 def join_edits(quotes):
     """Word pairs written as one word today ("to day" → "today"), set close up in the KJVo.
 
@@ -216,7 +232,7 @@ def main():
     edits += term_edits(shipped)
     edits += join_edits(quotes)
     m['token_edits'] = edits
-    m['rules'] = [r for r in m['rules'] if r.get('category') != 'split'] + split_rules()
+    m['rules'] = [r for r in m['rules'] if r.get('category') not in ('split', 'hyphen')] + split_rules() + hyphen_rules()
     m['quote_regions'] = dict(quotes)
     out = json.dumps(m, indent=2, ensure_ascii=False) + '\n'
     MOD.write_text(out)
