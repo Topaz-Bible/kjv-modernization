@@ -122,8 +122,11 @@ def join_edits(quotes):
             for v in c['verses']:
                 T = v['tokens']
                 breaks = {m['position'] for m in v.get('markers', []) if m['type'] != 'heading'}
-                for a, t in zip(T, T[1:]):
+                for i, (a, t) in enumerate(zip(T, T[1:])):
                     if (a['t'].lower(), t['t']) not in pairs or a.get('a') or t.get('b') or t['n'] in breaks:
+                        continue
+                    # "from day to day", "night to night": a span, not "today".
+                    if i and T[i - 1]['t'].lower() == t['t'].lower():
                         continue
                     loc = lambda x: f"{c['chapter']:03}.{v['verse']:03}:{x['n']:03}"
                     if loc(a) in ends[bk] or loc(t) in starts[bk]:
