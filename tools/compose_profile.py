@@ -61,7 +61,9 @@ def that_edits():
             for v in c['verses']:
                 T, kv = v['tokens'], KP.get(f"{c['chapter']}:{v['verse']}", {})
                 for i in range(1, len(T)):
+                    # "That which…" opens the saying with a relative clause: it keeps its capital (2 Kgs 19:20).
                     if (T[i]['t'] == 'That' and re.search(r'[,:;]\s*$', T[i - 1].get('a') or '')
+                            and not (i + 1 < len(T) and T[i + 1]['t'] in ('which', 'whom', 'whose'))
                             and strongs(kv.get(T[i].get('k'), [None, None])[1]) in SAYING_THAT):
                         out.append(edit(b['book_id'], c['chapter'], v['verse'], T[i]['n'], 'That', 'that', 'case'))
     return out
