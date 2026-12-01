@@ -1,21 +1,21 @@
 # Every word the modernized KJV changes
 
-The Topaz Bible's “Modern overlay” option changes **42,190** of the KJV's **931,520** words (about 4.5%). It uses 1,236 word rules and 108 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
+The Topaz Bible's “Modern overlay” option changes **42,414** of the KJV's **931,489** words (about 4.6%). It uses 1,548 word rules and 145 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
 
-Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.482.2.
+Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.586.3.
 
 ## At a glance
 
 | Kind of change | Rules | Words changed |
 |---|---:|---:|
-| Pronouns (thou, thee, ye, thy, thine, mine) | 8 | 22,406 |
+| Pronouns (thou, thee, ye, thy, thine, mine) | 9 | 22,406 |
 | Helping verbs and irregular forms (hath, doth, art, shalt…) | 16 | 8,770 |
-| Third-person “-eth” verbs (believeth → believes) | 687 | 5,759 |
-| Second-person “-est” verbs (thou knowest → you know) | 340 | 1,469 |
-| Old past tenses (spake → spoke, bare → bore) | 82 | 1,305 |
-| Old spellings (shew → show) | 96 | 1,914 |
+| Third-person “-eth” verbs (believeth → believes) | 693 | 5,759 |
+| Second-person “-est” verbs (thou knowest → you know) | 352 | 1,483 |
+| Old past tenses (spake → spoke, bare → bore) | 337 | 1,305 |
+| Old spellings (shew → show) | 134 | 2,087 |
 | Here, there and where (hither → here, from thence → from there) | 7 | 474 |
-| Single-verse exceptions | 108 | 93 changed, the rest kept as written |
+| Single-verse exceptions | 145 | 130 changed, the rest kept as written |
 
 ## Pronouns (thou, thee, ye, thy, thine, mine)
 
@@ -27,10 +27,11 @@ The singular “thou/thee/thy/thine” and the plural “ye” all become “you
 | thy | your |  | 5,351 |
 | thee | you |  | 4,363 |
 | ye | you |  | 4,279 |
-| thine | your |  | 1,047 |
+| thine | your |  | 1,035 |
 | mine | my | before one of 89 listed words | 641 |
 | thyself | yourself |  | 277 |
 | thine | yours | when followed by punctuation | 39 |
+| thine | yours | before one of 11 listed words | 12 |
 
 ## Helping verbs and irregular forms (hath, doth, art, shalt…)
 
@@ -143,6 +144,261 @@ Past tenses that English later regularized. “Bare” becomes “bore” everyw
 | threshingplace | threshing place |  | 1 |
 | wellfavoured | well-favoured |  | 1 |
 | winterhouse | winter house |  | 1 |
+| Abed–nego | Abed-nego |  | 0 |
+| Abel–beth–maachah | Abel-beth-maachah |  | 0 |
+| Abel–maim | Abel-maim |  | 0 |
+| Abel–meholah | Abel-meholah |  | 0 |
+| Abel–mizraim | Abel-mizraim |  | 0 |
+| Abel–shittim | Abel-shittim |  | 0 |
+| Abi–albon | Abi-albon |  | 0 |
+| Abi–ezer | Abi-ezer |  | 0 |
+| Abi–ezrite | Abi-ezrite |  | 0 |
+| Abi–ezrites | Abi-ezrites |  | 0 |
+| Adoni–bezek | Adoni-bezek |  | 0 |
+| Adoni–zedek | Adoni-zedek |  | 0 |
+| Allon–bachuth | Allon-bachuth |  | 0 |
+| Almon–diblathaim | Almon-diblathaim |  | 0 |
+| Al–taschith | Al-taschith |  | 0 |
+| Aram–naharaim | Aram-naharaim |  | 0 |
+| Aram–zobah | Aram-zobah |  | 0 |
+| Ashdoth–pisgah | Ashdoth-pisgah |  | 0 |
+| Ataroth–adar | Ataroth-adar |  | 0 |
+| Ataroth–addar | Ataroth-addar |  | 0 |
+| Aznoth–tabor | Aznoth-tabor |  | 0 |
+| Baalath–beer | Baalath-beer |  | 0 |
+| Baal–berith | Baal-berith |  | 0 |
+| Baal–gad | Baal-gad |  | 0 |
+| Baal–hamon | Baal-hamon |  | 0 |
+| Baal–hanan | Baal-hanan |  | 0 |
+| Baal–hazor | Baal-hazor |  | 0 |
+| Baal–hermon | Baal-hermon |  | 0 |
+| Baal–meon | Baal-meon |  | 0 |
+| Baal–peor | Baal-peor |  | 0 |
+| Baal–perazim | Baal-perazim |  | 0 |
+| Baal–shalisha | Baal-shalisha |  | 0 |
+| Baal–tamar | Baal-tamar |  | 0 |
+| Baal–zebub | Baal-zebub |  | 0 |
+| Baal–zephon | Baal-zephon |  | 0 |
+| Bamoth–baal | Bamoth-baal |  | 0 |
+| Bar–jesus | Bar-jesus |  | 0 |
+| Bar–jona | Bar-jona |  | 0 |
+| Bashan–havoth–jair | Bashan-havoth-jair |  | 0 |
+| Bath–rabbim | Bath-rabbim |  | 0 |
+| Bath–sheba | Bath-sheba |  | 0 |
+| Bath–shua | Bath-shua |  | 0 |
+| Beer–elim | Beer-elim |  | 0 |
+| Beer–lahai–roi | Beer-lahai-roi |  | 0 |
+| Beer–sheba | Beer-sheba |  | 0 |
+| Beesh–terah | Beesh-terah |  | 0 |
+| Bene–berak | Bene-berak |  | 0 |
+| Bene–jaakan | Bene-jaakan |  | 0 |
+| Ben–ammi | Ben-ammi |  | 0 |
+| Ben–hadad | Ben-hadad |  | 0 |
+| Ben–hail | Ben-hail |  | 0 |
+| Ben–hanan | Ben-hanan |  | 0 |
+| Ben–oni | Ben-oni |  | 0 |
+| Berodach–baladan | Berodach-baladan |  | 0 |
+| Beth–anath | Beth-anath |  | 0 |
+| Beth–anoth | Beth-anoth |  | 0 |
+| Beth–arabah | Beth-arabah |  | 0 |
+| Beth–aram | Beth-aram |  | 0 |
+| Beth–arbel | Beth-arbel |  | 0 |
+| Beth–aven | Beth-aven |  | 0 |
+| Beth–baal–meon | Beth-baal-meon |  | 0 |
+| Beth–barah | Beth-barah |  | 0 |
+| Beth–birei | Beth-birei |  | 0 |
+| Beth–car | Beth-car |  | 0 |
+| Beth–dagon | Beth-dagon |  | 0 |
+| Beth–diblathaim | Beth-diblathaim |  | 0 |
+| Beth–el | Beth-el |  | 0 |
+| Beth–elite | Beth-elite |  | 0 |
+| Beth–emek | Beth-emek |  | 0 |
+| Beth–ezel | Beth-ezel |  | 0 |
+| Beth–gader | Beth-gader |  | 0 |
+| Beth–gamul | Beth-gamul |  | 0 |
+| Beth–haccerem | Beth-haccerem |  | 0 |
+| Beth–haran | Beth-haran |  | 0 |
+| Beth–hogla | Beth-hogla |  | 0 |
+| Beth–hoglah | Beth-hoglah |  | 0 |
+| Beth–horon | Beth-horon |  | 0 |
+| Beth–jeshimoth | Beth-jeshimoth |  | 0 |
+| Beth–jesimoth | Beth-jesimoth |  | 0 |
+| Beth–lebaoth | Beth-lebaoth |  | 0 |
+| Beth–lehem | Beth-lehem |  | 0 |
+| Beth–lehemite | Beth-lehemite |  | 0 |
+| Beth–lehem–judah | Beth-lehem-judah |  | 0 |
+| Beth–maachah | Beth-maachah |  | 0 |
+| Beth–marcaboth | Beth-marcaboth |  | 0 |
+| Beth–meon | Beth-meon |  | 0 |
+| Beth–nimrah | Beth-nimrah |  | 0 |
+| Beth–palet | Beth-palet |  | 0 |
+| Beth–pazzez | Beth-pazzez |  | 0 |
+| Beth–peor | Beth-peor |  | 0 |
+| Beth–phelet | Beth-phelet |  | 0 |
+| Beth–rapha | Beth-rapha |  | 0 |
+| Beth–rehob | Beth-rehob |  | 0 |
+| Beth–shan | Beth-shan |  | 0 |
+| Beth–shean | Beth-shean |  | 0 |
+| Beth–shemesh | Beth-shemesh |  | 0 |
+| Beth–shemite | Beth-shemite |  | 0 |
+| Beth–shittah | Beth-shittah |  | 0 |
+| Beth–tappuah | Beth-tappuah |  | 0 |
+| Beth–zur | Beth-zur |  | 0 |
+| Caleb–ephratah | Caleb-ephratah |  | 0 |
+| Chephar–haammonai | Chephar-haammonai |  | 0 |
+| Chisloth–tabor | Chisloth-tabor |  | 0 |
+| Chor–ashan | Chor-ashan |  | 0 |
+| Chushan–rishathaim | Chushan-rishathaim |  | 0 |
+| Col–hozeh | Col-hozeh |  | 0 |
+| Dan–jaan | Dan-jaan |  | 0 |
+| Dibon–gad | Dibon-gad |  | 0 |
+| Ebed–melech | Ebed-melech |  | 0 |
+| Eben–ezer | Eben-ezer |  | 0 |
+| Elon–beth–hanan | Elon-beth-hanan |  | 0 |
+| El–beth–el | El-beth-el |  | 0 |
+| El–elohe–Israel | El-elohe-Israel |  | 0 |
+| El–paran | El-paran |  | 0 |
+| En–dor | En-dor |  | 0 |
+| En–eglaim | En-eglaim |  | 0 |
+| En–gannim | En-gannim |  | 0 |
+| En–gedi | En-gedi |  | 0 |
+| En–haddah | En-haddah |  | 0 |
+| En–hakkore | En-hakkore |  | 0 |
+| En–hazor | En-hazor |  | 0 |
+| En–mishpat | En-mishpat |  | 0 |
+| En–rimmon | En-rimmon |  | 0 |
+| En–rogel | En-rogel |  | 0 |
+| En–shemesh | En-shemesh |  | 0 |
+| En–tappuah | En-tappuah |  | 0 |
+| Ephes–dammim | Ephes-dammim |  | 0 |
+| Esar–haddon | Esar-haddon |  | 0 |
+| Esh–baal | Esh-baal |  | 0 |
+| Evil–merodach | Evil-merodach |  | 0 |
+| Ezion–gaber | Ezion-gaber |  | 0 |
+| Ezion–geber | Ezion-geber |  | 0 |
+| Gath–hepher | Gath-hepher |  | 0 |
+| Gath–rimmon | Gath-rimmon |  | 0 |
+| Gittah–hepher | Gittah-hepher |  | 0 |
+| Gur–baal | Gur-baal |  | 0 |
+| Hamath–zobah | Hamath-zobah |  | 0 |
+| Hammoth–dor | Hammoth-dor |  | 0 |
+| Hamon–gog | Hamon-gog |  | 0 |
+| Havoth–jair | Havoth-jair |  | 0 |
+| Hazar–addar | Hazar-addar |  | 0 |
+| Hazar–enan | Hazar-enan |  | 0 |
+| Hazar–gaddah | Hazar-gaddah |  | 0 |
+| Hazar–hatticon | Hazar-hatticon |  | 0 |
+| Hazar–shual | Hazar-shual |  | 0 |
+| Hazar–susah | Hazar-susah |  | 0 |
+| Hazar–susim | Hazar-susim |  | 0 |
+| Hazazon–tamar | Hazazon-tamar |  | 0 |
+| Hazezon–tamar | Hazezon-tamar |  | 0 |
+| Helkath–hazzurim | Helkath-hazzurim |  | 0 |
+| Hephzi–bah | Hephzi-bah |  | 0 |
+| Hor–hagidgad | Hor-hagidgad |  | 0 |
+| Ije–abarim | Ije-abarim |  | 0 |
+| Ir–nahash | Ir-nahash |  | 0 |
+| Ir–shemesh | Ir-shemesh |  | 0 |
+| Ishbi–benob | Ishbi-benob |  | 0 |
+| Ish–tob | Ish-tob |  | 0 |
+| Ittah–kazin | Ittah-kazin |  | 0 |
+| I–chabod | I-chabod |  | 0 |
+| I–chabod’s | I-chabod’s |  | 0 |
+| JEHOVAH–nissi | JEHOVAH-nissi |  | 0 |
+| Jaare–oregim | Jaare-oregim |  | 0 |
+| Jabesh–gilead | Jabesh-gilead |  | 0 |
+| Jashubi–lehem | Jashubi-lehem |  | 0 |
+| Jegar–sahadutha | Jegar-sahadutha |  | 0 |
+| Jehovah–jireh | Jehovah-jireh |  | 0 |
+| Jehovah–shalom | Jehovah-shalom |  | 0 |
+| Jiphthah–el | Jiphthah-el |  | 0 |
+| Jonath–elem–rechokim | Jonath-elem-rechokim |  | 0 |
+| Jushab–hesed | Jushab-hesed |  | 0 |
+| Kadesh–barnea | Kadesh-barnea |  | 0 |
+| Kedesh–naphtali | Kedesh-naphtali |  | 0 |
+| Keren–happuch | Keren-happuch |  | 0 |
+| Kibroth–hattaavah | Kibroth-hattaavah |  | 0 |
+| Kirjath–arba | Kirjath-arba |  | 0 |
+| Kirjath–arim | Kirjath-arim |  | 0 |
+| Kirjath–baal | Kirjath-baal |  | 0 |
+| Kirjath–huzoth | Kirjath-huzoth |  | 0 |
+| Kirjath–jearim | Kirjath-jearim |  | 0 |
+| Kirjath–sannah | Kirjath-sannah |  | 0 |
+| Kirjath–sepher | Kirjath-sepher |  | 0 |
+| Kir–haresh | Kir-haresh |  | 0 |
+| Kir–heres | Kir-heres |  | 0 |
+| Lahai–roi | Lahai-roi |  | 0 |
+| Lo–ammi | Lo-ammi |  | 0 |
+| Lo–debar | Lo-debar |  | 0 |
+| Lo–ruhamah | Lo-ruhamah |  | 0 |
+| Maaleh–acrabbim | Maaleh-acrabbim |  | 0 |
+| Magor–missabib | Magor-missabib |  | 0 |
+| Mahaneh–dan | Mahaneh-dan |  | 0 |
+| Maher–shalal–hash–baz | Maher-shalal-hash-baz |  | 0 |
+| Malchi–shua | Malchi-shua |  | 0 |
+| Melchi–shua | Melchi-shua |  | 0 |
+| Meribah–Kadesh | Meribah-Kadesh |  | 0 |
+| Merib–baal | Merib-baal |  | 0 |
+| Merodach–baladan | Merodach-baladan |  | 0 |
+| Metheg–ammah | Metheg-ammah |  | 0 |
+| Me–jarkon | Me-jarkon |  | 0 |
+| Migdal–el | Migdal-el |  | 0 |
+| Migdal–gad | Migdal-gad |  | 0 |
+| Misrephoth–maim | Misrephoth-maim |  | 0 |
+| Moresheth–gath | Moresheth-gath |  | 0 |
+| Muth–labben | Muth-labben |  | 0 |
+| Nathan–melech | Nathan-melech |  | 0 |
+| Nebuzar–adan | Nebuzar-adan |  | 0 |
+| Nergal–sharezer | Nergal-sharezer |  | 0 |
+| Obed–edom | Obed-edom |  | 0 |
+| Padan–aram | Padan-aram |  | 0 |
+| Pahath–moab | Pahath-moab |  | 0 |
+| Pas–dammim | Pas-dammim |  | 0 |
+| Perez–uzza | Perez-uzza |  | 0 |
+| Perez–uzzah | Perez-uzzah |  | 0 |
+| Pharaoh–hophra | Pharaoh-hophra |  | 0 |
+| Pharaoh–necho | Pharaoh-necho |  | 0 |
+| Pharaoh–nechoh | Pharaoh-nechoh |  | 0 |
+| Pi–hahiroth | Pi-hahiroth |  | 0 |
+| Poti–pherah | Poti-pherah |  | 0 |
+| Rab–mag | Rab-mag |  | 0 |
+| Rab–saris | Rab-saris |  | 0 |
+| Rab–shakeh | Rab-shakeh |  | 0 |
+| Ramathaim–zophim | Ramathaim-zophim |  | 0 |
+| Ramath–lehi | Ramath-lehi |  | 0 |
+| Ramath–mizpeh | Ramath-mizpeh |  | 0 |
+| Ramoth–gilead | Ramoth-gilead |  | 0 |
+| Regem–melech | Regem-melech |  | 0 |
+| Remmon–methoar | Remmon-methoar |  | 0 |
+| Rimmon–parez | Rimmon-parez |  | 0 |
+| Romamti–ezer | Romamti-ezer |  | 0 |
+| Ru–hamah | Ru-hamah |  | 0 |
+| Samgar–nebo | Samgar-nebo |  | 0 |
+| Sela–hammahlekoth | Sela-hammahlekoth |  | 0 |
+| Shear–jashub | Shear-jashub |  | 0 |
+| Shethar–boznai | Shethar-boznai |  | 0 |
+| Shihor–libnath | Shihor-libnath |  | 0 |
+| Shimron–meron | Shimron-meron |  | 0 |
+| Shoshannim–Eduth | Shoshannim-Eduth |  | 0 |
+| Shushan–eduth | Shushan-eduth |  | 0 |
+| Succoth–benoth | Succoth-benoth |  | 0 |
+| Syria–damascus | Syria-damascus |  | 0 |
+| Syria–maachah | Syria-maachah |  | 0 |
+| Taanath–shiloh | Taanath-shiloh |  | 0 |
+| Tahtim–hodshi | Tahtim-hodshi |  | 0 |
+| Tel–abib | Tel-abib |  | 0 |
+| Tel–haresha | Tel-haresha |  | 0 |
+| Tel–harsa | Tel-harsa |  | 0 |
+| Tel–melah | Tel-melah |  | 0 |
+| Tiglath–pileser | Tiglath-pileser |  | 0 |
+| Tilgath–pilneser | Tilgath-pilneser |  | 0 |
+| Timnath–heres | Timnath-heres |  | 0 |
+| Timnath–serah | Timnath-serah |  | 0 |
+| Tob–adonijah | Tob-adonijah |  | 0 |
+| Tubal–cain | Tubal-cain |  | 0 |
+| Uzzen–sherah | Uzzen-sherah |  | 0 |
+| Zaphnath–paaneah | Zaphnath-paaneah |  | 0 |
+| Zareth–shahar | Zareth-shahar |  | 0 |
 
 ## Old spellings (shew → show)
 
@@ -153,10 +409,12 @@ Same word, modern spelling.
 | an | a | before one of 95 listed words | 767 |
 | shew | show |  | 305 |
 | shewed | showed |  | 180 |
+| divers | diverse |  | 45 |
 | vail | veil |  | 38 |
 | carcase | carcass |  | 35 |
 | brasen | brazen |  | 29 |
 | alway | always |  | 27 |
+| fulness | fullness |  | 27 |
 | betwixt | between |  | 25 |
 | recompence | recompense |  | 25 |
 | sheweth | shows |  | 25 |
@@ -171,10 +429,13 @@ Same word, modern spelling.
 | basons | basins |  | 18 |
 | twain | two |  | 18 |
 | stedfast | steadfast |  | 15 |
+| waxen | waxed |  | 15 |
+| holden | held |  | 13 |
 | stablish | establish |  | 13 |
 | throughly | thoroughly |  | 12 |
 | morter | mortar |  | 11 |
 | stedfastly | steadfastly |  | 11 |
+| baken | baked |  | 9 |
 | hungred | hungered |  | 9 |
 | inclosed | enclosed |  | 8 |
 | plaister | plaster |  | 8 |
@@ -185,45 +446,68 @@ Same word, modern spelling.
 | subtil | subtle |  | 6 |
 | withal | with | before one of 6 listed words | 6 |
 | bason | basin |  | 5 |
+| caterpiller | caterpillar |  | 5 |
 | expences | expenses |  | 5 |
 | graffed | grafted |  | 5 |
 | lothe | loathe |  | 5 |
 | publick | public |  | 5 |
 | stablished | established |  | 5 |
+| traffick | traffic |  | 5 |
+| caterpillers | caterpillars |  | 4 |
 | cieled | ceiled |  | 4 |
 | cummin | cumin |  | 4 |
+| fitches | vetches |  | 4 |
 | grisled | grizzled |  | 4 |
 | spue | spew |  | 4 |
 | subtilly | subtly |  | 4 |
 | unsatiable | insatiable |  | 4 |
+| ensample | example |  | 3 |
+| ensamples | examples |  | 3 |
+| enterprizes | enterprises |  | 3 |
 | lothed | loathed |  | 3 |
 | payed | paid |  | 3 |
+| pilled | peeled |  | 3 |
 | pourtrayed | portrayed |  | 3 |
 | spunge | sponge |  | 3 |
 | asswage | assuage |  | 2 |
 | asswaged | assuaged |  | 2 |
+| aul | awl |  | 2 |
 | chesnut | chestnut |  | 2 |
 | clifts | clefts |  | 2 |
 | cuckow | cuckoo |  | 2 |
+| enterprize | enterprise |  | 2 |
+| fats | vats |  | 2 |
+| governours | governors |  | 2 |
 | havock | havoc |  | 2 |
+| lunatick | lunatic |  | 2 |
 | ospray | osprey |  | 2 |
+| plaistered | plastered |  | 2 |
 | pransings | prancings |  | 2 |
 | publickly | publicly |  | 2 |
+| rase | raze |  | 2 |
 | recompences | recompenses |  | 2 |
 | repayed | repaid |  | 2 |
 | stablisheth | establishes |  | 2 |
 | stedfastness | steadfastness |  | 2 |
+| strakes | streaks |  | 2 |
 | villany | villainy |  | 2 |
+| winefat | wine vat |  | 2 |
 | Maran-atha | Maranatha |  | 1 |
+| bishoprick | bishopric |  | 1 |
 | broided | braided |  | 1 |
 | chapt | chapped |  | 1 |
 | cieling | ceiling |  | 1 |
 | clift | cleft |  | 1 |
 | controul | control |  | 1 |
 | expence | expense |  | 1 |
+| faithfull | faithful |  | 1 |
 | fetcht | fetched |  | 1 |
+| frantick | frantic |  | 1 |
+| garlick | garlic |  | 1 |
 | graff | graft |  | 1 |
 | handywork | handiwork |  | 1 |
+| heretick | heretic |  | 1 |
+| hoised | hoisted |  | 1 |
 | inclose | enclose |  | 1 |
 | inclosing | enclosing |  | 1 |
 | intreaties | entreaties |  | 1 |
@@ -236,13 +520,23 @@ Same word, modern spelling.
 | magick | magic |  | 1 |
 | marishes | marshes |  | 1 |
 | mastick | mastic |  | 1 |
+| minish | diminish |  | 1 |
+| minished | diminished |  | 1 |
 | mixt | mixed |  | 1 |
+| neesings | sneezings |  | 1 |
+| physick | physic |  | 1 |
 | pourtray | portray |  | 1 |
 | pransing | prancing |  | 1 |
+| pressfat | press vat |  | 1 |
+| prised | prized |  | 1 |
 | putrifying | putrefying |  | 1 |
+| rased | razed |  | 1 |
 | ribband | ribbon |  | 1 |
+| sherd | shard |  | 1 |
+| sherds | shards |  | 1 |
 | slipt | slipped |  | 1 |
 | spued | spewed |  | 1 |
+| stoicks | stoics |  | 1 |
 | stript | stripped |  | 1 |
 | sycomores | sycamores |  | 1 |
 | vails | veils |  | 1 |
@@ -271,10 +565,12 @@ The verb ending that went with “thou”. With “thou” becoming “you”, t
 | abodest | abode |  | 1 |
 | acceptest | accept |  | 1 |
 | afflictest | afflict |  | 1 |
+| annointedst | anointed |  | 1 |
 | anointedst | anointed |  | 1 |
 | anointest | anoint |  | 1 |
 | answeredst | answered |  | 2 |
 | answerest | answer |  | 6 |
+| appointedst | appointed |  | 1 |
 | approvest | approve |  | 1 |
 | askest | ask |  | 7 |
 | awakest | awake |  | 2 |
@@ -348,6 +644,7 @@ The verb ending that went with “thou”. With “thou” becoming “you”, t
 | desiredst | desired |  | 2 |
 | desirest | desire |  | 4 |
 | despisest | despise |  | 1 |
+| destroyedst | destroyed |  | 2 |
 | destroyest | destroy |  | 4 |
 | devourest | devour |  | 1 |
 | diddest | did |  | 1 |
@@ -367,6 +664,7 @@ The verb ending that went with “thou”. With “thou” becoming “you”, t
 | enquirest | enquire |  | 1 |
 | enrichest | enrich |  | 1 |
 | enviest | envy |  | 1 |
+| esteemedst | esteemed |  | 1 |
 | exaltest | exalt |  | 1 |
 | exceedest | exceed |  | 1 |
 | excellest | excel |  | 1 |
@@ -385,6 +683,7 @@ The verb ending that went with “thou”. With “thou” becoming “you”, t
 | fillest | fill |  | 1 |
 | findest | find |  | 4 |
 | fleddest | fled |  | 2 |
+| followedst | followed |  | 1 |
 | followest | follow |  | 1 |
 | forgavest | forgave |  | 2 |
 | forgettest | forget |  | 2 |
@@ -400,6 +699,7 @@ The verb ending that went with “thou”. With “thou” becoming “you”, t
 | gloriest | glory |  | 1 |
 | goest | go |  | 49 |
 | hadst | had |  | 32 |
+| hatedst | hated |  | 1 |
 | hatest | hate |  | 7 |
 | heardest | heard |  | 14 |
 | hearest | hear |  | 13 |
@@ -453,6 +753,7 @@ The verb ending that went with “thou”. With “thou” becoming “you”, t
 | multipliedst | multiplied |  | 1 |
 | needest | need |  | 1 |
 | numberest | number |  | 3 |
+| nurturedst | nurtured |  | 1 |
 | obeyedst | obeyed |  | 2 |
 | observest | observe |  | 1 |
 | openest | open |  | 2 |
@@ -468,6 +769,7 @@ The verb ending that went with “thou”. With “thou” becoming “you”, t
 | persecutest | persecute |  | 6 |
 | persuadest | persuade |  | 1 |
 | plantedst | planted |  | 2 |
+| playedst | played |  | 2 |
 | possessest | possess |  | 1 |
 | pouredst | poured |  | 1 |
 | prayest | pray |  | 5 |
@@ -478,6 +780,7 @@ The verb ending that went with “thou”. With “thou” becoming “you”, t
 | prevailest | prevail |  | 1 |
 | preventest | prevent |  | 1 |
 | promisedst | promised |  | 3 |
+| provokedst | provoked |  | 1 |
 | puttest | put |  | 7 |
 | readest | read |  | 2 |
 | reapest | reap |  | 2 |
@@ -486,6 +789,7 @@ The verb ending that went with “thou”. With “thou” becoming “you”, t
 | receivest | receive |  | 1 |
 | recompensest | recompense |  | 1 |
 | redeemedst | redeemed |  | 1 |
+| reformedst | reformed |  | 1 |
 | refusedst | refused |  | 1 |
 | regardest | regard |  | 4 |
 | reignest | reign |  | 1 |
@@ -509,6 +813,7 @@ The verb ending that went with “thou”. With “thou” becoming “you”, t
 | saidst | said |  | 25 |
 | satest | sat |  | 3 |
 | satisfiest | satisfy |  | 1 |
+| savedst | saved |  | 1 |
 | savest | save |  | 4 |
 | savourest | savour |  | 2 |
 | sawest | saw |  | 44 |
@@ -544,6 +849,7 @@ The verb ending that went with “thou”. With “thou” becoming “you”, t
 | sowedst | sowed |  | 1 |
 | sowest | sow |  | 3 |
 | spakest | spoke |  | 16 |
+| sparedst | spared |  | 1 |
 | sparest | spare |  | 1 |
 | speakest | speak |  | 18 |
 | spendest | spend |  | 1 |
@@ -661,9 +967,11 @@ The old “-eth” ending, the forerunner of today’s “-s”: “he believeth
 | believeth | believes |  | 47 |
 | belongeth | belongs |  | 23 |
 | bendeth | bends |  | 3 |
+| Ben–zoheth | Ben-zoheth |  | 0 |
 | bereaveth | bereaves |  | 1 |
 | beseecheth | beseeches |  | 1 |
 | bestoweth | bestows |  | 1 |
+| Beth–azmaveth | Beth-azmaveth |  | 0 |
 | betrayeth | betrays |  | 4 |
 | bewaileth | bewails |  | 1 |
 | bewrayeth | bewrays |  | 3 |
@@ -789,7 +1097,7 @@ The old “-eth” ending, the forerunner of today’s “-s”: “he believeth
 | dimmeth | dims |  | 1 |
 | dippeth | dips |  | 2 |
 | directeth | directs |  | 4 |
-| disannulleth | disannulls |  | 1 |
+| disannulleth | disannuls |  | 1 |
 | disappointeth | disappoints |  | 1 |
 | discerneth | discerns |  | 1 |
 | discovereth | discovers |  | 3 |
@@ -930,12 +1238,15 @@ The old “-eth” ending, the forerunner of today’s “-s”: “he believeth
 | inheriteth | inherits |  | 1 |
 | instructeth | instructs |  | 1 |
 | intermeddleth | intermeddls |  | 1 |
+| Ish–bosheth | Ish-bosheth |  | 0 |
 | issueth | issues |  | 1 |
 | judgeth | judges |  | 18 |
 | justifieth | justifies |  | 5 |
 | keepeth | keeps |  | 55 |
 | killeth | kills |  | 25 |
 | kindleth | kindles |  | 4 |
+| Kir–haraseth | Kir-haraseth |  | 0 |
+| Kir–hareseth | Kir-hareseth |  | 0 |
 | knocketh | knocks |  | 4 |
 | knoweth | knows |  | 131 |
 | laboureth | labours |  | 9 |
@@ -1031,6 +1342,7 @@ The old “-eth” ending, the forerunner of today’s “-s”: “he believeth
 | pineth | pines |  | 1 |
 | pisseth | pisses |  | 6 |
 | pitieth | pities |  | 3 |
+| Pi–beseth | Pi-beseth |  | 0 |
 | planteth | plants |  | 8 |
 | playeth | plays |  | 1 |
 | pleadeth | pleads |  | 3 |
@@ -1242,7 +1554,7 @@ The old “-eth” ending, the forerunner of today’s “-s”: “he believeth
 | traceth | traces |  | 1 |
 | transgresseth | transgresses |  | 5 |
 | travaileth | travails |  | 9 |
-| travelleth | travells |  | 2 |
+| travelleth | travels |  | 2 |
 | treadeth | treads |  | 11 |
 | trembleth | trembles |  | 5 |
 | trickleth | trickles |  | 1 |
@@ -1309,7 +1621,15 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Verse | KJV | Shown as |
 |---|---|---|
 | Genesis 31:32 | thine | yours |
+| Genesis 39:6 | ought | aught |
+| Genesis 47:18 | ought | aught |
+| Exodus 5:8 | ought | aught |
+| Exodus 5:11 | ought | aught |
+| Exodus 5:19 | ought | aught |
+| Exodus 12:46 | ought | aught |
+| Exodus 22:14 | ought | aught |
 | Exodus 24:12 | tables | tablets |
+| Exodus 29:34 | ought | aught |
 | Exodus 31:18 | tables | tablets |
 | Exodus 31:18 | tables | tablets |
 | Exodus 32:15 | tables | tablets |
@@ -1324,8 +1644,17 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Exodus 34:4 | tables | tablets |
 | Exodus 34:28 | tables | tablets |
 | Exodus 34:29 | tables | tablets |
+| Leviticus 11:25 | ought | aught |
 | Leviticus 13:45 | bare | bare (unchanged) |
 | Leviticus 13:55 | bare | bare (unchanged) |
+| Leviticus 19:6 | ought | aught |
+| Leviticus 25:14 | ought | aught |
+| Leviticus 25:14 | ought | aught |
+| Leviticus 27:31 | ought | aught |
+| Numbers 15:24 | ought | aught |
+| Numbers 15:30 | ought | aught |
+| Numbers 30:6 | ought | aught |
+| Deuteronomy 4:2 | ought | aught |
 | Deuteronomy 4:13 | tables | tablets |
 | Deuteronomy 5:22 | tables | tablets |
 | Deuteronomy 9:9 | tables | tablets |
@@ -1342,8 +1671,13 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Deuteronomy 10:3 | tables | tablets |
 | Deuteronomy 10:4 | tables | tablets |
 | Deuteronomy 10:5 | tables | tablets |
+| Deuteronomy 15:2 | ought | aught |
 | Deuteronomy 15:3 | thine | yours |
+| Deuteronomy 26:14 | ought | aught |
+| Deuteronomy 26:14 | ought | aught |
 | Deuteronomy 30:4 | thine | yours |
+| Joshua 21:45 | ought | aught |
+| Ruth 1:17 | ought | aught |
 | Isaiah 30:8 | table | tablet |
 | Isaiah 32:11 | bare | bare (unchanged) |
 | Isaiah 47:2 | bare | bare (unchanged) |
@@ -1358,6 +1692,7 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Ezekiel 23:29 | bare | bare (unchanged) |
 | Joel 1:7 | bare | bare (unchanged) |
 | Psalm 71:16 | thine | yours |
+| Matthew 5:23 | ought | aught |
 | Matthew 5:37 | yea | yes |
 | Matthew 5:37 | yea | yes |
 | Matthew 5:37 | nay | no |
@@ -1366,7 +1701,11 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Matthew 11:9 | yea | yes |
 | Matthew 13:29 | nay | no |
 | Matthew 13:51 | yea | yes |
+| Matthew 21:3 | ought | aught |
 | Matthew 21:16 | yea | yes |
+| Mark 7:12 | ought | aught |
+| Mark 8:23 | ought | aught |
+| Mark 11:25 | ought | aught |
 | Luke 1:63 | table | tablet |
 | Luke 7:26 | yea | yes |
 | Luke 12:5 | yea | yes |
@@ -1380,9 +1719,11 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | John 17:10 | thine | yours |
 | John 21:15 | yea | yes |
 | John 21:16 | yea | yes |
+| Acts 4:32 | ought | aught |
 | Acts 5:8 | yea | yes |
 | Acts 16:37 | nay | no |
 | Acts 22:27 | yea | yes |
+| Acts 24:19 | ought | aught |
 | Romans 3:27 | nay | no |
 | 1 Corinthians 15:37 | bare | bare (unchanged) |
 | 2 Corinthians 1:17 | yea | yes |
@@ -1397,6 +1738,7 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | 2 Corinthians 1:20 | yea | yes |
 | 2 Corinthians 3:3 | tables | tablets |
 | 2 Corinthians 3:3 | tables | tablets |
+| Philemon 1:18 | ought | aught |
 | Philemon 1:20 | yea | yes |
 | James 5:12 | yea | yes |
 | James 5:12 | yea | yes |
@@ -1407,15 +1749,22 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Sirach 13:5 | bare | bare (unchanged) |
 | HAB 2:2 | tables | tablets |
 | PRO 3:3 | table | tablet |
+| 2SA 3:35 | ought | aught |
 | 2CH 5:10 | tables | tablets |
 | PRO 7:3 | table | tablet |
 | 1KI 8:9 | tables | tablets |
 | 1MA 8:22 | tables | tablets |
 | HEB 9:4 | tables | tablets |
+| 1SA 12:4 | ought | aught |
+| 1SA 12:5 | ought | aught |
+| 2SA 14:10 | ought | aught |
 | 1MA 14:18 | tables | tablets |
+| 2SA 14:19 | ought | aught |
 | 1MA 14:27 | tables | tablets |
 | 1MA 14:48 | tables | tablets |
 | 1CH 21:24 | thine | yours |
+| 1SA 25:7 | ought | aught |
+| 1SA 30:22 | ought | aught |
 
 ## What is not changed
 

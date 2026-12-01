@@ -2,6 +2,23 @@
 
 ## Unreleased
 
+- **Divers → diverse, and other old spellings of today's words** (KJV 586.3). The same word in its
+  modern spelling, one modern form each: *divers* → *diverse* (45), *fulness* → *fullness* (27),
+  *ensample(s)* → *example(s)*, *holden* → *held*, *baken* → *baked*, *waxen* → *waxed*,
+  *minish(ed)* → *diminish(ed)*, *hoised* → *hoisted*, *prised* → *prized*, *sherd(s)* → *shard(s)*,
+  *neesings* → *sneezings*, *pilled* → *peeled*, *rase(d)* → *raze(d)*, *strakes* → *streaks*,
+  *aul* → *awl*, *fats* → *vats*, *winefat* → *wine vat*, *pressfat* → *press vat*,
+  *fitches* → *vetches*, *governours* → *governors*, *enterprize(s)* → *enterprise(s)*,
+  *plaistered* → *plastered*, *caterpiller(s)* → *caterpillar(s)*, *faithfull* → *faithful*, and the
+  *-ick* words (*lunatick, frantick, traffick, heretick, garlick, bishoprick, Stoicks, physick*).
+- **Ought → aught where it means "anything"** (37 single-verse exceptions): "if your brother has aught
+  against you" (Matthew 5:23), "if aught but death part you and me" (Ruth 1:17). *Ought* meaning
+  "should" is unchanged.
+- **Twelve missed past forms with "thou"**: *destroyedst, playedst, savedst, followedst…* → *destroyed,
+  played, saved, followed* (Ezekiel 16:15, Ruth 3:10, Deuteronomy 9:7, and the Apocrypha).
+- **Fixed two verb endings**: *travelleth* → *travels* (was "travells"), *disannulleth* → *disannuls*
+  (was "disannulls").
+
 - **Twain → two** (18 places) and **betwixt → between** (25 places). Both are old forms of the
   words we use, not different words: *twain* is the old form of *two* ("rent in twain" → "rent in
   two", "with twain he covered his face" → "with two he covered his face"), and *betwixt* is a
