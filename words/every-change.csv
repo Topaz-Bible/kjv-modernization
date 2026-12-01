@@ -7730,6 +7730,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2TI,4,13,12,comest,come,verb-comest-to-come
 2TI,4,13,15,thee,you,pronoun-thee-to-you
 2TI,4,15,4,thou,you,pronoun-thou-to-you
+2TI,4,15,5,ware,aware,override-ware-adjective-2ti-4-15-5-to-aware
 2TI,4,15,9,hath,has,verb-hath-to-has
 2TI,4,21,2,thy,your,possessive-thy-to-your
 2TI,4,21,9,greeteth,greets,verb-greeteth-to-greets
@@ -8108,6 +8109,7 @@ ACT,13,47,12,thee,you,pronoun-thee-to-you
 ACT,13,47,21,thou,you,pronoun-thou-to-you
 ACT,13,47,22,shouldest,should,verb-shouldest-to-should
 ACT,14,1,21,spake,spoke,verb-spake-to-spoke
+ACT,14,6,3,ware,aware,override-ware-adjective-act-14-6-3-to-aware
 ACT,14,6,20,lieth,lies,verb-lieth-to-lies
 ACT,14,9,7,stedfastly,steadfastly,spelling-stedfastly-to-steadfastly
 ACT,14,10,9,thy,your,possessive-thy-to-your
@@ -22271,6 +22273,7 @@ JDT,7,24,9,ye,you,pronoun-ye-to-you
 JDT,7,24,17,ye,you,pronoun-ye-to-you
 JDT,7,25,9,hath,has,verb-hath-to-has
 JDT,7,28,21,punisheth,punishes,verb-punisheth-to-punishes
+JDT,8,5,21,ware,wore,override-ware-past-of-wear-jdt-8-5-21-to-wore
 JDT,8,10,5,waitingwoman,waiting woman,split-waitingwoman
 JDT,8,11,15,ye,you,pronoun-ye-to-you
 JDT,8,11,26,ye,you,pronoun-ye-to-you
@@ -29335,6 +29338,7 @@ LUK,8,20,10,Thy,Your,possessive-thy-to-your
 LUK,8,20,13,thy,your,possessive-thy-to-your
 LUK,8,20,20,thee,you,pronoun-thee-to-you
 LUK,8,25,27,commandeth,commands,verb-commandeth-to-commands
+LUK,8,27,24,ware,wore,override-ware-past-of-wear-luk-8-27-24-to-wore
 LUK,8,28,25,thee,you,pronoun-thee-to-you
 LUK,8,28,27,thou,you,pronoun-thou-to-you
 LUK,8,28,35,thee,you,pronoun-thee-to-you

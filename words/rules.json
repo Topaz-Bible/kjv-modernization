@@ -2,7 +2,7 @@
  "name": "Topaz Bible — KJV Modernized Word Forms",
  "licence": "CC0-1.0",
  "source_profile": "eng.bible.kjv.modernized",
- "package_version": "1.4-primary.20261110.586.3",
+ "package_version": "1.4-primary.20261110.586.4",
  "mode": "display_only",
  "matching": {
   "token_field": "t",
@@ -34,9 +34,9 @@
  },
  "stats": {
   "tokens_in_kjv": 931489,
-  "tokens_changed": 42414,
+  "tokens_changed": 42418,
   "rules": 1548,
-  "location_overrides": 145
+  "location_overrides": 149
  },
  "rules": [
   {
@@ -19747,6 +19747,74 @@
    "replace": {
     "text": "aught"
    }
+  },
+  {
+   "id": "override-ware-adjective-2ti-4-15-5-to-aware",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "ware"
+   },
+   "location": {
+    "book_id": "2TI",
+    "chapter": 4,
+    "verse": 15,
+    "token": 5
+   },
+   "replace": {
+    "text": "aware"
+   }
+  },
+  {
+   "id": "override-ware-adjective-act-14-6-3-to-aware",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "ware"
+   },
+   "location": {
+    "book_id": "ACT",
+    "chapter": 14,
+    "verse": 6,
+    "token": 3
+   },
+   "replace": {
+    "text": "aware"
+   }
+  },
+  {
+   "id": "override-ware-past-of-wear-luk-8-27-24-to-wore",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "ware"
+   },
+   "location": {
+    "book_id": "LUK",
+    "chapter": 8,
+    "verse": 27,
+    "token": 24
+   },
+   "replace": {
+    "text": "wore"
+   }
+  },
+  {
+   "id": "override-ware-past-of-wear-jdt-8-5-21-to-wore",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "ware"
+   },
+   "location": {
+    "book_id": "JDT",
+    "chapter": 8,
+    "verse": 5,
+    "token": 21
+   },
+   "replace": {
+    "text": "wore"
+   }
   }
  ],
  "occurrences": {
@@ -20237,6 +20305,7 @@
   "verb-warreth-to-wars": 1,
   "verb-entangleth-to-entangles": 1,
   "verb-nameth-to-names": 2,
+  "override-ware-adjective-2ti-4-15-5-to-aware": 1,
   "verb-greeteth-to-greets": 1,
   "split-wellbeloved": 6,
   "verb-prospereth-to-prospers": 4,
@@ -20252,6 +20321,7 @@
   "verb-persecutest-to-persecute": 6,
   "verb-lodgeth-to-lodges": 2,
   "split-fourfooted": 4,
+  "override-ware-adjective-act-14-6-3-to-aware": 1,
   "spelling-jailor-to-jailer": 1,
   "nay-g3756-act-16-37-28": 1,
   "spelling-stoicks-to-stoics": 1,
@@ -20666,6 +20736,7 @@
   "verb-cursedst-to-cursed": 2,
   "verb-issueth-to-issues": 1,
   "verb-punisheth-to-punishes": 3,
+  "override-ware-past-of-wear-jdt-8-5-21-to-wore": 1,
   "split-waitingwoman": 2,
   "verb-breakest-to-break": 2,
   "verb-protecteth-to-protects": 1,
@@ -20844,6 +20915,7 @@
   "verb-perceivest-to-perceive": 2,
   "yea-g3483-luk-7-26-11": 1,
   "verb-forgiveth-to-forgives": 3,
+  "override-ware-past-of-wear-luk-8-27-24-to-wore": 1,
   "verb-foameth-to-foams": 2,
   "verb-spendest-to-spend": 1,
   "verb-knocketh-to-knocks": 4,

@@ -1,8 +1,8 @@
 # Every word the modernized KJV changes
 
-The Topaz Bible's “Modern overlay” option changes **42,414** of the KJV's **931,489** words (about 4.6%). It uses 1,548 word rules and 145 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
+The Topaz Bible's “Modern overlay” option changes **42,418** of the KJV's **931,489** words (about 4.6%). It uses 1,548 word rules and 149 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
 
-Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.586.3.
+Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.586.4.
 
 ## At a glance
 
@@ -15,7 +15,7 @@ Counts are how many times each change happens in the KJV, Apocrypha included. Ge
 | Old past tenses (spake → spoke, bare → bore) | 337 | 1,305 |
 | Old spellings (shew → show) | 134 | 2,087 |
 | Here, there and where (hither → here, from thence → from there) | 7 | 474 |
-| Single-verse exceptions | 145 | 130 changed, the rest kept as written |
+| Single-verse exceptions | 149 | 134 changed, the rest kept as written |
 
 ## Pronouns (thou, thee, ye, thy, thine, mine)
 
@@ -1708,6 +1708,7 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Mark 11:25 | ought | aught |
 | Luke 1:63 | table | tablet |
 | Luke 7:26 | yea | yes |
+| Luke 8:27 | ware | wore |
 | Luke 12:5 | yea | yes |
 | Luke 12:51 | nay | no |
 | Luke 13:3 | nay | no |
@@ -1721,6 +1722,7 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | John 21:16 | yea | yes |
 | Acts 4:32 | ought | aught |
 | Acts 5:8 | yea | yes |
+| Acts 14:6 | ware | aware |
 | Acts 16:37 | nay | no |
 | Acts 22:27 | yea | yes |
 | Acts 24:19 | ought | aught |
@@ -1750,8 +1752,10 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | HAB 2:2 | tables | tablets |
 | PRO 3:3 | table | tablet |
 | 2SA 3:35 | ought | aught |
+| 2TI 4:15 | ware | aware |
 | 2CH 5:10 | tables | tablets |
 | PRO 7:3 | table | tablet |
+| JDT 8:5 | ware | wore |
 | 1KI 8:9 | tables | tablets |
 | 1MA 8:22 | tables | tablets |
 | HEB 9:4 | tables | tablets |
