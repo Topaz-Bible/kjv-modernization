@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **James 2:18 quotes the objector**: "Yea, a man may say, “You have faith, and I have works.”"
 - **Psalm line levels follow Scrivener's lines** (311 verses): a verse's opening line sits out, later
   lines step in, and a line steps back out only where a second couplet starts in the same verse
   (Psalm 22:14). Before, each line copied the level of the BSB line it fell in, and the BSB splits

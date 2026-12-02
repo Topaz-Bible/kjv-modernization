@@ -43,7 +43,6 @@ standardized its spelling and punctuation; that 1769 text is what people call
 | [Quotation marks](quotes/) | " " and ' ' around speech, sayings and words used as words, carried over from the BSB and read against the NIV and ESV | 7,606 quotes | **In the KJVo**, still being reviewed |
 | [Names](names/) | Old Testament names in the New Testament take their Old Testament spelling (*Elias* → *Elijah*, *Esaias* → *Isaiah*); given names take capitals ("called the Valley of Achor") | 1,059 names; 45 capitals | **In the KJVo** |
 | [Paragraphs and poetry](breaks/) | The *Cambridge Paragraph Bible*'s (1873) paragraphs, poetry lines and stanzas | whole Bible | **In the Topaz KJV and KJVo** |
-| [Pronouns for God](capitals/) | *He, Him, His* capitalized where they refer to God | | Off: the KJV never did it and most modern Bibles don't; choosing would be interpretation |
 | [Headings](headings/) | Section headings written for the KJV | | Planned |
 
 Each layer's folder explains how it was made and which calls were hard, and
