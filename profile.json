@@ -1,14 +1,63 @@
 {
-  "name": "Topaz KJV modernization profile",
+  "name": "KJVo: Topaz modern overlay of the KJV",
   "principle": "form, not translation: spelling, punctuation and layout may change; words and meaning may not",
   "anchors": "chapter.verse:word positions in the Topaz KJV package, each with the original word as a drift check",
   "layers": [
-    {"id": "words", "title": "Word forms", "folder": "words", "data": "words/rules.json", "list": "words/every-change.csv", "status": "released", "default_on": true},
-    {"id": "quotes", "title": "Quotation marks", "folder": "quotes", "data": "quotes/kjv-quotes.json", "status": "draft", "default_on": true},
-    {"id": "names", "title": "Old Testament names in the New Testament", "folder": "names", "data": "names/names.json", "status": "draft", "default_on": true},
-    {"id": "capitals", "title": "Pronouns for God", "folder": "capitals", "data": "capitals/capitals.json", "status": "off", "default_on": false},
-    {"id": "headings", "title": "Headings", "folder": "headings", "status": "planned", "default_on": true},
-    {"id": "breaks", "title": "Paragraphs and poetry", "folder": "breaks", "status": "planned", "default_on": true}
+    {
+      "id": "words",
+      "title": "Word forms",
+      "folder": "words",
+      "data": "words/rules.json",
+      "list": "words/every-change.csv",
+      "status": "in the KJVo",
+      "default_on": true
+    },
+    {
+      "id": "punctuation",
+      "title": "Punctuation",
+      "folder": "punctuation",
+      "data": "punctuation/punctuation.json",
+      "status": "in the KJVo",
+      "default_on": true
+    },
+    {
+      "id": "quotes",
+      "title": "Quotation marks",
+      "folder": "quotes",
+      "data": "quotes/kjv-quotes.json",
+      "status": "in the KJVo, under review",
+      "default_on": true
+    },
+    {
+      "id": "names",
+      "title": "Names: Old Testament spellings in the New Testament, and given names capitalized",
+      "folder": "names",
+      "data": "names/names.json",
+      "status": "in the KJVo",
+      "default_on": true
+    },
+    {
+      "id": "capitals",
+      "title": "Pronouns for God",
+      "folder": "capitals",
+      "data": "capitals/capitals.json",
+      "status": "off",
+      "default_on": false
+    },
+    {
+      "id": "headings",
+      "title": "Headings",
+      "folder": "headings",
+      "status": "planned",
+      "default_on": true
+    },
+    {
+      "id": "breaks",
+      "title": "Paragraphs and poetry",
+      "folder": "breaks",
+      "status": "in the KJV and KJVo",
+      "default_on": true
+    }
   ],
   "order": "names change a word's spelling before word forms run"
 }

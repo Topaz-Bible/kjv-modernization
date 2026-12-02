@@ -2,6 +2,22 @@
 
 ## Unreleased
 
+- **Punctuation is now a published layer** (`punctuation/`): the 17,007 KJVo punctuation edits, the
+  verse starts and sentence starts, and every review table, with how each mark was decided. Rebuilt by
+  `tools/export_punctuation.py`.
+- **Given names take capitals, not a comma and "The"** (12 places): "was called, The valley of Achor"
+  → "was called the Valley of Achor" (Joshua 7:26), "the Field of Blood" (Matthew 27:8), "Sought Out,
+  a City Not Forsaken" (Isaiah 62:12). Capitals in `names/case-by-hand.csv`, commas in the punctuation
+  hand edits.
+- **Words used as words are quoted**: "while it is called “To day”" (Hebrews 3:13, and 4:7), "now
+  called a “Prophet” was beforetime called a “Seer”" (1 Samuel 9:9), "called “Uncircumcision” by
+  that which is called the “Circumcision”" (Ephesians 2:11).
+- **Ware → aware / wore**: "be thou ware" → "be thou aware" (2 Timothy 4:15, Acts 14:6); "ware no
+  clothes" → "wore no clothes" (Luke 8:27). *Ware* meaning goods is unchanged.
+- **Hyphens in names come from the KJV itself now.** The Topaz KJV spells compound names with a
+  hyphen (*Adoni-bezek*), so the 261 hyphen rules that converted its old en dashes are gone.
+- **"That which" keeps its capital** when it opens a saying (2 Kings 19:20).
+
 - **Divers → diverse, and other old spellings of today's words** (KJV 586.3). The same word in its
   modern spelling, one modern form each: *divers* → *diverse* (45), *fulness* → *fullness* (27),
   *ensample(s)* → *example(s)*, *holden* → *held*, *baken* → *baked*, *waxen* → *waxed*,

@@ -1,4 +1,4 @@
-# Names (draft)
+# Names
 
 The KJV New Testament spells Old Testament people and places the way the Greek does, so one person
 can appear under two names: Elijah in Kings, Elias in Matthew. This layer first gives them the spelling

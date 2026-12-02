@@ -1,9 +1,9 @@
-# KJV quotation marks (draft)
+# KJV quotation marks
 
-The KJV has no quotation marks. This folder holds a **draft** set of quote regions for it: where each
-speech or quoted saying starts and stops, and how deeply it is nested. Nothing here is in a release yet,
-and nothing here changes a word of the KJV. The marks would be laid over the text when it is shown, the
-same way the spelling rules are.
+The KJV has no quotation marks. This folder holds the quote regions for it: where each speech or
+quoted saying starts and stops, and how deeply it is nested. The KJVo shows them (7,606 regions), and
+review continues tier by tier. Nothing here changes a word of the KJV: the marks are laid over the text
+when it is shown, the same way the spelling rules are.
 
 Adding quotation marks involves judgement. Sometimes it's unclear where a speech ends, or whether a
 saying is quoted at all. So every region is listed with where it came from and what was checked.
