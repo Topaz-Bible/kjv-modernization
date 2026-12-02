@@ -15,10 +15,12 @@ in a few words; the words are matched in order). Words the two print differently
 same letters ("evildoers" / "evil doers", "to day" / "today") are stepped over letter by letter, so the
 break still opens the same line.
 
-Scrivener sets every Psalm line at one level. A Psalm line takes its level (1, or 2 for the second line
-of a pair, set in a step) from the BSB line its Hebrew words fall in: the first KJV word whose Strong's
-number points into one BSB line decides, else a vote of all its words, else the line's place in its
-verse (first line 1, later lines 2). The line positions stay Scrivener's.
+Scrivener sets every Psalm line at one level. A verse's opening line is level 1 and a later line steps
+in (level 2), the answering half of the couplet. A later line goes back out to level 1 only where the
+line before it was already an answering half and the BSB opens a new couplet there (two couplets in one
+verse, Ps 22:14). The BSB line a Scrivener line falls in is found by its Hebrew words: the first KJV
+word whose Strong's number points into one BSB line decides, else a vote of all its words. The line
+positions stay Scrivener's.
 
 Reads: keyway-data/sources/kjv-cambridge-paragraph-ebible/usfm/*.usfm and the app's KJV package.
 Writes: breaks/cambridge/breaks.json, and with --apply the markers into the KJV package zip
@@ -117,6 +119,7 @@ def main():
         verses, poetry = read_usfm(files[bk])
         K = json.loads(z.read(f'{bk}.json'))
         book = {'markers': {}, 'poetic_regions': []}
+        firsts = {}  # "c:v" → the verse's first word after any Psalm title
         run = None
         for c in K['chapters']:
             for vv in c['verses']:
@@ -127,6 +130,8 @@ def main():
                     if any(norm(t['t']) for t in body):  # not a "…" placeholder
                         problems.append(f'{bk} {key[0]}:{key[1]}: verse not in the Cambridge USFM')
                     continue
+                if body:
+                    firsts[f'{key[0]}:{key[1]}'] = body[0]['n']
                 m = place(rec['words'], body)
                 marks = []
                 for off, kind in rec['breaks']:
@@ -180,7 +185,7 @@ def main():
                 else:
                     run = None
         if bk in LEVEL_BOOKS:
-            bsb_levels(bk, book['markers'], counts)
+            bsb_levels(bk, book['markers'], counts, firsts)
         for r in book['poetic_regions']:
             r.pop('chapter', None)
         counts['poetic_regions'] += len(book['poetic_regions'])
@@ -197,7 +202,7 @@ def main():
         apply(z, out)
 
 
-def bsb_levels(bk, markers, counts):
+def bsb_levels(bk, markers, counts, firsts):
     """Set each line_break's level from the BSB line its Hebrew words fall in (see the docstring)."""
     argv, sys.argv = sys.argv, sys.argv[:1]  # build_quotes reads a package folder from argv
     sys.path.insert(0, str(REPO / 'tools'))
@@ -208,6 +213,7 @@ def bsb_levels(bk, markers, counts):
     blines = {(c['chapter'], v['verse']): sorted((m['position'], m.get('level', 1)) for m in v.get('markers', [])
                                                  if m['type'] == 'line_break')
               for c in bsb['chapters'] for v in c['verses']}
+    prev = 1
     for key, marks in markers.items():
         ch, vs = map(int, key.split(':'))
         lines = sorted((m for m in marks if m['type'] == 'line_break'), key=lambda m: m['position'])
@@ -232,9 +238,20 @@ def bsb_levels(bk, markers, counts):
                         votes[h[1]] += 1
                     if first is None and len(hits) == 1:
                         first = next(iter(hits))[1]
-            level = first or (votes.most_common(1)[0][0] if votes else (1 if m['position'] == 1 else 2))
+            bsb = first or (votes.most_common(1)[0][0] if votes else (1 if m['position'] == 1 else 2))
             counts['bsb_level' if votes else 'place_level'] += 1
-            m['level'] = level
+            # Levels follow Scrivener's own lines. The BSB often splits one of his lines in two, so its
+            # level alone misleads ("O my God, I cry in the daytime… / and in the night season" are one
+            # BSB couplet each, yet Scrivener's second line answers his first). So: a verse's opening
+            # line is level 1; a later line steps in (2), unless the line before it was already the
+            # answering half and the BSB opens a new couplet here (Ps 22:14, two couplets in one verse).
+            if i == 0 and m['position'] == firsts.get(key):
+                level = 1
+            elif prev == 2 and bsb == 1:
+                level = 1
+            else:
+                level = 2
+            m['level'] = prev = level
 
 
 def apply(z, out):

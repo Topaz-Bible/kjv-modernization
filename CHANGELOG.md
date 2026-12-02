@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- **Psalm line levels follow Scrivener's lines** (311 verses): a verse's opening line sits out, later
+  lines step in, and a line steps back out only where a second couplet starts in the same verse
+  (Psalm 22:14). Before, each line copied the level of the BSB line it fell in, and the BSB splits
+  many of Scrivener's lines in two, so second halves sat flush ("and in the night season", Psalm
+  22:2) and some first lines stepped in (Psalm 13:1). KJV package 586.8.
 - **Poetry lines fixed where Scrivener joins words the KJV splits** (26 verses): "of evildoers; / And will
   not sit" had put the break before "evil" (Psalm 26:5). The builder now steps over words spelled with
   the same letters ("evildoers" / "evil doers", "caterpiller", "dwellingplace"), so each line opens

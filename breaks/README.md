@@ -22,12 +22,13 @@ in the package's own marker format. Scrivener's text differs from the 1769 KJV i
 are not ashamed" for "ye are not ashamed"); a break goes right after the last word the two share, so
 it still opens the same line.
 
-Scrivener sets every Psalm line at one level. In the Psalms each line takes its level from the BSB:
-level 2 (the second line of a pair, set a step in) or level 1, by the BSB line its Hebrew words
-(Strong's numbers) fall in. The first word that points into a single BSB line decides; a line with no
-such word goes by a vote of its words, and the 15 lines with no matched word at all go by their place
-in the verse (first line 1, later lines 2). The breaks themselves stay where Scrivener put them, so
-where he joins two of the BSB's lines into one, the joined line takes the level of the first.
+Scrivener sets every Psalm line at one level, so the levels are worked out from his lines. A verse's
+opening line is level 1, and a later line steps in (level 2) as the answering half of the couplet. A
+later line goes back out to level 1 only where the line before it was already an answering half and the
+BSB starts a new couplet there, which happens when one verse holds two couplets (Psalm 22:14). The BSB line a
+Scrivener line falls in is found by its Hebrew words (Strong's numbers). The BSB alone can't set the
+levels: it often splits one of Scrivener's lines in two, so its levels would leave answering halves flush
+("and in the night season", Psalm 22:2). The breaks themselves stay where Scrivener put them.
 
 The Additions to Esther are placed by the chapter and verse numbers the KJV prints (`\cp`, `\vp`).
 
