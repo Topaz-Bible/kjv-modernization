@@ -1,8 +1,8 @@
 # Every word the modernized KJV changes
 
-The Topaz Bible's “Modern overlay” option changes **42,418** of the KJV's **931,489** words (about 4.6%). It uses 1,548 word rules and 149 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
+The Topaz Bible's “Modern overlay” option changes **42,418** of the KJV's **931,489** words (about 4.6%). It uses 1,287 word rules and 149 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
 
-Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.586.4.
+Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.586.6.
 
 ## At a glance
 
@@ -10,9 +10,9 @@ Counts are how many times each change happens in the KJV, Apocrypha included. Ge
 |---|---:|---:|
 | Pronouns (thou, thee, ye, thy, thine, mine) | 9 | 22,406 |
 | Helping verbs and irregular forms (hath, doth, art, shalt…) | 16 | 8,770 |
-| Third-person “-eth” verbs (believeth → believes) | 693 | 5,759 |
+| Third-person “-eth” verbs (believeth → believes) | 687 | 5,759 |
 | Second-person “-est” verbs (thou knowest → you know) | 352 | 1,483 |
-| Old past tenses (spake → spoke, bare → bore) | 337 | 1,305 |
+| Old past tenses (spake → spoke, bare → bore) | 82 | 1,305 |
 | Old spellings (shew → show) | 134 | 2,087 |
 | Here, there and where (hither → here, from thence → from there) | 7 | 474 |
 | Single-verse exceptions | 149 | 134 changed, the rest kept as written |
@@ -144,261 +144,6 @@ Past tenses that English later regularized. “Bare” becomes “bore” everyw
 | threshingplace | threshing place |  | 1 |
 | wellfavoured | well-favoured |  | 1 |
 | winterhouse | winter house |  | 1 |
-| Abed–nego | Abed-nego |  | 0 |
-| Abel–beth–maachah | Abel-beth-maachah |  | 0 |
-| Abel–maim | Abel-maim |  | 0 |
-| Abel–meholah | Abel-meholah |  | 0 |
-| Abel–mizraim | Abel-mizraim |  | 0 |
-| Abel–shittim | Abel-shittim |  | 0 |
-| Abi–albon | Abi-albon |  | 0 |
-| Abi–ezer | Abi-ezer |  | 0 |
-| Abi–ezrite | Abi-ezrite |  | 0 |
-| Abi–ezrites | Abi-ezrites |  | 0 |
-| Adoni–bezek | Adoni-bezek |  | 0 |
-| Adoni–zedek | Adoni-zedek |  | 0 |
-| Allon–bachuth | Allon-bachuth |  | 0 |
-| Almon–diblathaim | Almon-diblathaim |  | 0 |
-| Al–taschith | Al-taschith |  | 0 |
-| Aram–naharaim | Aram-naharaim |  | 0 |
-| Aram–zobah | Aram-zobah |  | 0 |
-| Ashdoth–pisgah | Ashdoth-pisgah |  | 0 |
-| Ataroth–adar | Ataroth-adar |  | 0 |
-| Ataroth–addar | Ataroth-addar |  | 0 |
-| Aznoth–tabor | Aznoth-tabor |  | 0 |
-| Baalath–beer | Baalath-beer |  | 0 |
-| Baal–berith | Baal-berith |  | 0 |
-| Baal–gad | Baal-gad |  | 0 |
-| Baal–hamon | Baal-hamon |  | 0 |
-| Baal–hanan | Baal-hanan |  | 0 |
-| Baal–hazor | Baal-hazor |  | 0 |
-| Baal–hermon | Baal-hermon |  | 0 |
-| Baal–meon | Baal-meon |  | 0 |
-| Baal–peor | Baal-peor |  | 0 |
-| Baal–perazim | Baal-perazim |  | 0 |
-| Baal–shalisha | Baal-shalisha |  | 0 |
-| Baal–tamar | Baal-tamar |  | 0 |
-| Baal–zebub | Baal-zebub |  | 0 |
-| Baal–zephon | Baal-zephon |  | 0 |
-| Bamoth–baal | Bamoth-baal |  | 0 |
-| Bar–jesus | Bar-jesus |  | 0 |
-| Bar–jona | Bar-jona |  | 0 |
-| Bashan–havoth–jair | Bashan-havoth-jair |  | 0 |
-| Bath–rabbim | Bath-rabbim |  | 0 |
-| Bath–sheba | Bath-sheba |  | 0 |
-| Bath–shua | Bath-shua |  | 0 |
-| Beer–elim | Beer-elim |  | 0 |
-| Beer–lahai–roi | Beer-lahai-roi |  | 0 |
-| Beer–sheba | Beer-sheba |  | 0 |
-| Beesh–terah | Beesh-terah |  | 0 |
-| Bene–berak | Bene-berak |  | 0 |
-| Bene–jaakan | Bene-jaakan |  | 0 |
-| Ben–ammi | Ben-ammi |  | 0 |
-| Ben–hadad | Ben-hadad |  | 0 |
-| Ben–hail | Ben-hail |  | 0 |
-| Ben–hanan | Ben-hanan |  | 0 |
-| Ben–oni | Ben-oni |  | 0 |
-| Berodach–baladan | Berodach-baladan |  | 0 |
-| Beth–anath | Beth-anath |  | 0 |
-| Beth–anoth | Beth-anoth |  | 0 |
-| Beth–arabah | Beth-arabah |  | 0 |
-| Beth–aram | Beth-aram |  | 0 |
-| Beth–arbel | Beth-arbel |  | 0 |
-| Beth–aven | Beth-aven |  | 0 |
-| Beth–baal–meon | Beth-baal-meon |  | 0 |
-| Beth–barah | Beth-barah |  | 0 |
-| Beth–birei | Beth-birei |  | 0 |
-| Beth–car | Beth-car |  | 0 |
-| Beth–dagon | Beth-dagon |  | 0 |
-| Beth–diblathaim | Beth-diblathaim |  | 0 |
-| Beth–el | Beth-el |  | 0 |
-| Beth–elite | Beth-elite |  | 0 |
-| Beth–emek | Beth-emek |  | 0 |
-| Beth–ezel | Beth-ezel |  | 0 |
-| Beth–gader | Beth-gader |  | 0 |
-| Beth–gamul | Beth-gamul |  | 0 |
-| Beth–haccerem | Beth-haccerem |  | 0 |
-| Beth–haran | Beth-haran |  | 0 |
-| Beth–hogla | Beth-hogla |  | 0 |
-| Beth–hoglah | Beth-hoglah |  | 0 |
-| Beth–horon | Beth-horon |  | 0 |
-| Beth–jeshimoth | Beth-jeshimoth |  | 0 |
-| Beth–jesimoth | Beth-jesimoth |  | 0 |
-| Beth–lebaoth | Beth-lebaoth |  | 0 |
-| Beth–lehem | Beth-lehem |  | 0 |
-| Beth–lehemite | Beth-lehemite |  | 0 |
-| Beth–lehem–judah | Beth-lehem-judah |  | 0 |
-| Beth–maachah | Beth-maachah |  | 0 |
-| Beth–marcaboth | Beth-marcaboth |  | 0 |
-| Beth–meon | Beth-meon |  | 0 |
-| Beth–nimrah | Beth-nimrah |  | 0 |
-| Beth–palet | Beth-palet |  | 0 |
-| Beth–pazzez | Beth-pazzez |  | 0 |
-| Beth–peor | Beth-peor |  | 0 |
-| Beth–phelet | Beth-phelet |  | 0 |
-| Beth–rapha | Beth-rapha |  | 0 |
-| Beth–rehob | Beth-rehob |  | 0 |
-| Beth–shan | Beth-shan |  | 0 |
-| Beth–shean | Beth-shean |  | 0 |
-| Beth–shemesh | Beth-shemesh |  | 0 |
-| Beth–shemite | Beth-shemite |  | 0 |
-| Beth–shittah | Beth-shittah |  | 0 |
-| Beth–tappuah | Beth-tappuah |  | 0 |
-| Beth–zur | Beth-zur |  | 0 |
-| Caleb–ephratah | Caleb-ephratah |  | 0 |
-| Chephar–haammonai | Chephar-haammonai |  | 0 |
-| Chisloth–tabor | Chisloth-tabor |  | 0 |
-| Chor–ashan | Chor-ashan |  | 0 |
-| Chushan–rishathaim | Chushan-rishathaim |  | 0 |
-| Col–hozeh | Col-hozeh |  | 0 |
-| Dan–jaan | Dan-jaan |  | 0 |
-| Dibon–gad | Dibon-gad |  | 0 |
-| Ebed–melech | Ebed-melech |  | 0 |
-| Eben–ezer | Eben-ezer |  | 0 |
-| Elon–beth–hanan | Elon-beth-hanan |  | 0 |
-| El–beth–el | El-beth-el |  | 0 |
-| El–elohe–Israel | El-elohe-Israel |  | 0 |
-| El–paran | El-paran |  | 0 |
-| En–dor | En-dor |  | 0 |
-| En–eglaim | En-eglaim |  | 0 |
-| En–gannim | En-gannim |  | 0 |
-| En–gedi | En-gedi |  | 0 |
-| En–haddah | En-haddah |  | 0 |
-| En–hakkore | En-hakkore |  | 0 |
-| En–hazor | En-hazor |  | 0 |
-| En–mishpat | En-mishpat |  | 0 |
-| En–rimmon | En-rimmon |  | 0 |
-| En–rogel | En-rogel |  | 0 |
-| En–shemesh | En-shemesh |  | 0 |
-| En–tappuah | En-tappuah |  | 0 |
-| Ephes–dammim | Ephes-dammim |  | 0 |
-| Esar–haddon | Esar-haddon |  | 0 |
-| Esh–baal | Esh-baal |  | 0 |
-| Evil–merodach | Evil-merodach |  | 0 |
-| Ezion–gaber | Ezion-gaber |  | 0 |
-| Ezion–geber | Ezion-geber |  | 0 |
-| Gath–hepher | Gath-hepher |  | 0 |
-| Gath–rimmon | Gath-rimmon |  | 0 |
-| Gittah–hepher | Gittah-hepher |  | 0 |
-| Gur–baal | Gur-baal |  | 0 |
-| Hamath–zobah | Hamath-zobah |  | 0 |
-| Hammoth–dor | Hammoth-dor |  | 0 |
-| Hamon–gog | Hamon-gog |  | 0 |
-| Havoth–jair | Havoth-jair |  | 0 |
-| Hazar–addar | Hazar-addar |  | 0 |
-| Hazar–enan | Hazar-enan |  | 0 |
-| Hazar–gaddah | Hazar-gaddah |  | 0 |
-| Hazar–hatticon | Hazar-hatticon |  | 0 |
-| Hazar–shual | Hazar-shual |  | 0 |
-| Hazar–susah | Hazar-susah |  | 0 |
-| Hazar–susim | Hazar-susim |  | 0 |
-| Hazazon–tamar | Hazazon-tamar |  | 0 |
-| Hazezon–tamar | Hazezon-tamar |  | 0 |
-| Helkath–hazzurim | Helkath-hazzurim |  | 0 |
-| Hephzi–bah | Hephzi-bah |  | 0 |
-| Hor–hagidgad | Hor-hagidgad |  | 0 |
-| Ije–abarim | Ije-abarim |  | 0 |
-| Ir–nahash | Ir-nahash |  | 0 |
-| Ir–shemesh | Ir-shemesh |  | 0 |
-| Ishbi–benob | Ishbi-benob |  | 0 |
-| Ish–tob | Ish-tob |  | 0 |
-| Ittah–kazin | Ittah-kazin |  | 0 |
-| I–chabod | I-chabod |  | 0 |
-| I–chabod’s | I-chabod’s |  | 0 |
-| JEHOVAH–nissi | JEHOVAH-nissi |  | 0 |
-| Jaare–oregim | Jaare-oregim |  | 0 |
-| Jabesh–gilead | Jabesh-gilead |  | 0 |
-| Jashubi–lehem | Jashubi-lehem |  | 0 |
-| Jegar–sahadutha | Jegar-sahadutha |  | 0 |
-| Jehovah–jireh | Jehovah-jireh |  | 0 |
-| Jehovah–shalom | Jehovah-shalom |  | 0 |
-| Jiphthah–el | Jiphthah-el |  | 0 |
-| Jonath–elem–rechokim | Jonath-elem-rechokim |  | 0 |
-| Jushab–hesed | Jushab-hesed |  | 0 |
-| Kadesh–barnea | Kadesh-barnea |  | 0 |
-| Kedesh–naphtali | Kedesh-naphtali |  | 0 |
-| Keren–happuch | Keren-happuch |  | 0 |
-| Kibroth–hattaavah | Kibroth-hattaavah |  | 0 |
-| Kirjath–arba | Kirjath-arba |  | 0 |
-| Kirjath–arim | Kirjath-arim |  | 0 |
-| Kirjath–baal | Kirjath-baal |  | 0 |
-| Kirjath–huzoth | Kirjath-huzoth |  | 0 |
-| Kirjath–jearim | Kirjath-jearim |  | 0 |
-| Kirjath–sannah | Kirjath-sannah |  | 0 |
-| Kirjath–sepher | Kirjath-sepher |  | 0 |
-| Kir–haresh | Kir-haresh |  | 0 |
-| Kir–heres | Kir-heres |  | 0 |
-| Lahai–roi | Lahai-roi |  | 0 |
-| Lo–ammi | Lo-ammi |  | 0 |
-| Lo–debar | Lo-debar |  | 0 |
-| Lo–ruhamah | Lo-ruhamah |  | 0 |
-| Maaleh–acrabbim | Maaleh-acrabbim |  | 0 |
-| Magor–missabib | Magor-missabib |  | 0 |
-| Mahaneh–dan | Mahaneh-dan |  | 0 |
-| Maher–shalal–hash–baz | Maher-shalal-hash-baz |  | 0 |
-| Malchi–shua | Malchi-shua |  | 0 |
-| Melchi–shua | Melchi-shua |  | 0 |
-| Meribah–Kadesh | Meribah-Kadesh |  | 0 |
-| Merib–baal | Merib-baal |  | 0 |
-| Merodach–baladan | Merodach-baladan |  | 0 |
-| Metheg–ammah | Metheg-ammah |  | 0 |
-| Me–jarkon | Me-jarkon |  | 0 |
-| Migdal–el | Migdal-el |  | 0 |
-| Migdal–gad | Migdal-gad |  | 0 |
-| Misrephoth–maim | Misrephoth-maim |  | 0 |
-| Moresheth–gath | Moresheth-gath |  | 0 |
-| Muth–labben | Muth-labben |  | 0 |
-| Nathan–melech | Nathan-melech |  | 0 |
-| Nebuzar–adan | Nebuzar-adan |  | 0 |
-| Nergal–sharezer | Nergal-sharezer |  | 0 |
-| Obed–edom | Obed-edom |  | 0 |
-| Padan–aram | Padan-aram |  | 0 |
-| Pahath–moab | Pahath-moab |  | 0 |
-| Pas–dammim | Pas-dammim |  | 0 |
-| Perez–uzza | Perez-uzza |  | 0 |
-| Perez–uzzah | Perez-uzzah |  | 0 |
-| Pharaoh–hophra | Pharaoh-hophra |  | 0 |
-| Pharaoh–necho | Pharaoh-necho |  | 0 |
-| Pharaoh–nechoh | Pharaoh-nechoh |  | 0 |
-| Pi–hahiroth | Pi-hahiroth |  | 0 |
-| Poti–pherah | Poti-pherah |  | 0 |
-| Rab–mag | Rab-mag |  | 0 |
-| Rab–saris | Rab-saris |  | 0 |
-| Rab–shakeh | Rab-shakeh |  | 0 |
-| Ramathaim–zophim | Ramathaim-zophim |  | 0 |
-| Ramath–lehi | Ramath-lehi |  | 0 |
-| Ramath–mizpeh | Ramath-mizpeh |  | 0 |
-| Ramoth–gilead | Ramoth-gilead |  | 0 |
-| Regem–melech | Regem-melech |  | 0 |
-| Remmon–methoar | Remmon-methoar |  | 0 |
-| Rimmon–parez | Rimmon-parez |  | 0 |
-| Romamti–ezer | Romamti-ezer |  | 0 |
-| Ru–hamah | Ru-hamah |  | 0 |
-| Samgar–nebo | Samgar-nebo |  | 0 |
-| Sela–hammahlekoth | Sela-hammahlekoth |  | 0 |
-| Shear–jashub | Shear-jashub |  | 0 |
-| Shethar–boznai | Shethar-boznai |  | 0 |
-| Shihor–libnath | Shihor-libnath |  | 0 |
-| Shimron–meron | Shimron-meron |  | 0 |
-| Shoshannim–Eduth | Shoshannim-Eduth |  | 0 |
-| Shushan–eduth | Shushan-eduth |  | 0 |
-| Succoth–benoth | Succoth-benoth |  | 0 |
-| Syria–damascus | Syria-damascus |  | 0 |
-| Syria–maachah | Syria-maachah |  | 0 |
-| Taanath–shiloh | Taanath-shiloh |  | 0 |
-| Tahtim–hodshi | Tahtim-hodshi |  | 0 |
-| Tel–abib | Tel-abib |  | 0 |
-| Tel–haresha | Tel-haresha |  | 0 |
-| Tel–harsa | Tel-harsa |  | 0 |
-| Tel–melah | Tel-melah |  | 0 |
-| Tiglath–pileser | Tiglath-pileser |  | 0 |
-| Tilgath–pilneser | Tilgath-pilneser |  | 0 |
-| Timnath–heres | Timnath-heres |  | 0 |
-| Timnath–serah | Timnath-serah |  | 0 |
-| Tob–adonijah | Tob-adonijah |  | 0 |
-| Tubal–cain | Tubal-cain |  | 0 |
-| Uzzen–sherah | Uzzen-sherah |  | 0 |
-| Zaphnath–paaneah | Zaphnath-paaneah |  | 0 |
-| Zareth–shahar | Zareth-shahar |  | 0 |
 
 ## Old spellings (shew → show)
 
@@ -967,11 +712,9 @@ The old “-eth” ending, the forerunner of today’s “-s”: “he believeth
 | believeth | believes |  | 47 |
 | belongeth | belongs |  | 23 |
 | bendeth | bends |  | 3 |
-| Ben–zoheth | Ben-zoheth |  | 0 |
 | bereaveth | bereaves |  | 1 |
 | beseecheth | beseeches |  | 1 |
 | bestoweth | bestows |  | 1 |
-| Beth–azmaveth | Beth-azmaveth |  | 0 |
 | betrayeth | betrays |  | 4 |
 | bewaileth | bewails |  | 1 |
 | bewrayeth | bewrays |  | 3 |
@@ -1238,15 +981,12 @@ The old “-eth” ending, the forerunner of today’s “-s”: “he believeth
 | inheriteth | inherits |  | 1 |
 | instructeth | instructs |  | 1 |
 | intermeddleth | intermeddls |  | 1 |
-| Ish–bosheth | Ish-bosheth |  | 0 |
 | issueth | issues |  | 1 |
 | judgeth | judges |  | 18 |
 | justifieth | justifies |  | 5 |
 | keepeth | keeps |  | 55 |
 | killeth | kills |  | 25 |
 | kindleth | kindles |  | 4 |
-| Kir–haraseth | Kir-haraseth |  | 0 |
-| Kir–hareseth | Kir-hareseth |  | 0 |
 | knocketh | knocks |  | 4 |
 | knoweth | knows |  | 131 |
 | laboureth | labours |  | 9 |
@@ -1342,7 +1082,6 @@ The old “-eth” ending, the forerunner of today’s “-s”: “he believeth
 | pineth | pines |  | 1 |
 | pisseth | pisses |  | 6 |
 | pitieth | pities |  | 3 |
-| Pi–beseth | Pi-beseth |  | 0 |
 | planteth | plants |  | 8 |
 | playeth | plays |  | 1 |
 | pleadeth | pleads |  | 3 |
