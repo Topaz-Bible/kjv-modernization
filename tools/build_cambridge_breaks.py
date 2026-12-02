@@ -11,7 +11,9 @@ BSB's are made (topaz/scripts/bsb_pass2_usfm.py):
   \\b               stanza_break inside poetry, paragraph outside it
 
 A break is placed right after the KJV word that matches the last word before it (the two texts differ
-in a few words; the words are matched in order).
+in a few words; the words are matched in order). Words the two print differently but spell with the
+same letters ("evildoers" / "evil doers", "to day" / "today") are stepped over letter by letter, so the
+break still opens the same line.
 
 Scrivener sets every Psalm line at one level. A Psalm line takes its level (1, or 2 for the second line
 of a pair, set in a step) from the BSB line its Hebrew words fall in: the first KJV word whose Strong's
@@ -133,8 +135,24 @@ def main():
                     else:
                         # Right after the last matched word before the break, so a word the two texts
                         # word differently ("or who" / "And who") goes with the line it opens.
-                        prev = next((m[j] for j in range(off - 1, -1, -1) if j in m), None)
-                        n = prev + 1 if prev is not None and prev < body[-1]['n'] else None
+                        pj = next((j for j in range(off - 1, -1, -1) if j in m), None)
+                        prev = m[pj] if pj is not None else body[0]['n'] - 1
+                        # Unmatched words between that word and the break are spelled or joined
+                        # differently ("evildoers" / "evil doers"): step over the KJV words that
+                        # spell the same letters, so the break still opens the same line.
+                        gap = ''.join(norm(w) for w in rec['words'][(pj + 1 if pj is not None else 0):off])
+                        n, got = prev + 1, ''
+                        if gap:
+                            nums = {t['n']: norm(t['t']) for t in body}
+                            k = prev + 1
+                            while k in nums and len(got) < len(gap) and gap.startswith(got + nums[k]):
+                                got += nums[k]
+                                k += 1
+                            if got == gap:
+                                n = k
+                        if m.get(off) is not None and got != gap:
+                            n = m[off]  # the break's own word is matched: trust it
+                        n = n if n <= body[-1]['n'] else None
                         if n is None:
                             problems.append(f'{bk} {key[0]}:{key[1]}: break before word {off + 1} not placed')
                             continue

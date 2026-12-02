@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- **Poetry lines fixed where Scrivener joins words the KJV splits** (26 lines in 22 verses): "of evildoers; / And will
+  not sit" had put the break before "evil" (Psalm 26:5). The builder now steps over words spelled with
+  the same letters ("evildoers" / "evil doers", "caterpiller", "dwellingplace"), so each line opens
+  where Scrivener's does. A few Psalm lines also take new levels from the current BSB. KJV package 586.7.
 - **Punctuation is now a published layer** (`punctuation/`): the 17,007 KJVo punctuation edits, the
   verse starts and sentence starts, and every review table, with how each mark was decided. Rebuilt by
   `tools/export_punctuation.py`.
