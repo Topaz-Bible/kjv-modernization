@@ -159,6 +159,9 @@ def main():
     edits = []
     for r in json.load(open(REPO / 'names' / 'names.json'))['changes']:
         edits.append(edit(r['book'], r['chapter'], r['verse'], r['word'], r['kjv'], r['modernized'], 'name'))
+    # Capitals moved by hand: a given name ("called the Valley of Achor") and a lowered "That".
+    for r in csv.DictReader(open(REPO / 'names' / 'case-by-hand.csv')):
+        edits.append(edit(r['book'], int(r['chapter']), int(r['verse']), int(r['word']), r['kjv'], r['modernized'], 'case'))
     for r in csv.DictReader(open(REPO / 'quotes' / 'that-by-hand.csv')):
         edits.append(edit(r['book'], int(r['chapter']), int(r['verse']), int(r['word']), r['kjv'], r['modernized'], 'case'))
     thats = that_edits()
