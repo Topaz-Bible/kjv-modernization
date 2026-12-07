@@ -22,7 +22,7 @@ Changes are made only to the marks around words, never to the words themselves:
 
 | Change | Count | Example |
 |---|---:|---|
-| Colons and semicolons take today's weight | most of the 17,007 edits | "Let there be light: and there was light" → "Let there be light, and there was light" |
+| Colons and semicolons take today's weight | most of the 17,008 edits | "Let there be light: and there was light" → "Let there be light, and there was light" |
 | Verse starts lowered mid-sentence | 4,955 candidates | "in my prayers, / Hearing of thy love" → "hearing" (Philemon 4–5) |
 | A capital after a mid-verse **?** or **!** | 1,111 | "what is to be done for you? Would you be spoken for" (2 Kings 4:13) |
 | Clause-by-clause questions joined | 254 | "How great are his signs, and how mighty are his wonders!" (Daniel 4:3) |

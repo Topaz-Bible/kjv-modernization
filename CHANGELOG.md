@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **James 2:5 takes a colon**: "Hearken, my beloved brethren: Has not God chosen". The KJV's comma was too
+  weak before a whole question with its own capital. KJV package 588.4.
 - **James 2:18 quotes the objector**: "Yea, a man may say, “You have faith, and I have works.”"
 - **Psalm line levels follow Scrivener's lines** (311 verses): a verse's opening line sits out, later
   lines step in, and a line steps back out only where a second couplet starts in the same verse
@@ -12,7 +14,7 @@
   not sit" had put the break before "evil" (Psalm 26:5). The builder now steps over words spelled with
   the same letters ("evildoers" / "evil doers", "caterpiller", "dwellingplace"), so each line opens
   where Scrivener's does. A few Psalm lines also take new levels from the current BSB. KJV package 586.7.
-- **Punctuation is now a published layer** (`punctuation/`): the 17,007 KJVo punctuation edits, the
+- **Punctuation is now a published layer** (`punctuation/`): the 17,008 KJVo punctuation edits, the
   verse starts and sentence starts, and every review table, with how each mark was decided. Rebuilt by
   `tools/export_punctuation.py`.
 - **Given names take capitals, not a comma and "The"** (12 places): "was called, The valley of Achor"

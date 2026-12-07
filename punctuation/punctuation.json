@@ -41557,6 +41557,20 @@
    "location": {
     "book_id": "JAS",
     "chapter": 2,
+    "verse": 5,
+    "token": 4
+   },
+   "match": {
+    "a": ","
+   },
+   "replace": {
+    "a": ":"
+   }
+  },
+  {
+   "location": {
+    "book_id": "JAS",
+    "chapter": 2,
     "verse": 8,
     "token": 20
    },
