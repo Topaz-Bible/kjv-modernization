@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **62 verses punctuated like James 2:5**: 39 take a colon before a full sentence with its own capital
+  ("This only would I learn of you: Received you the Spirit", Galatians 3:2), and 23 lose a capital in
+  mid-sentence ("This is my commandment, that you love one another", John 15:12). KJV package 588.5.
 - **James 2:5 takes a colon**: "Hearken, my beloved brethren: Has not God chosen". The KJV's comma was too
   weak before a whole question with its own capital. KJV package 588.4.
 - **James 2:18 quotes the objector**: "Yea, a man may say, “You have faith, and I have works.”"
