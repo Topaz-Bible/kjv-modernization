@@ -1,7 +1,7 @@
 # KJV quotation marks
 
 The KJV has no quotation marks. This folder holds the quote regions for it: where each speech or
-quoted saying starts and stops, and how deeply it is nested. The KJVo shows them (7,606 regions), and
+quoted saying starts and stops, and how deeply it is nested. The KJVo shows them (7,605 regions), and
 review continues tier by tier. Nothing here changes a word of the KJV: the marks are laid over the text
 when it is shown, the same way the spelling rules are.
 

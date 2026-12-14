@@ -2,6 +2,25 @@
 
 ## Unreleased
 
+Nothing yet.
+
+## 1.4.0 — 2026-12-14
+
+The KJVo now has every layer it was planned with except headings. Version 1.3.0 published word forms only; this one adds the rest, and brings the word list up to date.
+
+- **Quotation marks** around speech and sayings: 7,605 quotes, up to four deep, carried over from the BSB and read against the NIV and ESV. Still being reviewed.
+- **Punctuation** at today's weights: 17,047 edits, 4,955 verse starts and 1,111 sentence starts.
+- **Names** in their modern spelling, and Old Testament names in the New Testament (Elias → Elijah): 1,059 words.
+- **Paragraphs and poetry** from the Cambridge Paragraph Bible (1873).
+- **Words written as one or two, as today**: *can not* and *canst not* → *cannot*, *every one that* → *everyone that*, *for ever* → *forever* (1,152 places); *stumblingblock* → *stumbling block* (166 places).
+- **More word forms**: *an hundred* → *a hundred*, *twain* → *two*, *vail* → *veil*, *divers* → *diverse*, *ought* → *aught* where it means "anything", and others. Now 1,287 rules and 149 single-verse exceptions, changing 42,418 words.
+
+The overlay is now called the **KJVo** ("o" for overlay). Pronouns for God stay lowercase, as the KJV prints them. Built against Topaz KJV package 1.4-primary.20261110.588.7.
+
+### Every change, newest first
+
+Some early entries describe choices later reversed (capitals for God, the name "KJVm"); the newest entry is the one that stands.
+
 - **More words written as one** (195 places, `words/joins.csv`). *Canst not* → *cannot* (15 places, left
   as "can not" until now) and the KJV's one *can not* (Isaiah 38:18); *every one that* → *everyone that*
   (109); *any whither*, *no whither* → *anywhere*, *nowhere*; *under foot* → *underfoot* (12); and

@@ -38,10 +38,10 @@ standardized its spelling and punctuation; that 1769 text is what people call
 
 | Layer | What it does | Size | Status |
 |---|---|---|---|
-| [Word forms](words/) | *thou* → *you*, *believeth* → *believes*, *spake* → *spoke*, *shew* → *show*, *divers* → *diverse*, *stumblingblock* → *stumbling block* | 1,287 rules, 149 single-verse exceptions; 42,418 words changed | **In the KJVo** |
-| [Punctuation](punctuation/) | The KJV's marks given today's weights: colons and semicolons, run-on sentences, mid-sentence capitals, dashes | 17,007 edits; 4,955 verse starts; 1,111 sentence starts | **In the KJVo** |
-| [Quotation marks](quotes/) | " " and ' ' around speech, sayings and words used as words, carried over from the BSB and read against the NIV and ESV | 7,606 quotes | **In the KJVo**, still being reviewed |
-| [Names](names/) | Old Testament names in the New Testament take their Old Testament spelling (*Elias* → *Elijah*, *Esaias* → *Isaiah*); given names take capitals ("called the Valley of Achor") | 1,059 names; 45 capitals | **In the KJVo** |
+| [Word forms](words/) | *thou* → *you*, *believeth* → *believes*, *spake* → *spoke*, *shew* → *show*, *divers* → *diverse*, *stumblingblock* → *stumbling block*, *can not* → *cannot* | 1,287 rules, 149 single-verse exceptions, 1,152 joined pairs; 42,418 words changed | **In the KJVo** |
+| [Punctuation](punctuation/) | The KJV's marks given today's weights: colons and semicolons, run-on sentences, mid-sentence capitals, dashes | 17,047 edits; 4,955 verse starts; 1,111 sentence starts | **In the KJVo** |
+| [Quotation marks](quotes/) | " " and ' ' around speech, sayings and words used as words, carried over from the BSB and read against the NIV and ESV | 7,605 quotes | **In the KJVo**, still being reviewed |
+| [Names](names/) | Old Testament names in the New Testament take their Old Testament spelling (*Elias* → *Elijah*, *Esaias* → *Isaiah*); given names take capitals ("called the Valley of Achor") | 1,059 names; 69 capitals | **In the KJVo** |
 | [Paragraphs and poetry](breaks/) | The *Cambridge Paragraph Bible*'s (1873) paragraphs, poetry lines and stanzas | whole Bible | **In the Topaz KJV and KJVo** |
 | [Headings](headings/) | Section headings written for the KJV | | Planned |
 

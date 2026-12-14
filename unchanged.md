@@ -139,10 +139,9 @@ manuscripts (*Heleb* → *Heled*). Those are listed in `tools/build_names.py`.
 
 ## Capitals for God
 
-He, Him, Thou, Thy… are capitalized only where they can be paired one to one with the BSB's, by
-order or through the Hebrew or Greek word. **1,064 verses are left lowercase** because a guess could
-capitalize the wrong person; 943 of them are *he, him, his*, where a verse often has God and a person
-both as "he". See [`capitals/review.md`](capitals/review.md).
+Pronouns for God stay lowercase, as the KJV prints them: "he leadeth me beside the
+still waters" → "he leads me" (Psalm 23:2), not "He". Most modern Bibles don't capitalize them either, and deciding who each "he" is would be
+interpretation. A layer that did it is kept, switched off, in [`capitals/`](capitals/README.md).
 
 ## Quotation marks
 
