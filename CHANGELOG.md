@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **More words written as one** (195 places, `words/joins.csv`). *Canst not* → *cannot* (15 places, left
+  as "can not" until now) and the KJV's one *can not* (Isaiah 38:18); *every one that* → *everyone that*
+  (109); *any whither*, *no whither* → *anywhere*, *nowhere*; *under foot* → *underfoot* (12); and
+  leftovers the KJV mostly prints as one word itself: *highway, daytime, handbreadth, doorpost, madman,
+  evildoers, hailstones, lifetime, housetop, noonday* and others. A joins row can now be limited to
+  certain verses or to the word that follows. KJV package 588.7.
 - **62 verses punctuated like James 2:5**: 39 take a colon before a full sentence with its own capital
   ("This only would I learn of you: Received you the Spirit", Galatians 3:2), and 23 lose a capital in
   mid-sentence ("This is my commandment, that you love one another", John 15:12). KJV package 588.5.

@@ -74,16 +74,21 @@ kept by a single-verse exception, since it ends a phrase but means *besides*) an
 
 ## Two words that are one today
 
-The KJVo writes *to day* → *today*, *for ever* → *forever* and 15 more ([`words/joins.csv`](words/joins.csv)).
-These pairs stay two words, because often they aren't the compound:
+The KJVo writes *to day* → *today*, *for ever* → *forever*, *can not* → *cannot* and more
+([`words/joins.csv`](words/joins.csv)). These stay two words, because they aren't the compound, or not always:
 
 | KJV | Why not join it | Example |
 |---|---|---|
-| every one | often "each one", not "everyone" | "every one that findeth me shall slay me" (Genesis 4:14) |
-| any more | often "any longer" | "neither shall all flesh be cut off any more" (Genesis 9:11) |
+| every one | often "each one". Joined only before *that*, *which* or *who* ("everyone that asks receives", Matthew 7:8), and not of Laban's goats (Genesis 30:33, 35) | "they shall flee every one to his own land" (Jeremiah 50:16) |
+| any one | "any single one" of a set. Joined in the 5 places it means a person | "any one of these abominable customs" (Leviticus 18:30) |
+| any more | *anymore* is mainly American, and the KJVo keeps British spelling (*honour*) | "neither shall they learn war any more" (Isaiah 2:4) |
+| in to, on to, up on | two words doing two jobs: "went in" + "to cover" | "Saul went in to cover his feet" (1 Samuel 24:3) |
+| from day to day | a span of days, not "today" | "shew forth from day to day his salvation" (1 Chronicles 16:23) |
+| a while | still two words after *for* and *after* | "which for a while believe" (Luke 8:13) |
+| in like wise | "in the same way", not "likewise" | "I in like wise will tell you" (Matthew 21:24) |
 | in ward | "in custody", not "inward" | "put them in ward" (Genesis 40:3) |
 | head stone | the top stone of a building; a *headstone* is now a grave marker | "the head stone of the corner" (Psalm 118:22) |
-| high way, up on, near by | don't consistently mean the one-word form | |
+| near by | "come near" + "by" | "caused the tribe of Benjamin to come near by their families" (1 Samuel 10:21) |
 
 None is joined where punctuation, a line break or a quotation mark falls between the two words.
 

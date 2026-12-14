@@ -26,11 +26,13 @@ The King James text itself is never edited. These rules are a display layer: the
 ## Words now written as one
 
 [`joins.csv`](joins.csv) lists word pairs the KJV prints as two words that are one word today: *to day*
-→ *today*, *for ever* → *forever*, *any thing* → *anything*, *strong hold* → *stronghold* (17 pairs,
-912 places). The KJVo closes up the space between them; the two words stay two words in the data, each
-with its own Strong's number. Left out on purpose: *every one* and *any more* (often still "each one",
-"any longer"), *in ward* ("in custody"), *head stone* (now a grave marker), *high way*, *up on*. Not
-where punctuation, a line break or a quotation mark falls between the two.
+→ *today*, *for ever* → *forever*, *any thing* → *anything*, *strong hold* → *stronghold*, *can not* →
+*cannot* (52 pairs, 1,152 places). The KJVo closes up the space between them; the two words stay two words in the data, each
+with its own Strong's number. Pairs are listed as the KJV prints them, so *canst not* has its own row:
+the word rules make it *can not*, and the join *cannot*. A row can be narrowed: `before` joins only with
+one of those words next (*every one* only before *that*, *which*, *who*…), `only` and `except` name
+verses. Not where punctuation, a line break or a quotation mark falls between the two. What stays two
+words, and why, is in [`../unchanged.md`](../unchanged.md).
 
 ## Words now written as two
 

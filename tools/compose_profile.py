@@ -106,10 +106,13 @@ def split_rules():
 def join_edits(quotes):
     """Word pairs written as one word today ("to day" → "today"), set close up in the KJVo.
 
-    Not where punctuation, a line break or a quotation mark falls between the two words.
+    Not where punctuation, a line break or a quotation mark falls between the two words. A row can narrow
+    itself: `before` (only with one of these words next: "every one that", not "every one of you"), `only`
+    and `except` (verses). Pairs are matched on the KJV's own words ("canst not"); the first word's own
+    rule modernizes it ("can"), and the second takes what `joined` has left ("any whither" → "any" + "where").
     """
 
-    pairs = {(r['first'], r['second']) for r in csv.DictReader(open(REPO / 'words' / 'joins.csv'))}
+    pairs = {(r['first'], r['second']): r for r in csv.DictReader(open(REPO / 'words' / 'joins.csv'))}
     # A quote that closes on the first word or opens on the second puts a mark between them.
     ends, starts = collections.defaultdict(set), collections.defaultdict(set)
     for bk, rs in quotes.items():
@@ -125,7 +128,13 @@ def join_edits(quotes):
                 T = v['tokens']
                 breaks = {m['position'] for m in v.get('markers', []) if m['type'] != 'heading'}
                 for i, (a, t) in enumerate(zip(T, T[1:])):
-                    if (a['t'].lower(), t['t']) not in pairs or a.get('a') or t.get('b') or t['n'] in breaks:
+                    row = pairs.get((a['t'].lower(), t['t']))
+                    if not row or a.get('a') or t.get('b') or t['n'] in breaks:
+                        continue
+                    if row['before'] and (t.get('a') or i + 2 >= len(T) or T[i + 2]['t'] not in row['before'].split()):
+                        continue
+                    verse = f"{bk} {c['chapter']}:{v['verse']}"
+                    if (row['only'] and verse not in row['only'].split(';')) or verse in row['except'].split(';'):
                         continue
                     # "from day to day", "night to night": a span, not "today".
                     if i and T[i - 1]['t'].lower() == t['t'].lower():
@@ -133,7 +142,8 @@ def join_edits(quotes):
                     loc = lambda x: f"{c['chapter']:03}.{v['verse']:03}:{x['n']:03}"
                     if loc(a) in ends[bk] or loc(t) in starts[bk]:
                         continue
-                    out.append(edit(bk, c['chapter'], v['verse'], t['n'], t['t'], t['t'], 'join'))
+                    second = t['t'] if row['joined'].endswith(t['t']) else row['joined'].removeprefix(a['t'].lower())
+                    out.append(edit(bk, c['chapter'], v['verse'], t['n'], t['t'], second, 'join'))
     return out
 
 

@@ -1176,8 +1176,6 @@ ROM,012.020:001,012.020:026,fix,"audit 2026-11-09: ""Therefore"" is Paul's, the 
 1CO,010.023:013,010.023:018,add,"audit 2026-11-09: the slogan again, like the first (WEB)",,,
 1CO,015.027:014,015.027:019,add,"audit 2026-11-09: ""all things are put under him"" cites the psalm (WEB)",,,
 HEB,012.027:004,012.027:004,fix,"audit 2026-11-09: the cited word is ""Yet once more"" (WEB)",012.027:004,012.027:006,
-JAS,005.012:026,005.012:026,add,"audit 2026-11-09: ""yea"" be ""yea"": both quoted (WEB)",,,
-JAS,005.012:030,005.012:030,add,"audit 2026-11-09: ""nay,"" ""nay"": both quoted (WEB)",,,
 ISA,022.015:008,022.025:037,fix,"audit 2026-11-09: ""saith the Lord"" stays outside the quote (WEB)",022.015:008,022.025:003,
 ISA,022.025:009,022.025:037,add,audit 2026-11-09: the Lord's words after the tag (WEB),,,
 ISA,045.011:013,045.013:036,fix,"audit 2026-11-09: ""saith the Lord"" stays outside the quote (WEB)",045.011:013,045.013:031,

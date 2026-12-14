@@ -2,7 +2,7 @@
 
 The Topaz Bible's “Modern overlay” option changes **42,418** of the KJV's **931,489** words (about 4.6%). It uses 1,287 word rules and 149 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
 
-Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.586.6.
+Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.588.7.
 
 ## At a glance
 
