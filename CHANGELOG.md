@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-Nothing yet.
+- **“Wherefore” → “why”** where it asks why: 150 places (147 verses), chosen from the Hebrew or Greek underneath. Where it means “therefore” it stays.
 
 ## 1.4.0 — 2026-12-14
 

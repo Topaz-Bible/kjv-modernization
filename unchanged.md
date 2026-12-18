@@ -35,7 +35,9 @@ it means. When a change would need us to choose a meaning, the KJV's word stays.
 | peradventure, howbeit, haply, kine, wroth, asunder, nigh, ere | | still read clearly, and each would need a synonym chosen | "Peradventure there be fifty righteous" (Genesis 18:24) |
 
 **Words still in use, kept as the KJV's voice:** unto, behold, lo, verily, brethren, begat, thereof,
-wherefore, wherewith. Changing them would be style, not form.
+wherefore (where it means “therefore”), wherewith. Changing them would be style, not form.
+Where “wherefore” asks *why*, it becomes “why” (150 places): that sense has left the language. The four
+“the cause wherefore” (Acts 10:21, 22:30, 23:28, 2 Maccabees 12:40) are still being looked at.
 
 **Yea and nay.** "Yea" becomes "yes" only where the Greek is ναί, *yes* (23 places). Everywhere else
 it means "indeed", "even" or "rather", and stays:

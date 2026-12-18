@@ -1,8 +1,8 @@
 # Every word the modernized KJV changes
 
-The Topaz Bible's “Modern overlay” option changes **42,418** of the KJV's **931,489** words (about 4.6%). It uses 1,287 word rules and 149 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
+The Topaz Bible's “Modern overlay” option changes **42,568** of the KJV's **931,489** words (about 4.6%). It uses 1,287 word rules and 299 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
 
-Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.588.7.
+Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.588.8.
 
 ## At a glance
 
@@ -15,7 +15,7 @@ Counts are how many times each change happens in the KJV, Apocrypha included. Ge
 | Old past tenses (spake → spoke, bare → bore) | 82 | 1,305 |
 | Old spellings (shew → show) | 134 | 2,087 |
 | Here, there and where (hither → here, from thence → from there) | 7 | 474 |
-| Single-verse exceptions | 149 | 134 changed, the rest kept as written |
+| Single-verse exceptions | 299 | 284 changed, the rest kept as written |
 
 ## Pronouns (thou, thee, ye, thy, thine, mine)
 
@@ -1355,22 +1355,44 @@ The old “-eth” ending, the forerunner of today’s “-s”: “he believeth
 
 ## Single-verse exceptions
 
-A few words are decided verse by verse. In the New Testament, “yea” becomes “yes” only where the Greek underneath is ναί (“yes”), and “nay” becomes “no” only where it is οὐ or οὐχί (“no”). Everywhere else these words mean “indeed”, “even” or “rather” (as in 1 Corinthians 2:10, “yea, the deep things of God”) and stay. In the Old Testament both stay throughout, because Hebrew has no word for “yes”. “Bare” stays “bare” where it means “naked”, and “thine” becomes “yours” in a few places where it stands alone.
+A few words are decided verse by verse. In the New Testament, “yea” becomes “yes” only where the Greek underneath is ναί (“yes”), and “nay” becomes “no” only where it is οὐ or οὐχί (“no”). Everywhere else these words mean “indeed”, “even” or “rather” (as in 1 Corinthians 2:10, “yea, the deep things of God”) and stay. In the Old Testament both stay throughout, because Hebrew has no word for “yes”. “Wherefore” becomes “why” where it asks why (150 places, found from the Hebrew or Greek underneath: לָמָּה, מַדּוּעַ, τί); where it means “therefore” it stays. “Bare” stays “bare” where it means “naked”, and “thine” becomes “yours” in a few places where it stands alone.
 
 | Verse | KJV | Shown as |
 |---|---|---|
+| Genesis 18:13 | wherefore | why |
+| Genesis 24:31 | wherefore | why |
+| Genesis 26:27 | wherefore | why |
+| Genesis 29:25 | wherefore | why |
+| Genesis 31:27 | wherefore | why |
+| Genesis 31:30 | wherefore | why |
 | Genesis 31:32 | thine | yours |
+| Genesis 32:29 | wherefore | why |
 | Genesis 39:6 | ought | aught |
+| Genesis 40:7 | wherefore | why |
+| Genesis 43:6 | wherefore | why |
+| Genesis 44:4 | wherefore | why |
+| Genesis 44:7 | wherefore | why |
 | Genesis 47:18 | ought | aught |
+| Genesis 47:19 | wherefore | why |
+| Exodus 2:13 | wherefore | why |
+| Exodus 5:4 | wherefore | why |
 | Exodus 5:8 | ought | aught |
 | Exodus 5:11 | ought | aught |
+| Exodus 5:14 | wherefore | why |
+| Exodus 5:15 | wherefore | why |
 | Exodus 5:19 | ought | aught |
+| Exodus 5:22 | wherefore | why |
 | Exodus 12:46 | ought | aught |
+| Exodus 14:11 | wherefore | why |
+| Exodus 14:15 | wherefore | why |
+| Exodus 17:2 | wherefore | why |
+| Exodus 17:3 | wherefore | why |
 | Exodus 22:14 | ought | aught |
 | Exodus 24:12 | tables | tablets |
 | Exodus 29:34 | ought | aught |
 | Exodus 31:18 | tables | tablets |
 | Exodus 31:18 | tables | tablets |
+| Exodus 32:12 | wherefore | why |
 | Exodus 32:15 | tables | tablets |
 | Exodus 32:15 | tables | tablets |
 | Exodus 32:16 | tables | tablets |
@@ -1383,6 +1405,7 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Exodus 34:4 | tables | tablets |
 | Exodus 34:28 | tables | tablets |
 | Exodus 34:29 | tables | tablets |
+| Leviticus 10:17 | wherefore | why |
 | Leviticus 11:25 | ought | aught |
 | Leviticus 13:45 | bare | bare (unchanged) |
 | Leviticus 13:55 | bare | bare (unchanged) |
@@ -1390,9 +1413,21 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Leviticus 25:14 | ought | aught |
 | Leviticus 25:14 | ought | aught |
 | Leviticus 27:31 | ought | aught |
+| Numbers 9:7 | wherefore | why |
+| Numbers 11:11 | wherefore | why |
+| Numbers 11:11 | wherefore | why |
+| Numbers 12:8 | wherefore | why |
+| Numbers 14:3 | wherefore | why |
+| Numbers 14:41 | wherefore | why |
 | Numbers 15:24 | ought | aught |
 | Numbers 15:30 | ought | aught |
+| Numbers 16:3 | wherefore | why |
+| Numbers 20:5 | wherefore | why |
+| Numbers 21:5 | wherefore | why |
+| Numbers 22:32 | wherefore | why |
+| Numbers 22:37 | wherefore | why |
 | Numbers 30:6 | ought | aught |
+| Numbers 32:7 | wherefore | why |
 | Deuteronomy 4:2 | ought | aught |
 | Deuteronomy 4:13 | tables | tablets |
 | Deuteronomy 5:22 | tables | tablets |
@@ -1414,34 +1449,74 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Deuteronomy 15:3 | thine | yours |
 | Deuteronomy 26:14 | ought | aught |
 | Deuteronomy 26:14 | ought | aught |
+| Deuteronomy 29:24 | wherefore | why |
 | Deuteronomy 30:4 | thine | yours |
+| Joshua 7:7 | wherefore | why |
+| Joshua 7:10 | wherefore | why |
+| Joshua 9:22 | wherefore | why |
 | Joshua 21:45 | ought | aught |
+| Judges 12:1 | wherefore | why |
+| Judges 12:3 | wherefore | why |
 | Ruth 1:17 | ought | aught |
+| Isaiah 5:4 | wherefore | why |
 | Isaiah 30:8 | table | tablet |
 | Isaiah 32:11 | bare | bare (unchanged) |
 | Isaiah 47:2 | bare | bare (unchanged) |
+| Isaiah 50:2 | wherefore | why |
 | Isaiah 52:10 | bare | bare (unchanged) |
+| Isaiah 55:2 | wherefore | why |
+| Isaiah 58:3 | wherefore | why |
+| Isaiah 58:3 | wherefore | why |
+| Isaiah 63:2 | wherefore | why |
+| Jeremiah 2:29 | wherefore | why |
+| Jeremiah 2:31 | wherefore | why |
+| Jeremiah 5:19 | wherefore | why |
+| Jeremiah 12:1 | wherefore | why |
+| Jeremiah 12:1 | wherefore | why |
+| Jeremiah 13:22 | wherefore | why |
 | Jeremiah 13:22 | bare | bare (unchanged) |
+| Jeremiah 16:10 | wherefore | why |
 | Jeremiah 17:1 | table | tablet |
+| Jeremiah 20:18 | wherefore | why |
+| Jeremiah 22:8 | wherefore | why |
+| Jeremiah 22:28 | wherefore | why |
+| Jeremiah 27:17 | wherefore | why |
+| Jeremiah 30:6 | wherefore | why |
+| Jeremiah 32:3 | wherefore | why |
 | Jeremiah 32:7 | thine | yours |
+| Jeremiah 40:15 | wherefore | why |
+| Jeremiah 44:7 | wherefore | why |
+| Jeremiah 46:5 | wherefore | why |
+| Jeremiah 49:4 | wherefore | why |
 | Jeremiah 49:10 | bare | bare (unchanged) |
 | Ezekiel 16:7 | bare | bare (unchanged) |
 | Ezekiel 16:22 | bare | bare (unchanged) |
 | Ezekiel 16:39 | bare | bare (unchanged) |
+| Ezekiel 21:7 | wherefore | why |
 | Ezekiel 23:29 | bare | bare (unchanged) |
 | Joel 1:7 | bare | bare (unchanged) |
+| Joel 2:17 | wherefore | why |
+| Psalm 10:13 | wherefore | why |
+| Psalm 44:24 | wherefore | why |
+| Psalm 49:5 | wherefore | why |
 | Psalm 71:16 | thine | yours |
+| Psalm 79:10 | wherefore | why |
+| Psalm 89:47 | wherefore | why |
+| Psalm 115:2 | wherefore | why |
 | Matthew 5:23 | ought | aught |
 | Matthew 5:37 | yea | yes |
 | Matthew 5:37 | yea | yes |
 | Matthew 5:37 | nay | no |
 | Matthew 5:37 | nay | no |
+| Matthew 9:4 | wherefore | why |
 | Matthew 9:28 | yea | yes |
 | Matthew 11:9 | yea | yes |
 | Matthew 13:29 | nay | no |
 | Matthew 13:51 | yea | yes |
+| Matthew 14:31 | wherefore | why |
 | Matthew 21:3 | ought | aught |
 | Matthew 21:16 | yea | yes |
+| Matthew 26:50 | wherefore | why |
 | Mark 7:12 | ought | aught |
 | Mark 8:23 | ought | aught |
 | Mark 11:25 | ought | aught |
@@ -1453,7 +1528,9 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Luke 13:3 | nay | no |
 | Luke 13:5 | nay | no |
 | Luke 16:30 | nay | no |
+| Luke 19:23 | wherefore | why |
 | John 7:12 | nay | no |
+| John 9:27 | wherefore | why |
 | John 11:27 | yea | yes |
 | John 17:10 | thine | yours |
 | John 17:10 | thine | yours |
@@ -1463,9 +1540,12 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Acts 5:8 | yea | yes |
 | Acts 14:6 | ware | aware |
 | Acts 16:37 | nay | no |
+| Acts 19:32 | wherefore | why |
+| Acts 22:24 | wherefore | why |
 | Acts 22:27 | yea | yes |
 | Acts 24:19 | ought | aught |
 | Romans 3:27 | nay | no |
+| Romans 9:32 | wherefore | why |
 | 1 Corinthians 15:37 | bare | bare (unchanged) |
 | 2 Corinthians 1:17 | yea | yes |
 | 2 Corinthians 1:17 | yea | yes |
@@ -1479,6 +1559,7 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | 2 Corinthians 1:20 | yea | yes |
 | 2 Corinthians 3:3 | tables | tablets |
 | 2 Corinthians 3:3 | tables | tablets |
+| 2 Corinthians 11:11 | wherefore | why |
 | Philemon 1:18 | ought | aught |
 | Philemon 1:20 | yea | yes |
 | James 5:12 | yea | yes |
@@ -1486,27 +1567,96 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | James 5:12 | nay | no |
 | James 5:12 | nay | no |
 | Revelation 14:13 | yea | yes |
+| Revelation 17:7 | wherefore | why |
 | Sirach 13:3 | withal | withal (unchanged) |
 | Sirach 13:5 | bare | bare (unchanged) |
+| Sirach 39:17 | wherefore | why |
+| Sirach 39:21 | wherefore | why |
+| Sirach 51:24 | wherefore | why |
+| HAB 1:13 | wherefore | why |
+| 1KI 1:41 | wherefore | why |
 | HAB 2:2 | tables | tablets |
+| 1MA 2:7 | wherefore | why |
+| MAL 2:14 | wherefore | why |
+| MAL 2:15 | wherefore | why |
+| 2SA 2:22 | wherefore | why |
+| 1SA 2:29 | wherefore | why |
 | PRO 3:3 | table | tablet |
+| 2SA 3:7 | wherefore | why |
+| TOB 3:9 | wherefore | why |
+| 1JN 3:12 | wherefore | why |
+| GAL 3:19 | wherefore | why |
+| JOB 3:20 | wherefore | why |
 | 2SA 3:35 | ought | aught |
+| LAM 3:39 | wherefore | why |
+| TOB 4:2 | wherefore | why |
+| 1SA 4:3 | wherefore | why |
+| 2ES 4:12 | wherefore | why |
 | 2TI 4:15 | ware | aware |
+| 2KI 4:23 | wherefore | why |
+| 2ES 4:23 | wherefore | why |
+| 2ES 4:33 | wherefore | why |
+| ECC 5:6 | wherefore | why |
+| 2KI 5:8 | wherefore | why |
 | 2CH 5:10 | tables | tablets |
+| LAM 5:20 | wherefore | why |
+| 2ES 5:35 | wherefore | why |
+| 2ES 5:52 | wherefore | why |
+| 1SA 6:6 | wherefore | why |
 | PRO 7:3 | table | tablet |
+| 2ES 7:41 | wherefore | why |
 | JDT 8:5 | ware | wore |
 | 1KI 8:9 | tables | tablets |
 | 1MA 8:22 | tables | tablets |
+| 1MA 8:31 | wherefore | why |
 | HEB 9:4 | tables | tablets |
+| 2KI 9:11 | wherefore | why |
+| 1SA 9:21 | wherefore | why |
+| 2ES 9:40 | wherefore | why |
+| JOB 10:2 | wherefore | why |
+| JOB 10:18 | wherefore | why |
+| DAN 10:20 | wherefore | why |
+| 2ES 10:38 | wherefore | why |
+| JDT 11:3 | wherefore | why |
+| 2SA 11:20 | wherefore | why |
 | 1SA 12:4 | ought | aught |
 | 1SA 12:5 | ought | aught |
+| 2SA 12:9 | wherefore | why |
+| 2SA 12:23 | wherefore | why |
+| JOB 13:14 | wherefore | why |
+| JOB 13:24 | wherefore | why |
+| 2ES 13:51 | wherefore | why |
 | 2SA 14:10 | ought | aught |
+| 2SA 14:13 | wherefore | why |
 | 1MA 14:18 | tables | tablets |
 | 2SA 14:19 | ought | aught |
 | 1MA 14:27 | tables | tablets |
+| 2SA 14:31 | wherefore | why |
+| 2SA 14:32 | wherefore | why |
 | 1MA 14:48 | tables | tablets |
+| 1SA 15:19 | wherefore | why |
+| 2SA 15:19 | wherefore | why |
+| 2SA 16:10 | wherefore | why |
+| PRO 17:16 | wherefore | why |
+| JOB 18:3 | wherefore | why |
+| 2SA 18:22 | wherefore | why |
+| 1SA 19:5 | wherefore | why |
+| 2SA 19:12 | wherefore | why |
+| 2SA 19:25 | wherefore | why |
+| 2SA 19:35 | wherefore | why |
+| 2SA 19:42 | wherefore | why |
+| 1SA 20:27 | wherefore | why |
+| 1SA 20:32 | wherefore | why |
+| JOB 21:7 | wherefore | why |
+| 1SA 21:14 | wherefore | why |
 | 1CH 21:24 | thine | yours |
+| 1SA 24:9 | wherefore | why |
+| 2SA 24:21 | wherefore | why |
 | 1SA 25:7 | ought | aught |
+| 1SA 26:15 | wherefore | why |
+| 1SA 26:18 | wherefore | why |
+| 1SA 28:9 | wherefore | why |
+| 1SA 28:16 | wherefore | why |
 | 1SA 30:22 | ought | aught |
 
 ## What is not changed

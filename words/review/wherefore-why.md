@@ -1,6 +1,6 @@
 # “Wherefore” that means “why”
 
-A review list, not yet applied (2026-12-18). The KJV has 462 “wherefore”s, Apocrypha included. Most mean “therefore”, which is still English, and they stay. These 154 mean “why”: that sense has left the language (it survives only in “the whys and wherefores”), so they would become “why”, the way “yea” became “yes” only where the Greek says *yes*.
+Groups 1 and 2 applied 2026-12-18 (EJ); group 3 still under review. The KJV has 462 “wherefore”s, Apocrypha included. Most mean “therefore”, which is still English, and they stay. These 154 mean “why”: that sense has left the language (it survives only in “the whys and wherefores”), so they would become “why”, the way “yea” became “yes” only where the Greek says *yes*.
 
 How they were found: the Hebrew or Greek under each one (לָמָּה *lamah*, מַדּוּעַ *maddua* and עַל־מָה *al-mah*, all “why”; τί, ἱνατί “why”), checked against whether the KJV sentence is a question and whether the BSB says “why” there. Every case where those disagreed was read by hand. Many Old Testament “wherefore”s aren't yet linked to a Hebrew word; for those the why-word was found in the verse (“wherefore then” is וְלָמָּה *ve-lamah*, “and why”). The Apocrypha has no source links, so its list is by reading alone.
 

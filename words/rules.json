@@ -2,7 +2,7 @@
  "name": "Topaz Bible — KJV Modernized Word Forms",
  "licence": "CC0-1.0",
  "source_profile": "eng.bible.kjv.modernized",
- "package_version": "1.4-primary.20261110.588.7",
+ "package_version": "1.4-primary.20261110.588.8",
  "mode": "display_only",
  "matching": {
   "token_field": "t",
@@ -34,9 +34,9 @@
  },
  "stats": {
   "tokens_in_kjv": 931489,
-  "tokens_changed": 42418,
+  "tokens_changed": 42568,
   "rules": 1287,
-  "location_overrides": 149
+  "location_overrides": 299
  },
  "rules": [
   {
@@ -16944,6 +16944,2406 @@
    "replace": {
     "text": "wore"
    }
+  },
+  {
+   "id": "wherefore-why-gen-18-13-7",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 18,
+    "verse": 13,
+    "token": 7
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-gen-24-31-11",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 24,
+    "verse": 31,
+    "token": 11
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-gen-26-27-6",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 26,
+    "verse": 27,
+    "token": 6
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-gen-29-25-35",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 29,
+    "verse": 25,
+    "token": 35
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-gen-31-27-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 31,
+    "verse": 27,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-gen-31-30-18",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 31,
+    "verse": 30,
+    "token": 18
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-gen-32-29-17",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 32,
+    "verse": 29,
+    "token": 17
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-gen-40-7-18",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 40,
+    "verse": 7,
+    "token": 18
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-gen-43-6-4",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 43,
+    "verse": 6,
+    "token": 4
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-gen-44-4-34",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 44,
+    "verse": 4,
+    "token": 34
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-gen-44-7-6",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 44,
+    "verse": 7,
+    "token": 6
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-gen-47-19-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 47,
+    "verse": 19,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-exo-2-13-26",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 2,
+    "verse": 13,
+    "token": 26
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-exo-5-4-9",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 5,
+    "verse": 4,
+    "token": 9
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-exo-5-14-20",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 5,
+    "verse": 14,
+    "token": 20
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-exo-5-15-15",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 5,
+    "verse": 15,
+    "token": 15
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-exo-5-22-10",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 5,
+    "verse": 22,
+    "token": 10
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-exo-14-11-23",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 14,
+    "verse": 11,
+    "token": 23
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-exo-14-15-7",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 14,
+    "verse": 15,
+    "token": 7
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-exo-17-2-27",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 17,
+    "verse": 2,
+    "token": 27
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-exo-17-3-16",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 17,
+    "verse": 3,
+    "token": 16
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-exo-32-12-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 32,
+    "verse": 12,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-lev-10-17-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 10,
+    "verse": 17,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-num-9-7-17",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 9,
+    "verse": 7,
+    "token": 17
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-num-11-11-7",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 11,
+    "verse": 11,
+    "token": 7
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-num-11-11-14",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 11,
+    "verse": 11,
+    "token": 14
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-num-12-8-25",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 12,
+    "verse": 8,
+    "token": 25
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-num-14-3-2",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 14,
+    "verse": 3,
+    "token": 2
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-num-14-41-4",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 14,
+    "verse": 41,
+    "token": 4
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-num-16-3-37",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 16,
+    "verse": 3,
+    "token": 37
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-num-20-5-2",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 20,
+    "verse": 5,
+    "token": 2
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-num-21-5-10",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 21,
+    "verse": 5,
+    "token": 10
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-num-22-32-10",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 22,
+    "verse": 32,
+    "token": 10
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-num-22-37-16",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 22,
+    "verse": 37,
+    "token": 16
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-num-32-7-2",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 32,
+    "verse": 7,
+    "token": 2
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-deu-29-24-6",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "DEU",
+    "chapter": 29,
+    "verse": 24,
+    "token": 6
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jos-7-7-8",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JOS",
+    "chapter": 7,
+    "verse": 7,
+    "token": 8
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jos-7-10-10",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JOS",
+    "chapter": 7,
+    "verse": 10,
+    "token": 10
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jos-9-22-12",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JOS",
+    "chapter": 9,
+    "verse": 22,
+    "token": 12
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jdg-12-1-16",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JDG",
+    "chapter": 12,
+    "verse": 1,
+    "token": 16
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jdg-12-3-33",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JDG",
+    "chapter": 12,
+    "verse": 3,
+    "token": 33
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1sa-2-29-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 2,
+    "verse": 29,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1sa-4-3-15",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 4,
+    "verse": 3,
+    "token": 15
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1sa-6-6-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 6,
+    "verse": 6,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1sa-9-21-33",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 9,
+    "verse": 21,
+    "token": 33
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1sa-15-19-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 15,
+    "verse": 19,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1sa-19-5-30",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 19,
+    "verse": 5,
+    "token": 30
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1sa-20-27-29",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 20,
+    "verse": 27,
+    "token": 29
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1sa-20-32-11",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 20,
+    "verse": 32,
+    "token": 11
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1sa-21-14-14",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 21,
+    "verse": 14,
+    "token": 14
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1sa-24-9-6",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 24,
+    "verse": 9,
+    "token": 6
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1sa-26-15-20",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 26,
+    "verse": 15,
+    "token": 20
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1sa-26-18-4",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 26,
+    "verse": 18,
+    "token": 4
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1sa-28-9-31",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 28,
+    "verse": 9,
+    "token": 31
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1sa-28-16-4",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 28,
+    "verse": 16,
+    "token": 4
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-2-22-13",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 2,
+    "verse": 22,
+    "token": 13
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-3-7-19",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 3,
+    "verse": 7,
+    "token": 19
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-11-20-15",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 11,
+    "verse": 20,
+    "token": 15
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-12-9-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 12,
+    "verse": 9,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-12-23-6",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 12,
+    "verse": 23,
+    "token": 6
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-14-13-5",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 14,
+    "verse": 13,
+    "token": 5
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-14-31-15",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 14,
+    "verse": 31,
+    "token": 15
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-14-32-23",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 14,
+    "verse": 32,
+    "token": 23
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-15-19-9",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 15,
+    "verse": 19,
+    "token": 9
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-16-10-33",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 16,
+    "verse": 10,
+    "token": 33
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-18-22-26",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 18,
+    "verse": 22,
+    "token": 26
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-19-12-12",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 19,
+    "verse": 12,
+    "token": 12
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-19-25-22",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 19,
+    "verse": 25,
+    "token": 22
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-19-35-40",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 19,
+    "verse": 35,
+    "token": 40
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-19-42-21",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 19,
+    "verse": 42,
+    "token": 21
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2sa-24-21-4",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2SA",
+    "chapter": 24,
+    "verse": 21,
+    "token": 4
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1ki-1-41-32",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1KI",
+    "chapter": 1,
+    "verse": 41,
+    "token": 32
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2ki-4-23-4",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2KI",
+    "chapter": 4,
+    "verse": 23,
+    "token": 4
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2ki-5-8-29",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2KI",
+    "chapter": 5,
+    "verse": 8,
+    "token": 29
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2ki-9-11-19",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2KI",
+    "chapter": 9,
+    "verse": 11,
+    "token": 19
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-job-3-20-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JOB",
+    "chapter": 3,
+    "verse": 20,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-job-10-2-12",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JOB",
+    "chapter": 10,
+    "verse": 2,
+    "token": 12
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-job-10-18-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JOB",
+    "chapter": 10,
+    "verse": 18,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-job-13-14-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JOB",
+    "chapter": 13,
+    "verse": 14,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-job-13-24-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JOB",
+    "chapter": 13,
+    "verse": 24,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-job-18-3-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JOB",
+    "chapter": 18,
+    "verse": 3,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-job-21-7-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JOB",
+    "chapter": 21,
+    "verse": 7,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-psa-10-13-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "PSA",
+    "chapter": 10,
+    "verse": 13,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-psa-44-24-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "PSA",
+    "chapter": 44,
+    "verse": 24,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-psa-49-5-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "PSA",
+    "chapter": 49,
+    "verse": 5,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-psa-79-10-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "PSA",
+    "chapter": 79,
+    "verse": 10,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-psa-89-47-7",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "PSA",
+    "chapter": 89,
+    "verse": 47,
+    "token": 7
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-psa-115-2-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "PSA",
+    "chapter": 115,
+    "verse": 2,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-pro-17-16-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "PRO",
+    "chapter": 17,
+    "verse": 16,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-ecc-5-6-22",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "ECC",
+    "chapter": 5,
+    "verse": 6,
+    "token": 22
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-isa-5-4-17",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "ISA",
+    "chapter": 5,
+    "verse": 4,
+    "token": 17
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-isa-50-2-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "ISA",
+    "chapter": 50,
+    "verse": 2,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-isa-55-2-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "ISA",
+    "chapter": 55,
+    "verse": 2,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-isa-58-3-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "ISA",
+    "chapter": 58,
+    "verse": 3,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-isa-58-3-11",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "ISA",
+    "chapter": 58,
+    "verse": 3,
+    "token": 11
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-isa-63-2-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "ISA",
+    "chapter": 63,
+    "verse": 2,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-2-29-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 2,
+    "verse": 29,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-2-31-21",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 2,
+    "verse": 31,
+    "token": 21
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-5-19-11",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 5,
+    "verse": 19,
+    "token": 11
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-12-1-20",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 12,
+    "verse": 1,
+    "token": 20
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-12-1-28",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 12,
+    "verse": 1,
+    "token": 28
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-13-22-8",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 13,
+    "verse": 22,
+    "token": 8
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-16-10-22",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 16,
+    "verse": 10,
+    "token": 22
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-20-18-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 20,
+    "verse": 18,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-22-8-18",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 22,
+    "verse": 8,
+    "token": 18
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-22-28-17",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 22,
+    "verse": 28,
+    "token": 17
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-27-17-12",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 27,
+    "verse": 17,
+    "token": 12
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-30-6-13",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 30,
+    "verse": 6,
+    "token": 13
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-32-3-11",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 32,
+    "verse": 3,
+    "token": 11
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-40-15-35",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 40,
+    "verse": 15,
+    "token": 35
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-44-7-15",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 44,
+    "verse": 7,
+    "token": 15
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-46-5-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 46,
+    "verse": 5,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jer-49-4-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 49,
+    "verse": 4,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-lam-3-39-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "LAM",
+    "chapter": 3,
+    "verse": 39,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-lam-5-20-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "LAM",
+    "chapter": 5,
+    "verse": 20,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-ezk-21-7-10",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "EZK",
+    "chapter": 21,
+    "verse": 7,
+    "token": 10
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-dan-10-20-6",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "DAN",
+    "chapter": 10,
+    "verse": 20,
+    "token": 6
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jol-2-17-39",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JOL",
+    "chapter": 2,
+    "verse": 17,
+    "token": 39
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-hab-1-13-16",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "HAB",
+    "chapter": 1,
+    "verse": 13,
+    "token": 16
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-mal-2-14-4",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "MAL",
+    "chapter": 2,
+    "verse": 14,
+    "token": 4
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-mal-2-15-16",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "MAL",
+    "chapter": 2,
+    "verse": 15,
+    "token": 16
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-mat-9-4-7",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "MAT",
+    "chapter": 9,
+    "verse": 4,
+    "token": 7
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-mat-14-31-20",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "MAT",
+    "chapter": 14,
+    "verse": 31,
+    "token": 20
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-mat-26-50-7",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "MAT",
+    "chapter": 26,
+    "verse": 50,
+    "token": 7
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-luk-19-23-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "LUK",
+    "chapter": 19,
+    "verse": 23,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jhn-9-27-14",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JHN",
+    "chapter": 9,
+    "verse": 27,
+    "token": 14
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-act-19-32-20",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "ACT",
+    "chapter": 19,
+    "verse": 32,
+    "token": 20
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-act-22-24-25",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "ACT",
+    "chapter": 22,
+    "verse": 24,
+    "token": 25
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-rom-9-32-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "ROM",
+    "chapter": 9,
+    "verse": 32,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2co-11-11-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2CO",
+    "chapter": 11,
+    "verse": 11,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-gal-3-19-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "GAL",
+    "chapter": 3,
+    "verse": 19,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1jn-3-12-15",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1JN",
+    "chapter": 3,
+    "verse": 12,
+    "token": 15
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-rev-17-7-7",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "REV",
+    "chapter": 17,
+    "verse": 7,
+    "token": 7
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-tob-3-9-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "TOB",
+    "chapter": 3,
+    "verse": 9,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-tob-4-2-10",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "TOB",
+    "chapter": 4,
+    "verse": 2,
+    "token": 10
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-jdt-11-3-5",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "JDT",
+    "chapter": 11,
+    "verse": 3,
+    "token": 5
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-sir-39-17-8",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "SIR",
+    "chapter": 39,
+    "verse": 17,
+    "token": 8
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-sir-39-21-10",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "SIR",
+    "chapter": 39,
+    "verse": 21,
+    "token": 10
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-sir-51-24-1",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "SIR",
+    "chapter": 51,
+    "verse": 24,
+    "token": 1
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1ma-2-7-6",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1MA",
+    "chapter": 2,
+    "verse": 7,
+    "token": 6
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-1ma-8-31-18",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "1MA",
+    "chapter": 8,
+    "verse": 31,
+    "token": 18
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2es-4-12-30",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2ES",
+    "chapter": 4,
+    "verse": 12,
+    "token": 30
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2es-4-23-23",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2ES",
+    "chapter": 4,
+    "verse": 23,
+    "token": 23
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2es-4-33-15",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2ES",
+    "chapter": 4,
+    "verse": 33,
+    "token": 15
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2es-5-35-12",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2ES",
+    "chapter": 5,
+    "verse": 35,
+    "token": 12
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2es-5-52-4",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2ES",
+    "chapter": 5,
+    "verse": 52,
+    "token": 4
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2es-7-41-20",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2ES",
+    "chapter": 7,
+    "verse": 41,
+    "token": 20
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2es-9-40-5",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2ES",
+    "chapter": 9,
+    "verse": 40,
+    "token": 5
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2es-10-38-17",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2ES",
+    "chapter": 10,
+    "verse": 38,
+    "token": 17
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2es-13-51-12",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2ES",
+    "chapter": 13,
+    "verse": 51,
+    "token": 12
+   },
+   "replace": {
+    "text": "why"
+   }
   }
  ],
  "occurrences": {
@@ -17121,6 +19521,7 @@
   "verb-acknowledgeth-to-acknowledges": 1,
   "verb-purifieth-to-purifies": 2,
   "verb-transgresseth-to-transgresses": 5,
+  "wherefore-why-1jn-3-12-15": 1,
   "verb-seeth-to-sees": 64,
   "verb-shutteth-to-shuts": 8,
   "verb-confesseth-to-confesses": 4,
@@ -17131,6 +19532,7 @@
   "verb-toucheth-to-touches": 41,
   "verb-talkest-to-talk": 3,
   "verb-swarest-to-swore": 5,
+  "wherefore-why-1ki-1-41-32": 1,
   "verb-bringest-to-bring": 7,
   "direction-thence-after-from-to-there": 97,
   "verb-doest-to-do": 48,
@@ -17174,6 +19576,7 @@
   "verb-eatest-to-eat": 3,
   "verb-seest-to-see": 47,
   "verb-humbleth-to-humbles": 9,
+  "wherefore-why-1ma-2-7-6": 1,
   "verb-maintaineth-to-maintains": 1,
   "verb-delivereth-to-delivers": 16,
   "verb-saveth-to-saves": 11,
@@ -17182,6 +19585,7 @@
   "spelling-havock-to-havoc": 2,
   "verb-durst-to-dared": 15,
   "tablet-apoc-1ma-8-22-16": 1,
+  "wherefore-why-1ma-8-31-18": 1,
   "verb-leadeth-to-leads": 20,
   "spelling-slipt-to-slipped": 1,
   "spelling-enterprizes-to-enterprises": 3,
@@ -17213,9 +19617,13 @@
   "verb-killeth-to-kills": 25,
   "verb-lifteth-to-lifts": 13,
   "verb-raiseth-to-raises": 9,
+  "wherefore-why-1sa-2-29-1": 1,
   "verb-honourest-to-honour": 1,
   "verb-calledst-to-called": 5,
+  "wherefore-why-1sa-4-3-15": 1,
   "verb-meaneth-to-means": 8,
+  "wherefore-why-1sa-6-6-1": 1,
+  "wherefore-why-1sa-9-21-33": 1,
   "verb-speakest-to-speak": 18,
   "verb-wentest-to-went": 14,
   "verb-sorroweth-to-sorrows": 1,
@@ -17224,16 +19632,22 @@
   "override-ought-anything-1sa-12-5-24-to-aught": 1,
   "verb-forgat-to-forgot": 9,
   "verb-repenteth-to-repents": 5,
+  "wherefore-why-1sa-15-19-1": 1,
   "spelling-carcases-to-carcasses": 23,
   "spelling-twain-to-two": 18,
   "verb-sawest-to-saw": 44,
+  "wherefore-why-1sa-19-5-30": 1,
+  "wherefore-why-1sa-20-27-29": 1,
+  "wherefore-why-1sa-20-32-11": 1,
   "verb-herdmen-to-herdsmen": 8,
   "verb-slewest-to-slew": 1,
+  "wherefore-why-1sa-21-14-14": 1,
   "spelling-sheweth-to-shows": 25,
   "split-threshingfloors": 2,
   "verb-dealeth-to-deals": 12,
   "spelling-subtilly-to-subtly": 4,
   "verb-hideth-to-hides": 20,
+  "wherefore-why-1sa-24-9-6": 1,
   "verb-huntest-to-hunt": 2,
   "verb-proceedeth-to-proceeds": 11,
   "verb-killedst-to-killed": 2,
@@ -17241,8 +19655,12 @@
   "verb-fighteth-to-fights": 6,
   "verb-answerest-to-answer": 6,
   "verb-criest-to-cry": 5,
+  "wherefore-why-1sa-26-15-20": 1,
+  "wherefore-why-1sa-26-18-4": 1,
   "verb-pertaineth-to-pertains": 7,
+  "wherefore-why-1sa-28-9-31": 1,
   "verb-layest-to-lay": 3,
+  "wherefore-why-1sa-28-16-4": 1,
   "verb-obeyedst-to-obeyed": 2,
   "verb-executedst-to-executed": 1,
   "spelling-rereward-to-rearward": 6,
@@ -17304,6 +19722,7 @@
   "spelling-subtilty-to-subtlety": 7,
   "verb-preacheth-to-preaches": 3,
   "spelling-throughly-to-thoroughly": 12,
+  "wherefore-why-2co-11-11-1": 1,
   "verb-gathereth-to-gathers": 22,
   "verb-hidest-to-hide": 7,
   "verb-findest-to-find": 4,
@@ -17324,21 +19743,27 @@
   "verb-sufferest-to-suffer": 3,
   "verb-appeareth-to-appears": 14,
   "verb-desirest-to-desire": 4,
+  "wherefore-why-2es-4-12-30": 1,
   "verb-wert-to-were": 7,
   "verb-judgest-to-judge": 11,
+  "wherefore-why-2es-4-23-23": 1,
   "verb-searchest-to-search": 4,
   "verb-hasteth-to-hastes": 11,
   "verb-askest-to-ask": 7,
+  "wherefore-why-2es-4-33-15": 1,
   "verb-travaileth-to-travails": 9,
   "verb-lovest-to-love": 15,
+  "wherefore-why-2es-5-35-12": 1,
   "verb-labourest-to-labour": 1,
   "verb-couldest-to-could": 6,
   "verb-draweth-to-draws": 14,
+  "wherefore-why-2es-5-52-4": 1,
   "verb-visitest-to-visit": 4,
   "verb-standest-to-stand": 8,
   "verb-trembleth-to-trembles": 5,
   "verb-disquietest-to-disquiet": 1,
   "verb-awaketh-to-awakes": 5,
+  "wherefore-why-2es-7-41-20": 1,
   "verb-needeth-to-needs": 8,
   "verb-multiplieth-to-multiplies": 5,
   "verb-pardoneth-to-pardons": 2,
@@ -17349,7 +19774,9 @@
   "verb-beholdest-to-behold": 6,
   "verb-drieth-to-dries": 5,
   "verb-witnesseth-to-witnesses": 3,
+  "wherefore-why-2es-9-40-5": 1,
   "verb-happeneth-to-happens": 8,
+  "wherefore-why-2es-10-38-17": 1,
   "verb-sorrowest-to-sorrow": 1,
   "verb-makest-to-make": 29,
   "verb-begannest-to-began": 2,
@@ -17362,6 +19789,7 @@
   "verb-sittest-to-sit": 12,
   "verb-feeleth-to-feels": 1,
   "verb-destroyeth-to-destroys": 12,
+  "wherefore-why-2es-13-51-12": 1,
   "verb-governeth-to-governs": 3,
   "verb-quaketh-to-quakes": 1,
   "verb-bendeth-to-bends": 3,
@@ -17375,9 +19803,12 @@
   "verb-spreadeth-to-spreads": 15,
   "verb-biddeth-to-bids": 1,
   "verb-sendest-to-send": 6,
+  "wherefore-why-2ki-4-23-4": 1,
+  "wherefore-why-2ki-5-8-29": 1,
   "verb-leaneth-to-leans": 2,
   "verb-telleth-to-tells": 8,
   "verb-weepeth-to-weeps": 5,
+  "wherefore-why-2ki-9-11-19": 1,
   "verb-driveth-to-drives": 7,
   "verb-letteth-to-lets": 4,
   "verb-puttest-to-put": 7,
@@ -17406,6 +19837,8 @@
   "spelling-ensample-to-example": 3,
   "verb-forbad-to-forbade": 5,
   "spelling-stedfastness-to-steadfastness": 2,
+  "wherefore-why-2sa-2-22-13": 1,
+  "wherefore-why-2sa-3-7-19": 1,
   "verb-chargest-to-charge": 1,
   "verb-fellest-to-fell": 1,
   "override-ought-anything-2sa-3-35-34-to-aught": 1,
@@ -17413,21 +19846,35 @@
   "verb-uncovereth-to-uncovers": 3,
   "verb-redeemedst-to-redeemed": 1,
   "verb-livest-to-live": 7,
+  "wherefore-why-2sa-11-20-15": 1,
   "verb-devoureth-to-devours": 14,
+  "wherefore-why-2sa-12-9-1": 1,
+  "wherefore-why-2sa-12-23-6": 1,
   "split-brickkiln": 3,
   "spelling-subtil-to-subtle": 6,
   "override-ought-anything-2sa-14-10-7-to-aught": 1,
+  "wherefore-why-2sa-14-13-5": 1,
   "override-ought-anything-2sa-14-19-42-to-aught": 1,
+  "wherefore-why-2sa-14-31-15": 1,
+  "wherefore-why-2sa-14-32-23": 1,
+  "wherefore-why-2sa-15-19-9": 1,
   "verb-meanest-to-mean-before-thou": 3,
+  "wherefore-why-2sa-16-10-33": 1,
+  "wherefore-why-2sa-18-22-26": 1,
   "verb-mourneth-to-mourns": 11,
   "verb-hatest-to-hate": 7,
   "verb-regardest-to-regard": 4,
+  "wherefore-why-2sa-19-12-12": 1,
+  "wherefore-why-2sa-19-25-22": 1,
+  "wherefore-why-2sa-19-35-40": 1,
+  "wherefore-why-2sa-19-42-21": 1,
   "verb-favoureth-to-favours": 1,
   "verb-savest-to-save": 4,
   "verb-setteth-to-sets": 25,
   "verb-avengeth-to-avenges": 2,
   "verb-riseth-to-rises": 16,
   "split-threshingplace": 1,
+  "wherefore-why-2sa-24-21-4": 1,
   "verb-groweth-to-grows": 15,
   "verb-opposeth-to-opposes": 1,
   "verb-withholdeth-to-withholds": 4,
@@ -17456,9 +19903,11 @@
   "spelling-stoicks-to-stoics": 1,
   "spelling-publickly-to-publicly": 2,
   "verb-worshippeth-to-worships": 7,
+  "wherefore-why-act-19-32-20": 1,
   "verb-owneth-to-owns": 2,
   "verb-teachest-to-teach": 8,
   "verb-tarriest-to-tarry": 1,
+  "wherefore-why-act-22-24-25": 1,
   "yea-g3483-act-22-27-18": 1,
   "verb-revilest-to-revile": 1,
   "override-ought-anything-act-24-19-14-to-aught": 1,
@@ -17505,6 +19954,7 @@
   "verb-establisheth-to-establishes": 5,
   "verb-servest-to-serve": 2,
   "verb-rescueth-to-rescues": 1,
+  "wherefore-why-dan-10-20-6": 1,
   "verb-holpen-to-helped": 5,
   "verb-waiteth-to-waits": 12,
   "override-ought-anything-deu-4-2-16-to-aught": 1,
@@ -17578,6 +20028,7 @@
   "verb-hearkenedst-to-hearkened": 1,
   "verb-servedst-to-served": 1,
   "verb-trustedst-to-trusted": 3,
+  "wherefore-why-deu-29-24-6": 1,
   "override-thine-standalone-deu-30-4-to-yours": 1,
   "verb-stirreth-to-stirs": 8,
   "verb-fluttereth-to-flutters": 1,
@@ -17587,6 +20038,7 @@
   "verb-whirleth-to-whirls": 1,
   "verb-befalleth-to-befalls": 3,
   "verb-foldeth-to-folds": 1,
+  "wherefore-why-ecc-5-6-22": 1,
   "verb-begetteth-to-begets": 3,
   "verb-departeth-to-departs": 9,
   "verb-spendeth-to-spends": 3,
@@ -17615,20 +20067,29 @@
   "verb-availeth-to-avails": 5,
   "spelling-withal-before-listed-word-to-with": 6,
   "spelling-morter-to-mortar": 11,
+  "wherefore-why-exo-2-13-26": 1,
   "verb-smitest-to-smite": 2,
   "verb-intendest-to-intend": 1,
   "verb-sojourneth-to-sojourns": 15,
+  "wherefore-why-exo-5-4-9": 1,
   "override-ought-anything-exo-5-8-21-to-aught": 1,
   "override-ought-anything-exo-5-11-13-to-aught": 1,
+  "wherefore-why-exo-5-14-20": 1,
+  "wherefore-why-exo-5-15-15": 1,
   "verb-dealest-to-deal": 2,
   "spelling-minish-to-diminish": 1,
   "override-ought-anything-exo-5-19-25-to-aught": 1,
+  "wherefore-why-exo-5-22-10": 1,
   "spelling-lothe-to-loathe": 5,
   "verb-exaltest-to-exalt": 1,
   "override-ought-anything-exo-12-46-13-to-aught": 1,
   "verb-openeth-to-opens": 23,
+  "wherefore-why-exo-14-11-23": 1,
+  "wherefore-why-exo-14-15-7": 1,
   "verb-stretchedst-to-stretched": 1,
   "verb-healeth-to-heals": 5,
+  "wherefore-why-exo-17-2-27": 1,
+  "wherefore-why-exo-17-3-16": 1,
   "verb-smotest-to-smote": 2,
   "verb-soundeth-to-sounds": 1,
   "verb-chargedst-to-charged": 1,
@@ -17648,6 +20109,7 @@
   "verb-defileth-to-defiles": 10,
   "tablet-h3871-exo-31-18-20": 1,
   "tablet-h3871-exo-31-18-23": 1,
+  "wherefore-why-exo-32-12-1": 1,
   "tablet-h3871-exo-32-15-13": 1,
   "tablet-h3871-exo-32-15-22": 1,
   "tablet-h3871-exo-32-16-3": 1,
@@ -17687,6 +20149,7 @@
   "spelling-lothed-to-loathed": 3,
   "split-longwinged": 1,
   "verb-considereth-to-considers": 11,
+  "wherefore-why-ezk-21-7-10": 1,
   "verb-sighest-to-sigh": 1,
   "verb-contemneth-to-contemns": 3,
   "verb-sheddeth-to-sheds": 3,
@@ -17712,34 +20175,48 @@
   "verb-hangeth-to-hangs": 3,
   "verb-disannulleth-to-disannuls": 1,
   "verb-addeth-to-adds": 4,
+  "wherefore-why-gal-3-19-1": 1,
   "verb-gendereth-to-genders": 2,
   "verb-travailest-to-travail": 1,
   "verb-deceiveth-to-deceives": 6,
   "verb-tillest-to-till": 1,
   "spelling-asswaged-to-assuaged": 2,
   "spelling-fetcht-to-fetched": 1,
+  "wherefore-why-gen-18-13-7": 1,
   "verb-fearest-to-fear": 3,
+  "wherefore-why-gen-24-31-11": 1,
   "verb-lien-to-lain": 3,
+  "wherefore-why-gen-26-27-6": 1,
   "verb-badest-to-bad": 1,
+  "wherefore-why-gen-29-25-35": 1,
   "spelling-pilled-to-peeled": 3,
   "spelling-strakes-to-streaks": 2,
   "spelling-grisled-to-grizzled": 4,
   "verb-anointedst-to-anointed": 1,
   "verb-vowedst-to-vowed": 1,
+  "wherefore-why-gen-31-27-1": 1,
+  "wherefore-why-gen-31-30-18": 1,
   "override-thine-standalone-gen-31-32-to-yours": 1,
   "verb-chode-to-chided": 2,
   "verb-meeteth-to-meets": 4,
+  "wherefore-why-gen-32-29-17": 1,
   "verb-fleddest-to-fled": 2,
   "spelling-stript-to-stripped": 1,
   "override-ought-anything-gen-39-6-15-to-aught": 1,
   "verb-wotteth-to-wots": 1,
+  "wherefore-why-gen-40-7-18": 1,
   "split-fatfleshed": 2,
   "split-leanfleshed": 3,
+  "wherefore-why-gen-43-6-4": 1,
+  "wherefore-why-gen-44-4-34": 1,
   "verb-divineth-to-divines": 1,
+  "wherefore-why-gen-44-7-6": 1,
   "override-ought-anything-gen-47-18-42-to-aught": 1,
+  "wherefore-why-gen-47-19-1": 1,
   "verb-begettest-to-beget": 2,
   "verb-defiledst-to-defiled": 1,
   "verb-biteth-to-bites": 2,
+  "wherefore-why-hab-1-13-16": 1,
   "verb-lookest-to-look": 2,
   "tablet-h3871-hab-2-2-16": 1,
   "verb-readeth-to-reads": 4,
@@ -17769,6 +20246,7 @@
   "split-pruninghooks": 3,
   "verb-boweth-to-bows": 4,
   "spelling-vails-to-veils": 1,
+  "wherefore-why-isa-5-4-17": 1,
   "verb-consumeth-to-consumes": 8,
   "verb-abhorrest-to-abhor": 3,
   "spelling-sycomores-to-sycamores": 1,
@@ -17821,6 +20299,7 @@
   "override-bare-adjective-isa-47-2-11": 1,
   "verb-abhorreth-to-abhors": 6,
   "verb-contendeth-to-contends": 4,
+  "wherefore-why-isa-50-2-1": 1,
   "verb-stinketh-to-stinks": 2,
   "verb-wakeneth-to-wakens": 2,
   "verb-justifieth-to-justifies": 5,
@@ -17830,10 +20309,14 @@
   "verb-publisheth-to-publishes": 4,
   "override-bare-adjective-isa-52-10-5": 1,
   "verb-thirsteth-to-thirsts": 4,
+  "wherefore-why-isa-55-2-1": 1,
   "spelling-clifts-to-clefts": 2,
   "verb-inhabiteth-to-inhabits": 3,
+  "wherefore-why-isa-58-3-1": 1,
+  "wherefore-why-isa-58-3-11": 1,
   "verb-adorneth-to-adorns": 1,
   "verb-marrieth-to-marries": 4,
+  "wherefore-why-isa-63-2-1": 1,
   "spelling-winefat-to-wine-vat": 2,
   "verb-meetest-to-meet-after-thou": 2,
   "verb-offereth-to-offers": 18,
@@ -17860,7 +20343,9 @@
   "spelling-pransings-to-prancings": 2,
   "verb-lappeth-to-laps": 2,
   "verb-cheereth-to-cheers": 2,
+  "wherefore-why-jdg-12-1-16": 1,
   "verb-passedst-to-passed": 1,
+  "wherefore-why-jdg-12-3-33": 1,
   "verb-weavest-to-weave": 1,
   "verb-cursedst-to-cursed": 2,
   "verb-issueth-to-issues": 1,
@@ -17869,8 +20354,11 @@
   "split-waitingwoman": 2,
   "verb-breakest-to-break": 2,
   "verb-protecteth-to-protects": 1,
+  "wherefore-why-jdt-11-3-5": 1,
   "verb-wanderest-to-wander": 1,
   "verb-snuffeth-to-snuffs": 1,
+  "wherefore-why-jer-2-29-1": 1,
+  "wherefore-why-jer-2-31-21": 1,
   "verb-trimmest-to-trim": 1,
   "verb-gaddest-to-gad": 1,
   "verb-refusedst-to-refused": 1,
@@ -17878,6 +20366,7 @@
   "verb-deckest-to-deck": 1,
   "verb-rentest-to-rent": 1,
   "verb-bewaileth-to-bewails": 1,
+  "wherefore-why-jer-5-19-11": 1,
   "verb-reserveth-to-reserves": 2,
   "split-grapegatherer": 1,
   "split-stumblingblocks": 4,
@@ -17886,20 +20375,34 @@
   "verb-cutteth-to-cuts": 7,
   "verb-uttereth-to-utters": 9,
   "verb-rejoicest-to-rejoice": 1,
+  "wherefore-why-jer-12-1-20": 1,
+  "wherefore-why-jer-12-1-28": 1,
+  "wherefore-why-jer-13-22-8": 1,
   "override-bare-adjective-jer-13-22-28": 1,
   "spelling-chapt-to-chapped": 1,
+  "wherefore-why-jer-16-10-22": 1,
   "tablet-h3871-jer-17-1-24": 1,
   "verb-hatcheth-to-hatches": 1,
   "verb-mocketh-to-mocks": 5,
+  "wherefore-why-jer-20-18-1": 1,
+  "wherefore-why-jer-22-8-18": 1,
   "verb-closest-to-close": 1,
+  "wherefore-why-jer-22-28-17": 1,
   "spelling-spue-to-spew": 4,
+  "wherefore-why-jer-27-17-12": 1,
+  "wherefore-why-jer-30-6-13": 1,
+  "wherefore-why-jer-32-3-11": 1,
   "override-thine-standalone-jer-32-7-to-yours": 1,
   "verb-recompensest-to-recompense": 1,
   "verb-considerest-to-consider": 2,
   "split-winterhouse": 1,
   "verb-fallest-to-fall": 1,
   "verb-weakeneth-to-weakens": 2,
+  "wherefore-why-jer-40-15-35": 1,
+  "wherefore-why-jer-44-7-15": 1,
+  "wherefore-why-jer-46-5-1": 1,
   "verb-skippedst-to-skipped": 1,
+  "wherefore-why-jer-49-4-1": 1,
   "verb-gloriest-to-glory": 1,
   "split-grapegatherers": 3,
   "override-bare-adjective-jer-49-10-6": 1,
@@ -17912,6 +20415,7 @@
   "verb-accuseth-to-accuses": 1,
   "nay-g3756-jhn-7-12-21": 1,
   "verb-convinceth-to-convinces": 1,
+  "wherefore-why-jhn-9-27-14": 1,
   "verb-talketh-to-talks": 2,
   "verb-climbeth-to-climbs": 1,
   "verb-catcheth-to-catches": 4,
@@ -17932,6 +20436,7 @@
   "verb-walkedst-to-walked": 1,
   "verb-betrayeth-to-betrays": 4,
   "verb-escheweth-to-eschews": 2,
+  "wherefore-why-job-3-20-1": 1,
   "verb-faintest-to-faint": 1,
   "verb-swalloweth-to-swallows": 2,
   "verb-disappointeth-to-disappoints": 1,
@@ -17943,11 +20448,13 @@
   "verb-terrifiest-to-terrify": 1,
   "verb-overturneth-to-overturns": 3,
   "verb-sealeth-to-seals": 3,
+  "wherefore-why-job-10-2-12": 1,
   "verb-contendest-to-contend": 1,
   "verb-enquirest-to-enquire": 1,
   "verb-markest-to-mark": 1,
   "verb-renewest-to-renew": 2,
   "verb-increasest-to-increase": 1,
+  "wherefore-why-job-10-18-1": 1,
   "verb-mockest-to-mock": 1,
   "verb-exacteth-to-exacts": 1,
   "verb-deserveth-to-deserves": 1,
@@ -17955,6 +20462,8 @@
   "verb-overthroweth-to-overthrows": 6,
   "verb-discovereth-to-discovers": 3,
   "verb-straiteneth-to-straitens": 1,
+  "wherefore-why-job-13-14-1": 1,
+  "wherefore-why-job-13-24-1": 1,
   "verb-wasteth-to-wastes": 4,
   "verb-sewest-to-sew": 1,
   "verb-washest-to-wash": 1,
@@ -17970,7 +20479,9 @@
   "spelling-asswage-to-assuage": 2,
   "verb-gnasheth-to-gnashes": 3,
   "verb-sharpeneth-to-sharpens": 3,
+  "wherefore-why-job-18-3-1": 1,
   "verb-counteth-to-counts": 6,
+  "wherefore-why-job-21-7-1": 1,
   "verb-calveth-to-calves": 1,
   "verb-distributeth-to-distributes": 1,
   "verb-carrieth-to-carries": 4,
@@ -18005,18 +20516,25 @@
   "split-slingstones": 1,
   "verb-laugheth-to-laughs": 1,
   "override-bare-adjective-jol-1-7-17": 1,
+  "wherefore-why-jol-2-17-39": 1,
   "spelling-fats-to-vats": 2,
   "verb-repentest-to-repent": 2,
   "verb-overfloweth-to-overflows": 1,
+  "wherefore-why-jos-7-7-8": 1,
+  "wherefore-why-jos-7-10-10": 1,
+  "wherefore-why-jos-9-22-12": 1,
   "override-ought-anything-jos-21-45-4-to-aught": 1,
   "verb-sigheth-to-sighs": 2,
   "verb-prevaileth-to-prevails": 1,
   "verb-bereaveth-to-bereaves": 1,
   "verb-approveth-to-approves": 1,
+  "wherefore-why-lam-3-39-1": 1,
   "verb-trickleth-to-trickles": 1,
   "verb-affecteth-to-affects": 1,
   "verb-drewest-to-drew": 2,
+  "wherefore-why-lam-5-20-1": 1,
   "verb-sprinkleth-to-sprinkles": 2,
+  "wherefore-why-lev-10-17-1": 1,
   "split-clovenfooted": 3,
   "override-ought-anything-lev-11-25-4-to-aught": 1,
   "override-bare-adjective-lev-13-45-17": 1,
@@ -18070,9 +20588,12 @@
   "verb-callest-to-call": 3,
   "verb-lackest-to-lack": 2,
   "verb-layedst-to-laid": 1,
+  "wherefore-why-luk-19-23-1": 1,
   "verb-acceptest-to-accept": 1,
   "verb-betrayest-to-betray": 2,
   "verb-voweth-to-vows": 1,
+  "wherefore-why-mal-2-14-4": 1,
+  "wherefore-why-mal-2-15-16": 1,
   "verb-spareth-to-spares": 4,
   "spelling-lunatick-to-lunatic": 2,
   "verb-rememberest-to-remember": 2,
@@ -18083,12 +20604,14 @@
   "nay-g3756-mat-5-37-9": 1,
   "verb-prayest-to-pray": 5,
   "verb-fastest-to-fast": 1,
+  "wherefore-why-mat-9-4-7": 1,
   "yea-g3483-mat-9-28-33": 1,
   "verb-loseth-to-loses": 2,
   "yea-g3483-mat-11-9-11": 1,
   "verb-dureth-to-dures": 1,
   "nay-g3756-mat-13-29-4": 1,
   "yea-g3483-mat-13-51-15": 1,
+  "wherefore-why-mat-14-31-20": 1,
   "spelling-lowring-to-lowering": 1,
   "verb-savourest-to-savour": 2,
   "split-fellowservants": 4,
@@ -18099,6 +20622,7 @@
   "verb-reckoneth-to-reckons": 1,
   "verb-deliveredst-to-delivered": 4,
   "verb-dippeth-to-dips": 2,
+  "wherefore-why-mat-26-50-7": 1,
   "verb-bewrayeth-to-bewrays": 3,
   "verb-halteth-to-halts": 2,
   "verb-retaineth-to-retains": 3,
@@ -18124,18 +20648,30 @@
   "verb-subduedst-to-subdued": 1,
   "verb-testifiedst-to-testified": 2,
   "verb-lightest-to-light": 1,
+  "wherefore-why-num-9-7-17": 1,
   "verb-oppresseth-to-oppresses": 5,
   "spelling-mixt-to-mixed": 1,
   "spelling-garlick-to-garlic": 1,
+  "wherefore-why-num-11-11-7": 1,
+  "wherefore-why-num-11-11-14": 1,
   "verb-enviest-to-envy": 1,
+  "wherefore-why-num-12-8-25": 1,
+  "wherefore-why-num-14-3-2": 1,
+  "wherefore-why-num-14-41-4": 1,
   "verb-preparest-to-prepare": 3,
   "override-ought-anything-num-15-24-6-to-aught": 1,
   "override-ought-anything-num-15-30-6-to-aught": 1,
   "spelling-ribband-to-ribbon": 1,
+  "wherefore-why-num-16-3-37": 1,
+  "wherefore-why-num-20-5-2": 1,
+  "wherefore-why-num-21-5-10": 1,
   "verb-loatheth-to-loathes": 2,
   "verb-licketh-to-licks": 1,
   "verb-cursest-to-curse": 1,
+  "wherefore-why-num-22-32-10": 1,
+  "wherefore-why-num-22-37-16": 1,
   "override-ought-anything-num-30-6-14-to-aught": 1,
+  "wherefore-why-num-32-7-2": 1,
   "verb-inheriteth-to-inherits": 1,
   "split-fellowsoldier": 2,
   "verb-oweth-to-owes": 1,
@@ -18169,6 +20705,7 @@
   "verb-craveth-to-craves": 1,
   "verb-enticeth-to-entices": 2,
   "verb-repeateth-to-repeats": 1,
+  "wherefore-why-pro-17-16-1": 1,
   "verb-intermeddleth-to-intermeddls": 1,
   "spelling-intreaties-to-entreaties": 1,
   "verb-fretteth-to-frets": 1,
@@ -18191,6 +20728,7 @@
   "verb-defendest-to-defend": 1,
   "verb-ordaineth-to-ordains": 1,
   "verb-croucheth-to-crouches": 1,
+  "wherefore-why-psa-10-13-1": 1,
   "verb-backbiteth-to-backbites": 1,
   "verb-extendeth-to-extends": 1,
   "verb-maintainest-to-maintain": 1,
@@ -18211,6 +20749,8 @@
   "verb-favourest-to-favour": 1,
   "verb-upholdest-to-uphold": 1,
   "verb-sellest-to-sell": 1,
+  "wherefore-why-psa-44-24-1": 1,
+  "wherefore-why-psa-49-5-1": 1,
   "verb-consentedst-to-consented": 1,
   "verb-frameth-to-frames": 2,
   "verb-slanderest-to-slander": 1,
@@ -18234,9 +20774,11 @@
   "verb-withdrawest-to-withdraw": 1,
   "verb-driedst-to-dried": 1,
   "verb-shouteth-to-shouts": 1,
+  "wherefore-why-psa-79-10-1": 1,
   "verb-feedest-to-feed": 2,
   "verb-preparedst-to-prepared": 2,
   "verb-stillest-to-still": 1,
+  "wherefore-why-psa-89-47-7": 1,
   "verb-carriest-to-carry": 1,
   "verb-flourisheth-to-flourishes": 2,
   "verb-chastiseth-to-chastises": 2,
@@ -18249,6 +20791,7 @@
   "verb-openest-to-open": 2,
   "spelling-minished-to-diminished": 1,
   "verb-shaked-to-shook": 1,
+  "wherefore-why-psa-115-2-1": 1,
   "verb-usest-to-use": 1,
   "verb-waketh-to-wakes": 4,
   "spelling-rase-to-raze": 2,
@@ -18259,6 +20802,7 @@
   "verb-ascendeth-to-ascends": 2,
   "verb-exerciseth-to-exercises": 1,
   "yea-g3483-rev-14-13-23": 1,
+  "wherefore-why-rev-17-7-7": 1,
   "verb-condemnest-to-condemn": 1,
   "verb-despisest-to-despise": 1,
   "verb-treasurest-to-treasure": 1,
@@ -18271,6 +20815,7 @@
   "verb-groaneth-to-groans": 2,
   "verb-willeth-to-wills": 1,
   "verb-repliest-to-reply": 1,
+  "wherefore-why-rom-9-32-1": 1,
   "split-stumblingstone": 2,
   "spelling-graffed-to-grafted": 5,
   "verb-partakest-to-partake": 1,
@@ -18338,6 +20883,8 @@
   "verb-counselleth-to-counsels": 1,
   "verb-instructeth-to-instructs": 1,
   "verb-applieth-to-applies": 1,
+  "wherefore-why-sir-39-17-8": 1,
+  "wherefore-why-sir-39-21-10": 1,
   "verb-marvelleth-to-marvels": 2,
   "verb-dependeth-to-depends": 1,
   "verb-polluteth-to-pollutes": 1,
@@ -18350,11 +20897,14 @@
   "verb-clotheth-to-clothes": 1,
   "verb-annointedst-to-anointed": 1,
   "verb-savedst-to-saved": 1,
+  "wherefore-why-sir-51-24-1": 1,
   "spelling-inclose-to-enclose": 1,
   "spelling-mastick-to-mastic": 1,
   "spelling-heretick-to-heretic": 1,
   "spelling-intreating-to-entreating": 1,
   "verb-burieth-to-buries": 1,
+  "wherefore-why-tob-3-9-1": 1,
+  "wherefore-why-tob-4-2-10": 1,
   "verb-hurteth-to-hurts": 1,
   "verb-belieth-to-belies": 1,
   "verb-objecteth-to-objects": 1,

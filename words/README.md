@@ -68,6 +68,7 @@ which the BSB writes apart, then read by hand. Left as they are: words still wri
   - "Nay" becomes "no" only where the Greek is οὐ or οὐχί (*no*).
   - Everywhere else they mean "indeed", "even" or "rather", and they stay. 1 Corinthians 2:10 keeps "yea, the deep things of God".
   - The Old Testament keeps both throughout, because Hebrew has no word for *yes*.
+- **Wherefore.** It becomes "why" only where it asks why: "wherefore didst thou doubt?" (Matthew 14:31), "shew me wherefore thou contendest with me" (Job 10:2). 150 places, chosen by the Hebrew or Greek underneath (לָמָּה, מַדּוּעַ, τί). Where it means "therefore" it stays. The list and how it was made: [review/wherefore-why.md](review/wherefore-why.md).
 - **Tables.** "Tables" becomes "tablets" where they are written on: the tables of stone, "the table of
   thine heart" (Proverbs 3:3), Zacharias's "writing table" (Luke 1:63), "tables of brass" (1 Maccabees).
   The Hebrew לוּחַ and the Greek πλάξ and πινακίδιον mark the 46 places. A table to eat at or set

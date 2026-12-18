@@ -1057,6 +1057,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1JN,3,10,16,doeth,does,verb-doeth-to-does
 1JN,3,10,26,loveth,loves,verb-loveth-to-loves
 1JN,3,11,7,ye,you,pronoun-ye-to-you
+1JN,3,12,15,wherefore,why,wherefore-why-1jn-3-12-15
 1JN,3,14,18,loveth,loves,verb-loveth-to-loves
 1JN,3,14,22,abideth,abides,verb-abideth-to-abides
 1JN,3,15,2,hateth,hates,verb-hateth-to-hates
@@ -1193,6 +1194,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1KI,1,35,2,ye,you,pronoun-ye-to-you
 1KI,1,37,4,hath,has,verb-hath-to-has
 1KI,1,39,6,an,a,article-an-to-a-before-consonant-sound
+1KI,1,41,32,Wherefore,Why,wherefore-why-1ki-1-41-32
 1KI,1,42,5,spake,spoke,verb-spake-to-spoke
 1KI,1,42,23,thou,you,pronoun-thou-to-you
 1KI,1,42,24,art,are,verb-art-to-are
@@ -2122,6 +2124,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,1,22,6,shewbread,showbread,spelling-shewbread-to-showbread
 1MA,1,30,2,spake,spoke,verb-spake-to-spoke
 1MA,1,38,16,an,a,article-an-to-a-before-consonant-sound
+1MA,2,7,6,wherefore,why,wherefore-why-1ma-2-7-6
 1MA,2,10,3,hath,has,verb-hath-to-has
 1MA,2,17,13,Thou,You,pronoun-thou-to-you
 1MA,2,17,14,art,are,verb-art-to-are
@@ -2233,6 +2236,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,8,26,25,hath,has,verb-hath-to-has
 1MA,8,28,21,hath,has,verb-hath-to-has
 1MA,8,31,8,doeth,does,verb-doeth-to-does
+1MA,8,31,18,Wherefore,Why,wherefore-why-1ma-8-31-18
 1MA,8,31,19,thou,you,pronoun-thou-to-you
 1MA,8,31,21,thy,your,possessive-thy-to-your
 1MA,8,32,8,thee,you,pronoun-thee-to-you
@@ -2573,6 +2577,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,2,27,26,thy,your,possessive-thy-to-your
 1SA,2,28,20,mine,my,possessive-mine-before-listed-word-to-my
 1SA,2,28,39,thy,your,possessive-thy-to-your
+1SA,2,29,1,Wherefore,Why,wherefore-why-1sa-2-29-1
 1SA,2,29,3,ye,you,pronoun-ye-to-you
 1SA,2,29,9,mine,my,possessive-mine-before-listed-word-to-my
 1SA,2,29,19,honourest,honour,verb-honourest-to-honour
@@ -2621,6 +2626,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,3,17,32,thou,you,pronoun-thou-to-you
 1SA,3,17,46,thee,you,pronoun-thee-to-you
 1SA,3,18,23,seemeth,seems,verb-seemeth-to-seems
+1SA,4,3,15,Wherefore,Why,wherefore-why-1sa-4-3-15
 1SA,4,3,16,hath,has,verb-hath-to-has
 1SA,4,3,45,cometh,comes,verb-cometh-to-comes
 1SA,4,4,12,thence,there,direction-thence-after-from-to-there
@@ -2640,6 +2646,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,6,3,29,ye,you,pronoun-ye-to-you
 1SA,6,5,2,ye,you,pronoun-ye-to-you
 1SA,6,5,19,ye,you,pronoun-ye-to-you
+1SA,6,6,1,Wherefore,Why,wherefore-why-1sa-6-6-1
 1SA,6,6,4,ye,you,pronoun-ye-to-you
 1SA,6,7,15,hath,has,verb-hath-to-has
 1SA,6,8,21,ye,you,pronoun-ye-to-you
@@ -2687,6 +2694,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,9,20,14,thy,your,possessive-thy-to-your
 1SA,9,20,35,thee,you,pronoun-thee-to-you
 1SA,9,20,39,thy,your,possessive-thy-to-your
+1SA,9,21,33,wherefore,why,wherefore-why-1sa-9-21-33
 1SA,9,21,35,speakest,speak,verb-speakest-to-speak
 1SA,9,21,36,thou,you,pronoun-thou-to-you
 1SA,9,23,13,thee,you,pronoun-thee-to-you
@@ -2889,6 +2897,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,15,17,13,thou,you,pronoun-thou-to-you
 1SA,15,17,27,thee,you,pronoun-thee-to-you
 1SA,15,18,5,thee,you,pronoun-thee-to-you
+1SA,15,19,1,Wherefore,Why,wherefore-why-1sa-15-19-1
 1SA,15,19,3,didst,did,verb-didst-to-did
 1SA,15,19,4,thou,you,pronoun-thou-to-you
 1SA,15,19,13,didst,did,verb-didst-to-did
@@ -3054,6 +3063,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,19,5,24,thou,you,pronoun-thou-to-you
 1SA,19,5,25,sawest,saw,verb-sawest-to-saw
 1SA,19,5,28,didst,did,verb-didst-to-did
+1SA,19,5,30,wherefore,why,wherefore-why-1sa-19-5-30
 1SA,19,5,32,wilt,will,verb-wilt-to-will
 1SA,19,5,33,thou,you,pronoun-thou-to-you
 1SA,19,6,11,sware,swore,verb-sware-to-swore
@@ -3144,6 +3154,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,20,23,18,thee,you,pronoun-thee-to-you
 1SA,20,26,3,spake,spoke,verb-spake-to-spoke
 1SA,20,26,13,hath,has,verb-hath-to-has
+1SA,20,27,29,Wherefore,Why,wherefore-why-1sa-20-27-29
 1SA,20,27,30,cometh,comes,verb-cometh-to-comes
 1SA,20,29,9,thee,you,pronoun-thee-to-you
 1SA,20,29,13,hath,has,verb-hath-to-has
@@ -3160,6 +3171,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,20,31,13,thou,you,pronoun-thou-to-you
 1SA,20,31,14,shalt,shall,verb-shalt-to-shall
 1SA,20,31,19,thy,your,possessive-thy-to-your
+1SA,20,32,11,Wherefore,Why,wherefore-why-1sa-20-32-11
 1SA,20,32,17,hath,has,verb-hath-to-has
 1SA,20,37,29,thee,you,pronoun-thee-to-you
 1SA,20,42,30,thee,you,pronoun-thee-to-you
@@ -3183,6 +3195,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,21,9,32,wilt,will,verb-wilt-to-will
 1SA,21,11,31,hath,has,verb-hath-to-has
 1SA,21,14,8,ye,you,pronoun-ye-to-you
+1SA,21,14,14,wherefore,why,wherefore-why-1sa-21-14-14
 1SA,21,14,17,ye,you,pronoun-ye-to-you
 1SA,21,15,8,ye,you,pronoun-ye-to-you
 1SA,22,1,25,thither,there,direction-thither-to-there
@@ -3256,6 +3269,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,24,4,30,mayest,may,verb-mayest-to-may
 1SA,24,4,40,thee,you,pronoun-thee-to-you
 1SA,24,6,25,mine,my,possessive-mine-before-listed-word-to-my
+1SA,24,9,6,Wherefore,Why,wherefore-why-1sa-24-9-6
 1SA,24,9,7,hearest,hear,verb-hearest-to-hear
 1SA,24,9,8,thou,you,pronoun-thou-to-you
 1SA,24,9,14,seeketh,seeks,verb-seeketh-to-seeks
@@ -3417,6 +3431,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,26,15,6,Art,Are,verb-art-to-are
 1SA,26,15,8,thou,you,pronoun-thou-to-you
 1SA,26,15,17,thee,you,pronoun-thee-to-you
+1SA,26,15,20,wherefore,why,wherefore-why-1sa-26-15-20
 1SA,26,15,22,hast,have,verb-hast-to-have
 1SA,26,15,23,thou,you,pronoun-thou-to-you
 1SA,26,15,26,thy,your,possessive-thy-to-your
@@ -3427,6 +3442,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,26,16,14,ye,you,pronoun-ye-to-you
 1SA,26,16,20,ye,you,pronoun-ye-to-you
 1SA,26,17,10,thy,your,possessive-thy-to-your
+1SA,26,18,4,Wherefore,Why,wherefore-why-1sa-26-18-4
 1SA,26,18,5,doth,does,verb-doth-to-does
 1SA,26,18,23,mine,my,possessive-mine-before-listed-word-to-my
 1SA,26,19,5,thee,you,pronoun-thee-to-you
@@ -3470,6 +3486,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,28,9,9,knowest,know,verb-knowest-to-know
 1SA,28,9,12,hath,has,verb-hath-to-has
 1SA,28,9,16,hath,has,verb-hath-to-has
+1SA,28,9,31,wherefore,why,wherefore-why-1sa-28-9-31
 1SA,28,9,33,layest,lay,verb-layest-to-lay
 1SA,28,9,34,thou,you,pronoun-thou-to-you
 1SA,28,10,3,sware,swore,verb-sware-to-swore
@@ -3490,6 +3507,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,28,15,50,thee,you,pronoun-thee-to-you
 1SA,28,15,52,thou,you,pronoun-thou-to-you
 1SA,28,15,53,mayest,may,verb-mayest-to-may
+1SA,28,16,4,Wherefore,Why,wherefore-why-1sa-28-16-4
 1SA,28,16,6,dost,do,verb-dost-to-do
 1SA,28,16,7,thou,you,pronoun-thou-to-you
 1SA,28,16,17,thee,you,pronoun-thee-to-you
@@ -4497,6 +4515,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CO,11,4,33,ye,you,pronoun-ye-to-you
 2CO,11,6,16,throughly,thoroughly,spelling-throughly-to-thoroughly
 2CO,11,7,10,ye,you,pronoun-ye-to-you
+2CO,11,11,1,Wherefore,Why,wherefore-why-2co-11-11-1
 2CO,11,11,8,knoweth,knows,verb-knoweth-to-knows
 2CO,11,19,2,ye,you,pronoun-ye-to-you
 2CO,11,19,7,ye,you,pronoun-ye-to-you
@@ -4768,6 +4787,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2ES,4,10,17,canst,can,verb-canst-to-can
 2ES,4,10,18,thou,you,pronoun-thou-to-you
 2ES,4,11,3,thy,your,possessive-thy-to-your
+2ES,4,12,30,wherefore,why,wherefore-why-2es-4-12-30
 2ES,4,18,2,thou,you,pronoun-thou-to-you
 2ES,4,18,3,wert,were,verb-wert-to-were
 2ES,4,18,6,betwixt,between,spelling-betwixt-to-between
@@ -4783,6 +4803,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2ES,4,20,18,thyself,yourself,pronoun-thyself-to-yourself
 2ES,4,21,38,dwelleth,dwells,verb-dwelleth-to-dwells
 2ES,4,22,8,thee,you,pronoun-thee-to-you
+2ES,4,23,23,wherefore,why,wherefore-why-2es-4-23-23
 2ES,4,23,41,thou,you,pronoun-thou-to-you
 2ES,4,23,42,hast,have,verb-hast-to-have
 2ES,4,26,9,thou,you,pronoun-thou-to-you
@@ -4797,6 +4818,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2ES,4,30,22,hath,has,verb-hath-to-has
 2ES,4,31,4,thyself,yourself,pronoun-thyself-to-yourself
 2ES,4,31,15,hath,has,verb-hath-to-has
+2ES,4,33,15,wherefore,why,wherefore-why-2es-4-33-15
 2ES,4,34,8,thou,you,pronoun-thou-to-you
 2ES,4,34,15,thy,your,possessive-thy-to-your
 2ES,4,34,25,thou,you,pronoun-thou-to-you
@@ -4904,6 +4926,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2ES,5,33,23,thou,you,pronoun-thou-to-you
 2ES,5,35,6,Thou,You,pronoun-thou-to-you
 2ES,5,35,7,canst,can,verb-canst-to-can
+2ES,5,35,12,Wherefore,Why,wherefore-why-2es-5-35-12
 2ES,5,37,20,shew,show,spelling-shew-to-show
 2ES,5,37,33,thee,you,pronoun-thee-to-you
 2ES,5,37,37,thou,you,pronoun-thou-to-you
@@ -4945,6 +4968,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2ES,5,50,34,draweth,draws,verb-draweth-to-draws
 2ES,5,51,10,beareth,bears,verb-beareth-to-bears
 2ES,5,51,16,thee,you,pronoun-thee-to-you
+2ES,5,52,4,Wherefore,Why,wherefore-why-2es-5-52-4
 2ES,5,52,9,thou,you,pronoun-thou-to-you
 2ES,5,52,10,hast,have,verb-hast-to-have
 2ES,5,53,5,thee,you,pronoun-thee-to-you
@@ -5083,6 +5107,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2ES,7,26,13,thee,you,pronoun-thee-to-you
 2ES,7,31,9,awaketh,awakes,verb-awaketh-to-awakes
 2ES,7,35,11,shewed,showed,spelling-shewed-to-showed
+2ES,7,41,20,wherefore,why,wherefore-why-2es-7-41-20
 2ES,7,42,16,doth,does,verb-doth-to-does
 2ES,7,45,18,hath,has,verb-hath-to-has
 2ES,7,48,2,thou,you,pronoun-thou-to-you
@@ -5289,6 +5314,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2ES,9,37,7,remaineth,remains,verb-remaineth-to-remains
 2ES,9,38,4,spake,spoke,verb-spake-to-spoke
 2ES,9,38,14,mine,my,possessive-mine-before-listed-word-to-my
+2ES,9,40,5,Wherefore,Why,wherefore-why-2es-9-40-5
 2ES,9,40,6,weepest,weep,verb-weepest-to-weep
 2ES,9,40,7,thou,you,pronoun-thou-to-you
 2ES,9,40,9,art,are,verb-art-to-are
@@ -5360,6 +5386,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2ES,10,37,10,thy,your,possessive-thy-to-your
 2ES,10,38,13,thee,you,pronoun-thee-to-you
 2ES,10,38,16,thee,you,pronoun-thee-to-you
+2ES,10,38,17,wherefore,why,wherefore-why-2es-10-38-17
 2ES,10,38,18,thou,you,pronoun-thou-to-you
 2ES,10,38,19,art,are,verb-art-to-are
 2ES,10,38,30,thee,you,pronoun-thee-to-you
@@ -5575,6 +5602,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2ES,13,50,5,shew,show,spelling-shew-to-show
 2ES,13,51,7,bearest,bear,verb-bearest-to-bear
 2ES,13,51,9,shew,show,spelling-shew-to-show
+2ES,13,51,12,Wherefore,Why,wherefore-why-2es-13-51-12
 2ES,13,52,8,thou,you,pronoun-thou-to-you
 2ES,13,52,9,canst,can,verb-canst-to-can
 2ES,13,53,9,thou,you,pronoun-thou-to-you
@@ -5984,6 +6012,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,4,16,32,thine,your,possessive-thine-default-to-your
 2KI,4,17,6,bare,bore,verb-bare-to-bore
 2KI,4,22,13,thee,you,pronoun-thee-to-you
+2KI,4,23,4,Wherefore,Why,wherefore-why-2ki-4-23-4
 2KI,4,23,5,wilt,will,verb-wilt-to-will
 2KI,4,23,6,thou,you,pronoun-thou-to-you
 2KI,4,24,17,thy,your,possessive-thy-to-your
@@ -6013,6 +6042,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,5,6,32,mayest,may,verb-mayest-to-may
 2KI,5,7,34,doth,does,verb-doth-to-does
 2KI,5,7,54,seeketh,seeks,verb-seeketh-to-seeks
+2KI,5,8,29,Wherefore,Why,wherefore-why-2ki-5-8-29
 2KI,5,8,30,hast,have,verb-hast-to-have
 2KI,5,8,31,thou,you,pronoun-thou-to-you
 2KI,5,8,33,thy,your,possessive-thy-to-your
@@ -6156,6 +6186,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,9,7,3,shalt,shall,verb-shalt-to-shall
 2KI,9,7,9,thy,your,possessive-thy-to-your
 2KI,9,8,18,pisseth,pisses,verb-pisseth-to-pisses
+2KI,9,11,19,wherefore,why,wherefore-why-2ki-9-11-19
 2KI,9,11,25,thee,you,pronoun-thee-to-you
 2KI,9,11,31,Ye,You,pronoun-ye-to-you
 2KI,9,12,16,spake,spoke,verb-spake-to-spoke
@@ -6795,6 +6826,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,2,21,19,thee,you,pronoun-thee-to-you
 2SA,2,21,29,thee,you,pronoun-thee-to-you
 2SA,2,22,8,thee,you,pronoun-thee-to-you
+2SA,2,22,13,wherefore,why,wherefore-why-2sa-2-22-13
 2SA,2,22,17,thee,you,pronoun-thee-to-you
 2SA,2,22,31,thy,your,possessive-thy-to-your
 2SA,2,24,23,lieth,lies,verb-lieth-to-lies
@@ -6805,6 +6837,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,2,27,6,liveth,lives,verb-liveth-to-lives
 2SA,2,27,8,thou,you,pronoun-thou-to-you
 2SA,2,27,9,hadst,had,verb-hadst-to-had
+2SA,3,7,19,Wherefore,Why,wherefore-why-2sa-3-7-19
 2SA,3,7,20,hast,have,verb-hast-to-have
 2SA,3,7,21,thou,you,pronoun-thou-to-you
 2SA,3,8,22,shew,show,spelling-shew-to-show
@@ -7082,6 +7115,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,11,19,7,thou,you,pronoun-thou-to-you
 2SA,11,19,8,hast,have,verb-hast-to-have
 2SA,11,20,14,thee,you,pronoun-thee-to-you
+2SA,11,20,15,Wherefore,Why,wherefore-why-2sa-11-20-15
 2SA,11,20,17,ye,you,pronoun-ye-to-you
 2SA,11,20,24,ye,you,pronoun-ye-to-you
 2SA,11,20,28,ye,you,pronoun-ye-to-you
@@ -7111,6 +7145,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,12,8,13,thy,your,possessive-thy-to-your
 2SA,12,8,17,thee,you,pronoun-thee-to-you
 2SA,12,8,38,thee,you,pronoun-thee-to-you
+2SA,12,9,1,Wherefore,Why,wherefore-why-2sa-12-9-1
 2SA,12,9,2,hast,have,verb-hast-to-have
 2SA,12,9,3,thou,you,pronoun-thou-to-you
 2SA,12,9,16,thou,you,pronoun-thou-to-you
@@ -7147,6 +7182,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,12,21,16,didst,did,verb-didst-to-did
 2SA,12,21,33,thou,you,pronoun-thou-to-you
 2SA,12,21,34,didst,did,verb-didst-to-did
+2SA,12,23,6,wherefore,why,wherefore-why-2sa-12-23-6
 2SA,12,24,18,bare,bore,verb-bare-to-bore
 2SA,12,31,31,brickkiln,brick kiln,split-brickkiln
 2SA,13,3,21,subtil,subtle,spelling-subtil-to-subtle
@@ -7216,6 +7252,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,14,11,46,thy,your,possessive-thy-to-your
 2SA,14,12,6,thine,your,possessive-thine-default-to-your
 2SA,14,12,10,thee,you,pronoun-thee-to-you
+2SA,14,13,5,Wherefore,Why,wherefore-why-2sa-14-13-5
 2SA,14,13,7,hast,have,verb-hast-to-have
 2SA,14,13,8,thou,you,pronoun-thou-to-you
 2SA,14,13,21,doth,does,verb-doth-to-does
@@ -7242,10 +7279,12 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,14,22,31,thy,your,possessive-thy-to-your
 2SA,14,22,41,hath,has,verb-hath-to-has
 2SA,14,30,15,hath,has,verb-hath-to-has
+2SA,14,31,15,Wherefore,Why,wherefore-why-2sa-14-31-15
 2SA,14,31,17,thy,your,possessive-thy-to-your
 2SA,14,32,9,thee,you,pronoun-thee-to-you
 2SA,14,32,12,hither,here,direction-hither-to-here
 2SA,14,32,17,thee,you,pronoun-thee-to-you
+2SA,14,32,23,Wherefore,Why,wherefore-why-2sa-14-32-23
 2SA,15,2,42,art,are,verb-art-to-are
 2SA,15,2,43,thou,you,pronoun-thou-to-you
 2SA,15,2,47,Thy,Your,possessive-thy-to-your
@@ -7258,6 +7297,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,15,10,23,ye,you,pronoun-ye-to-you
 2SA,15,10,27,reigneth,reigns,verb-reigneth-to-reigns
 2SA,15,15,10,thy,your,possessive-thy-to-your
+2SA,15,19,9,Wherefore,Why,wherefore-why-2sa-15-19-9
 2SA,15,19,10,goest,go,verb-goest-to-go
 2SA,15,19,11,thou,you,pronoun-thou-to-you
 2SA,15,19,17,thy,your,possessive-thy-to-your
@@ -7324,6 +7364,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,16,9,27,thee,you,pronoun-thee-to-you
 2SA,16,10,12,ye,you,pronoun-ye-to-you
 2SA,16,10,23,hath,has,verb-hath-to-has
+2SA,16,10,33,Wherefore,Why,wherefore-why-2sa-16-10-33
 2SA,16,10,34,hast,have,verb-hast-to-have
 2SA,16,10,35,thou,you,pronoun-thou-to-you
 2SA,16,11,20,seeketh,seeks,verb-seeketh-to-seeks
@@ -7396,6 +7437,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,18,21,11,thou,you,pronoun-thou-to-you
 2SA,18,21,12,hast,have,verb-hast-to-have
 2SA,18,22,18,thee,you,pronoun-thee-to-you
+2SA,18,22,26,Wherefore,Why,wherefore-why-2sa-18-22-26
 2SA,18,22,27,wilt,will,verb-wilt-to-will
 2SA,18,22,28,thou,you,pronoun-thou-to-you
 2SA,18,22,34,thou,you,pronoun-thou-to-you
@@ -7444,6 +7486,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,19,11,22,ye,you,pronoun-ye-to-you
 2SA,19,12,1,Ye,You,pronoun-ye-to-you
 2SA,19,12,5,ye,you,pronoun-ye-to-you
+2SA,19,12,12,wherefore,why,wherefore-why-2sa-19-12-12
 2SA,19,12,15,ye,you,pronoun-ye-to-you
 2SA,19,13,3,ye,you,pronoun-ye-to-you
 2SA,19,13,6,Art,Are,verb-art-to-are
@@ -7460,6 +7503,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,19,23,7,Thou,You,pronoun-thou-to-you
 2SA,19,23,8,shalt,shall,verb-shalt-to-shall
 2SA,19,23,14,sware,swore,verb-sware-to-swore
+2SA,19,25,22,Wherefore,Why,wherefore-why-2sa-19-25-22
 2SA,19,25,23,wentest,went,verb-wentest-to-went
 2SA,19,25,25,thou,you,pronoun-thou-to-you
 2SA,19,26,13,thy,your,possessive-thy-to-your
@@ -7478,6 +7522,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,19,33,8,thou,you,pronoun-thou-to-you
 2SA,19,33,16,thee,you,pronoun-thee-to-you
 2SA,19,35,17,thy,your,possessive-thy-to-your
+2SA,19,35,40,wherefore,why,wherefore-why-2sa-19-35-40
 2SA,19,35,43,thy,your,possessive-thy-to-your
 2SA,19,36,1,Thy,Your,possessive-thy-to-your
 2SA,19,37,2,thy,your,possessive-thy-to-your
@@ -7490,6 +7535,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,19,38,27,shalt,shall,verb-shalt-to-shall
 2SA,19,38,36,thee,you,pronoun-thee-to-you
 2SA,19,41,26,thee,you,pronoun-thee-to-you
+2SA,19,42,21,wherefore,why,wherefore-why-2sa-19-42-21
 2SA,19,42,24,ye,you,pronoun-ye-to-you
 2SA,19,42,39,hath,has,verb-hath-to-has
 2SA,19,43,29,ye,you,pronoun-ye-to-you
@@ -7623,6 +7669,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,24,17,35,thine,your,possessive-thine-default-to-your
 2SA,24,17,39,thee,you,pronoun-thee-to-you
 2SA,24,18,22,threshingfloor,threshing floor,split-threshingfloor
+2SA,24,21,4,Wherefore,Why,wherefore-why-2sa-24-21-4
 2SA,24,21,20,threshingfloor,threshing floor,split-threshingfloor
 2SA,24,21,22,thee,you,pronoun-thee-to-you
 2SA,24,22,16,seemeth,seems,verb-seemeth-to-seems
@@ -8197,6 +8244,7 @@ ACT,19,25,14,ye,you,pronoun-ye-to-you
 ACT,19,26,2,ye,you,pronoun-ye-to-you
 ACT,19,26,18,hath,has,verb-hath-to-has
 ACT,19,27,41,worshippeth,worships,verb-worshippeth-to-worships
+ACT,19,32,20,wherefore,why,wherefore-why-act-19-32-20
 ACT,19,35,11,Ye,You,pronoun-ye-to-you
 ACT,19,35,20,knoweth,knows,verb-knoweth-to-knows
 ACT,19,36,10,ye,you,pronoun-ye-to-you
@@ -8276,6 +8324,7 @@ ACT,22,18,21,thy,your,possessive-thy-to-your
 ACT,22,19,19,thee,you,pronoun-thee-to-you
 ACT,22,20,6,thy,your,possessive-thy-to-your
 ACT,22,21,11,thee,you,pronoun-thee-to-you
+ACT,22,24,25,wherefore,why,wherefore-why-act-22-24-25
 ACT,22,26,17,thou,you,pronoun-thou-to-you
 ACT,22,26,18,doest,do,verb-doest-to-do
 ACT,22,27,12,art,are,verb-art-to-are
@@ -9342,6 +9391,7 @@ DAN,10,19,35,thou,you,pronoun-thou-to-you
 DAN,10,19,36,hast,have,verb-hast-to-have
 DAN,10,20,4,Knowest,Know,verb-knowest-to-know
 DAN,10,20,5,thou,you,pronoun-thou-to-you
+DAN,10,20,6,wherefore,why,wherefore-why-dan-10-20-6
 DAN,10,20,10,thee,you,pronoun-thee-to-you
 DAN,10,21,4,shew,show,spelling-shew-to-show
 DAN,10,21,5,thee,you,pronoun-thee-to-you
@@ -12131,6 +12181,7 @@ DEU,29,19,33,mine,my,possessive-mine-before-listed-word-to-my
 DEU,29,22,42,hath,has,verb-hath-to-has
 DEU,29,23,19,beareth,bears,verb-beareth-to-bears
 DEU,29,23,23,groweth,grows,verb-groweth-to-grows
+DEU,29,24,6,Wherefore,Why,wherefore-why-deu-29-24-6
 DEU,29,24,7,hath,has,verb-hath-to-has
 DEU,29,24,16,meaneth,means,verb-meaneth-to-means
 DEU,30,1,14,thee,you,pronoun-thee-to-you
@@ -12521,6 +12572,7 @@ ECC,5,5,12,shouldest,should,verb-shouldest-to-should
 ECC,5,6,3,thy,your,possessive-thy-to-your
 ECC,5,6,7,thy,your,possessive-thy-to-your
 ECC,5,6,13,thou,you,pronoun-thou-to-you
+ECC,5,6,22,wherefore,why,wherefore-why-ecc-5-6-22
 ECC,5,6,28,thy,your,possessive-thy-to-your
 ECC,5,6,35,thine,your,possessive-thine-default-to-your
 ECC,5,7,13,divers,diverse,spelling-divers-to-diverse
@@ -13013,6 +13065,7 @@ EXO,2,7,28,thee,you,pronoun-thee-to-you
 EXO,2,9,20,thee,you,pronoun-thee-to-you
 EXO,2,9,21,thy,your,possessive-thy-to-your
 EXO,2,11,31,an,a,article-an-to-a-before-consonant-sound
+EXO,2,13,26,Wherefore,Why,wherefore-why-exo-2-13-26
 EXO,2,13,27,smitest,smite,verb-smitest-to-smite
 EXO,2,13,28,thou,you,pronoun-thou-to-you
 EXO,2,13,29,thy,your,possessive-thy-to-your
@@ -13125,6 +13178,7 @@ EXO,4,30,3,spake,spoke,verb-spake-to-spoke
 EXO,5,1,12,saith,says,verb-saith-to-says
 EXO,5,3,9,hath,has,verb-hath-to-has
 EXO,5,3,18,thee,you,pronoun-thee-to-you
+EXO,5,4,9,Wherefore,Why,wherefore-why-exo-5-4-9
 EXO,5,4,11,ye,you,pronoun-ye-to-you
 EXO,5,5,14,ye,you,pronoun-ye-to-you
 EXO,5,7,1,Ye,You,pronoun-ye-to-you
@@ -13136,7 +13190,9 @@ EXO,5,10,20,saith,says,verb-saith-to-says
 EXO,5,11,2,ye,you,pronoun-ye-to-you
 EXO,5,11,7,ye,you,pronoun-ye-to-you
 EXO,5,11,13,ought,aught,override-ought-anything-exo-5-11-13-to-aught
+EXO,5,14,20,Wherefore,Why,wherefore-why-exo-5-14-20
 EXO,5,14,22,ye,you,pronoun-ye-to-you
+EXO,5,15,15,Wherefore,Why,wherefore-why-exo-5-15-15
 EXO,5,15,16,dealest,deal,verb-dealest-to-deal
 EXO,5,15,17,thou,you,pronoun-thou-to-you
 EXO,5,15,20,thy,your,possessive-thy-to-your
@@ -13151,6 +13207,7 @@ EXO,5,19,21,Ye,You,pronoun-ye-to-you
 EXO,5,19,24,minish,diminish,spelling-minish-to-diminish
 EXO,5,19,25,ought,aught,override-ought-anything-exo-5-19-25-to-aught
 EXO,5,21,14,ye,you,pronoun-ye-to-you
+EXO,5,22,10,wherefore,why,wherefore-why-exo-5-22-10
 EXO,5,22,11,hast,have,verb-hast-to-have
 EXO,5,22,12,thou,you,pronoun-thou-to-you
 EXO,5,22,22,thou,you,pronoun-thou-to-you
@@ -13462,6 +13519,7 @@ EXO,14,3,18,hath,has,verb-hath-to-has
 EXO,14,8,28,an,a,article-an-to-a-before-consonant-sound
 EXO,14,11,13,hast,have,verb-hast-to-have
 EXO,14,11,14,thou,you,pronoun-thou-to-you
+EXO,14,11,23,wherefore,why,wherefore-why-exo-14-11-23
 EXO,14,11,24,hast,have,verb-hast-to-have
 EXO,14,11,25,thou,you,pronoun-thou-to-you
 EXO,14,12,10,thee,you,pronoun-thee-to-you
@@ -13470,6 +13528,7 @@ EXO,14,13,22,shew,show,spelling-shew-to-show
 EXO,14,13,31,ye,you,pronoun-ye-to-you
 EXO,14,13,36,ye,you,pronoun-ye-to-you
 EXO,14,14,8,ye,you,pronoun-ye-to-you
+EXO,14,15,7,Wherefore,Why,wherefore-why-exo-14-15-7
 EXO,14,15,8,criest,cry,verb-criest-to-cry
 EXO,14,15,9,thou,you,pronoun-thou-to-you
 EXO,14,16,3,thou,you,pronoun-thou-to-you
@@ -13565,7 +13624,9 @@ EXO,16,29,13,giveth,gives,verb-giveth-to-gives
 EXO,16,29,25,ye,you,pronoun-ye-to-you
 EXO,16,32,11,commandeth,commands,verb-commandeth-to-commands
 EXO,17,2,24,ye,you,pronoun-ye-to-you
+EXO,17,2,27,wherefore,why,wherefore-why-exo-17-2-27
 EXO,17,2,29,ye,you,pronoun-ye-to-you
+EXO,17,3,16,Wherefore,Why,wherefore-why-exo-17-3-16
 EXO,17,3,20,thou,you,pronoun-thou-to-you
 EXO,17,3,21,hast,have,verb-hast-to-have
 EXO,17,5,15,thee,you,pronoun-thee-to-you
@@ -14391,6 +14452,7 @@ EXO,32,11,13,thy,your,possessive-thy-to-your
 EXO,32,11,18,thy,your,possessive-thy-to-your
 EXO,32,11,21,thou,you,pronoun-thou-to-you
 EXO,32,11,22,hast,have,verb-hast-to-have
+EXO,32,12,1,Wherefore,Why,wherefore-why-exo-32-12-1
 EXO,32,12,33,thy,your,possessive-thy-to-your
 EXO,32,12,42,thy,your,possessive-thy-to-your
 EXO,32,13,6,thy,your,possessive-thy-to-your
@@ -15675,6 +15737,7 @@ EZK,21,4,9,thee,you,pronoun-thee-to-you
 EZK,21,6,3,thou,you,pronoun-thou-to-you
 EZK,21,6,11,thy,your,possessive-thy-to-your
 EZK,21,7,9,thee,you,pronoun-thee-to-you
+EZK,21,7,10,Wherefore,Why,wherefore-why-ezk-21-7-10
 EZK,21,7,11,sighest,sigh,verb-sighest-to-sigh
 EZK,21,7,12,thou,you,pronoun-thou-to-you
 EZK,21,7,14,thou,you,pronoun-thou-to-you
@@ -17026,6 +17089,7 @@ GAL,3,15,23,disannulleth,disannuls,verb-disannulleth-to-disannuls
 GAL,3,15,25,addeth,adds,verb-addeth-to-adds
 GAL,3,16,12,saith,says,verb-saith-to-says
 GAL,3,16,26,thy,your,possessive-thy-to-your
+GAL,3,19,1,Wherefore,Why,wherefore-why-gal-3-19-1
 GAL,3,19,3,serveth,serves,verb-serveth-to-serves
 GAL,3,22,4,hath,has,verb-hath-to-has
 GAL,3,26,2,ye,you,pronoun-ye-to-you
@@ -17506,6 +17570,7 @@ GEN,18,7,8,fetcht,fetched,spelling-fetcht-to-fetched
 GEN,18,9,9,thy,your,possessive-thy-to-your
 GEN,18,10,9,thee,you,pronoun-thee-to-you
 GEN,18,10,19,thy,your,possessive-thy-to-your
+GEN,18,13,7,Wherefore,Why,wherefore-why-gen-18-13-7
 GEN,18,14,17,thee,you,pronoun-thee-to-you
 GEN,18,15,17,thou,you,pronoun-thou-to-you
 GEN,18,15,18,didst,did,verb-didst-to-did
@@ -17746,6 +17811,7 @@ GEN,24,24,18,bare,bore,verb-bare-to-bore
 GEN,24,27,14,hath,has,verb-hath-to-has
 GEN,24,30,29,spake,spoke,verb-spake-to-spoke
 GEN,24,31,6,thou,you,pronoun-thou-to-you
+GEN,24,31,11,wherefore,why,wherefore-why-gen-24-31-11
 GEN,24,31,12,standest,stand,verb-standest-to-stand
 GEN,24,31,13,thou,you,pronoun-thou-to-you
 GEN,24,33,21,mine,my,possessive-mine-before-listed-word-to-my
@@ -17851,6 +17917,7 @@ GEN,26,24,26,thee,you,pronoun-thee-to-you
 GEN,26,24,30,thee,you,pronoun-thee-to-you
 GEN,26,24,33,thy,your,possessive-thy-to-your
 GEN,26,25,24,digged,dug,verb-digged-to-dug
+GEN,26,27,6,Wherefore,Why,wherefore-why-gen-26-27-6
 GEN,26,27,8,ye,you,pronoun-ye-to-you
 GEN,26,27,12,ye,you,pronoun-ye-to-you
 GEN,26,28,12,thee,you,pronoun-thee-to-you
@@ -18019,6 +18086,7 @@ GEN,29,24,12,an,a,article-an-to-a-before-consonant-sound
 GEN,29,25,22,thou,you,pronoun-thou-to-you
 GEN,29,25,23,hast,have,verb-hast-to-have
 GEN,29,25,32,thee,you,pronoun-thee-to-you
+GEN,29,25,35,wherefore,why,wherefore-why-gen-29-25-35
 GEN,29,25,37,hast,have,verb-hast-to-have
 GEN,29,25,38,thou,you,pronoun-thou-to-you
 GEN,29,27,8,thee,you,pronoun-thee-to-you
@@ -18129,6 +18197,7 @@ GEN,31,26,7,hast,have,verb-hast-to-have
 GEN,31,26,8,thou,you,pronoun-thou-to-you
 GEN,31,26,11,thou,you,pronoun-thou-to-you
 GEN,31,26,12,hast,have,verb-hast-to-have
+GEN,31,27,1,Wherefore,Why,wherefore-why-gen-31-27-1
 GEN,31,27,2,didst,did,verb-didst-to-did
 GEN,31,27,3,thou,you,pronoun-thou-to-you
 GEN,31,27,13,didst,did,verb-didst-to-did
@@ -18144,6 +18213,7 @@ GEN,31,30,5,wouldest,would,verb-wouldest-to-would
 GEN,31,30,10,thou,you,pronoun-thou-to-you
 GEN,31,30,12,longedst,longed,verb-longedst-to-longed
 GEN,31,30,14,thy,your,possessive-thy-to-your
+GEN,31,30,18,wherefore,why,wherefore-why-gen-31-30-18
 GEN,31,30,19,hast,have,verb-hast-to-have
 GEN,31,30,20,thou,you,pronoun-thou-to-you
 GEN,31,31,16,thou,you,pronoun-thou-to-you
@@ -18256,6 +18326,7 @@ GEN,32,28,19,thou,you,pronoun-thou-to-you
 GEN,32,28,27,hast,have,verb-hast-to-have
 GEN,32,29,11,thee,you,pronoun-thee-to-you
 GEN,32,29,12,thy,your,possessive-thy-to-your
+GEN,32,29,17,Wherefore,Why,wherefore-why-gen-32-29-17
 GEN,32,29,21,thou,you,pronoun-thou-to-you
 GEN,32,29,22,dost,do,verb-dost-to-do
 GEN,33,5,20,thee,you,pronoun-thee-to-you
@@ -18394,6 +18465,7 @@ GEN,39,17,16,hast,have,verb-hast-to-have
 GEN,39,19,17,spake,spoke,verb-spake-to-spoke
 GEN,39,19,25,thy,your,possessive-thy-to-your
 GEN,39,21,8,shewed,showed,spelling-shewed-to-showed
+GEN,40,7,18,Wherefore,Why,wherefore-why-gen-40-7-18
 GEN,40,7,20,ye,you,pronoun-ye-to-you
 GEN,40,13,9,thine,your,possessive-thine-default-to-your
 GEN,40,13,13,thee,you,pronoun-thee-to-you
@@ -18486,6 +18558,7 @@ GEN,43,4,15,thee,you,pronoun-thee-to-you
 GEN,43,5,3,thou,you,pronoun-thou-to-you
 GEN,43,5,4,wilt,will,verb-wilt-to-will
 GEN,43,5,19,Ye,You,pronoun-ye-to-you
+GEN,43,6,4,Wherefore,Why,wherefore-why-gen-43-6-4
 GEN,43,6,6,ye,you,pronoun-ye-to-you
 GEN,43,6,17,ye,you,pronoun-ye-to-you
 GEN,43,7,23,ye,you,pronoun-ye-to-you
@@ -18503,11 +18576,13 @@ GEN,43,29,25,spake,spoke,verb-spake-to-spoke
 GEN,43,29,35,thee,you,pronoun-thee-to-you
 GEN,44,4,27,thou,you,pronoun-thou-to-you
 GEN,44,4,28,dost,do,verb-dost-to-do
+GEN,44,4,34,Wherefore,Why,wherefore-why-gen-44-4-34
 GEN,44,4,36,ye,you,pronoun-ye-to-you
 GEN,44,5,9,drinketh,drinks,verb-drinketh-to-drinks
 GEN,44,5,14,divineth,divines,verb-divineth-to-divines
 GEN,44,5,15,ye,you,pronoun-ye-to-you
 GEN,44,6,7,spake,spoke,verb-spake-to-spoke
+GEN,44,7,6,Wherefore,Why,wherefore-why-gen-44-7-6
 GEN,44,7,7,saith,says,verb-saith-to-says
 GEN,44,7,15,thy,your,possessive-thy-to-your
 GEN,44,8,15,thee,you,pronoun-thee-to-you
@@ -18625,6 +18700,7 @@ GEN,47,15,33,thy,your,possessive-thy-to-your
 GEN,47,15,38,faileth,fails,verb-faileth-to-fails
 GEN,47,18,34,hath,has,verb-hath-to-has
 GEN,47,18,42,ought,aught,override-ought-anything-gen-47-18-42-to-aught
+GEN,47,19,1,Wherefore,Why,wherefore-why-gen-47-19-1
 GEN,47,19,6,thine,your,possessive-thine-default-to-your
 GEN,47,23,26,ye,you,pronoun-ye-to-you
 GEN,47,24,11,ye,you,pronoun-ye-to-you
@@ -18754,6 +18830,7 @@ HAB,1,12,30,hast,have,verb-hast-to-have
 HAB,1,13,1,Thou,You,pronoun-thou-to-you
 HAB,1,13,2,art,are,verb-art-to-are
 HAB,1,13,11,canst,can,verb-canst-to-can
+HAB,1,13,16,wherefore,why,wherefore-why-hab-1-13-16
 HAB,1,13,17,lookest,look,verb-lookest-to-look
 HAB,1,13,18,thou,you,pronoun-thou-to-you
 HAB,1,13,25,holdest,hold,verb-holdest-to-hold
@@ -19402,6 +19479,7 @@ ISA,5,1,7,wellbeloved,well-beloved,split-wellbeloved
 ISA,5,1,17,wellbeloved,well-beloved,split-wellbeloved
 ISA,5,1,18,hath,has,verb-hath-to-has
 ISA,5,3,15,betwixt,between,spelling-betwixt-to-between
+ISA,5,4,17,wherefore,why,wherefore-why-isa-5-4-17
 ISA,5,6,13,digged,dug,verb-digged-to-dug
 ISA,5,9,2,mine,my,possessive-mine-before-listed-word-to-my
 ISA,5,10,14,an,a,article-an-to-a-before-consonant-sound
@@ -20798,6 +20876,7 @@ ISA,49,26,36,thy,your,possessive-thy-to-your
 ISA,49,26,39,thy,your,possessive-thy-to-your
 ISA,50,1,2,saith,says,verb-saith-to-says
 ISA,50,1,36,ye,you,pronoun-ye-to-you
+ISA,50,2,1,Wherefore,Why,wherefore-why-isa-50-2-1
 ISA,50,2,51,stinketh,stinks,verb-stinketh-to-stinks
 ISA,50,2,58,dieth,dies,verb-dieth-to-dies
 ISA,50,4,4,hath,has,verb-hath-to-has
@@ -20991,6 +21070,7 @@ ISA,55,1,5,thirsteth,thirsts,verb-thirsteth-to-thirsts
 ISA,55,1,7,ye,you,pronoun-ye-to-you
 ISA,55,1,14,hath,has,verb-hath-to-has
 ISA,55,1,18,ye,you,pronoun-ye-to-you
+ISA,55,2,1,Wherefore,Why,wherefore-why-isa-55-2-1
 ISA,55,2,3,ye,you,pronoun-ye-to-you
 ISA,55,2,18,satisfieth,satisfies,verb-satisfieth-to-satisfies
 ISA,55,2,26,ye,you,pronoun-ye-to-you
@@ -21111,8 +21191,10 @@ ISA,57,19,22,saith,says,verb-saith-to-says
 ISA,57,21,5,saith,says,verb-saith-to-says
 ISA,58,1,7,thy,your,possessive-thy-to-your
 ISA,58,1,13,shew,show,spelling-shew-to-show
+ISA,58,3,1,Wherefore,Why,wherefore-why-isa-58-3-1
 ISA,58,3,8,thou,you,pronoun-thou-to-you
 ISA,58,3,9,seest,see,verb-seest-to-see
+ISA,58,3,11,wherefore,why,wherefore-why-isa-58-3-11
 ISA,58,3,18,thou,you,pronoun-thou-to-you
 ISA,58,3,19,takest,take,verb-takest-to-take
 ISA,58,3,29,ye,you,pronoun-ye-to-you
@@ -21315,6 +21397,7 @@ ISA,62,11,22,cometh,comes,verb-cometh-to-comes
 ISA,62,12,15,thou,you,pronoun-thou-to-you
 ISA,62,12,16,shalt,shall,verb-shalt-to-shall
 ISA,63,1,5,cometh,comes,verb-cometh-to-comes
+ISA,63,2,1,Wherefore,Why,wherefore-why-isa-63-2-1
 ISA,63,2,2,art,are,verb-art-to-are
 ISA,63,2,3,thou,you,pronoun-thou-to-you
 ISA,63,2,6,thine,your,possessive-thine-default-to-your
@@ -21933,6 +22016,7 @@ JDG,11,36,28,thy,your,possessive-thy-to-your
 JDG,11,36,34,hath,has,verb-hath-to-has
 JDG,11,36,38,thee,you,pronoun-thee-to-you
 JDG,11,36,40,thine,your,possessive-thine-default-to-your
+JDG,12,1,16,Wherefore,Why,wherefore-why-jdg-12-1-16
 JDG,12,1,17,passedst,passed,verb-passedst-to-passed
 JDG,12,1,18,thou,you,pronoun-thou-to-you
 JDG,12,1,28,didst,did,verb-didst-to-did
@@ -21941,6 +22025,7 @@ JDG,12,1,39,thine,your,possessive-thine-default-to-your
 JDG,12,1,42,thee,you,pronoun-thee-to-you
 JDG,12,2,24,ye,you,pronoun-ye-to-you
 JDG,12,3,6,ye,you,pronoun-ye-to-you
+JDG,12,3,33,wherefore,why,wherefore-why-jdg-12-3-33
 JDG,12,3,36,ye,you,pronoun-ye-to-you
 JDG,12,4,24,Ye,You,pronoun-ye-to-you
 JDG,12,5,36,Art,Are,verb-art-to-are
@@ -22389,6 +22474,7 @@ JDT,10,22,3,shewed,showed,spelling-shewed-to-showed
 JDT,11,1,14,thine,your,possessive-thine-default-to-your
 JDT,11,2,4,thy,your,possessive-thy-to-your
 JDT,11,2,7,dwelleth,dwells,verb-dwelleth-to-dwells
+JDT,11,3,5,wherefore,why,wherefore-why-jdt-11-3-5
 JDT,11,3,6,thou,you,pronoun-thou-to-you
 JDT,11,3,7,art,are,verb-art-to-are
 JDT,11,3,12,art,are,verb-art-to-are
@@ -22659,11 +22745,13 @@ JER,2,28,18,thee,you,pronoun-thee-to-you
 JER,2,28,23,thy,your,possessive-thy-to-your
 JER,2,28,31,thy,your,possessive-thy-to-your
 JER,2,28,34,thy,your,possessive-thy-to-your
+JER,2,29,1,Wherefore,Why,wherefore-why-jer-2-29-1
 JER,2,29,3,ye,you,pronoun-ye-to-you
 JER,2,29,7,ye,you,pronoun-ye-to-you
 JER,2,29,13,saith,says,verb-saith-to-says
 JER,2,30,15,hath,has,verb-hath-to-has
 JER,2,31,4,ye,you,pronoun-ye-to-you
+JER,2,31,21,wherefore,why,wherefore-why-jer-2-31-21
 JER,2,31,34,thee,you,pronoun-thee-to-you
 JER,2,33,2,trimmest,trim,verb-trimmest-to-trim
 JER,2,33,3,thou,you,pronoun-thou-to-you
@@ -22856,6 +22944,7 @@ JER,5,17,45,thou,you,pronoun-thou-to-you
 JER,5,17,46,trustedst,trusted,verb-trustedst-to-trusted
 JER,5,18,5,saith,says,verb-saith-to-says
 JER,5,19,8,ye,you,pronoun-ye-to-you
+JER,5,19,11,Wherefore,Why,wherefore-why-jer-5-19-11
 JER,5,19,12,doeth,does,verb-doeth-to-does
 JER,5,19,23,shalt,shall,verb-shalt-to-shall
 JER,5,19,24,thou,you,pronoun-thou-to-you
@@ -23066,7 +23155,9 @@ JER,12,1,3,thou,you,pronoun-thou-to-you
 JER,12,1,10,thee,you,pronoun-thee-to-you
 JER,12,1,16,thee,you,pronoun-thee-to-you
 JER,12,1,18,thy,your,possessive-thy-to-your
+JER,12,1,20,Wherefore,Why,wherefore-why-jer-12-1-20
 JER,12,1,21,doth,does,verb-doth-to-does
+JER,12,1,28,wherefore,why,wherefore-why-jer-12-1-28
 JER,12,2,1,Thou,You,pronoun-thou-to-you
 JER,12,2,2,hast,have,verb-hast-to-have
 JER,12,2,17,thou,you,pronoun-thou-to-you
@@ -23140,6 +23231,7 @@ JER,13,21,22,thee,you,pronoun-thee-to-you
 JER,13,21,27,thee,you,pronoun-thee-to-you
 JER,13,22,3,thou,you,pronoun-thou-to-you
 JER,13,22,6,thine,your,possessive-thine-default-to-your
+JER,13,22,8,Wherefore,Why,wherefore-why-jer-13-22-8
 JER,13,22,18,thine,your,possessive-thine-default-to-your
 JER,13,22,21,thy,your,possessive-thy-to-your
 JER,13,22,25,thy,your,possessive-thy-to-your
@@ -23286,6 +23378,7 @@ JER,16,10,8,thou,you,pronoun-thou-to-you
 JER,16,10,9,shalt,shall,verb-shalt-to-shall
 JER,16,10,10,shew,show,spelling-shew-to-show
 JER,16,10,21,thee,you,pronoun-thee-to-you
+JER,16,10,22,Wherefore,Why,wherefore-why-jer-16-10-22
 JER,16,10,23,hath,has,verb-hath-to-has
 JER,16,11,2,shalt,shall,verb-shalt-to-shall
 JER,16,11,3,thou,you,pronoun-thou-to-you
@@ -23429,6 +23522,7 @@ JER,20,13,6,ye,you,pronoun-ye-to-you
 JER,20,13,11,hath,has,verb-hath-to-has
 JER,20,14,16,bare,bore,verb-bare-to-bore
 JER,20,15,18,thee,you,pronoun-thee-to-you
+JER,20,18,1,Wherefore,Why,wherefore-why-jer-20-18-1
 JER,21,2,4,thee,you,pronoun-thee-to-you
 JER,21,2,15,maketh,makes,verb-maketh-to-makes
 JER,21,3,8,ye,you,pronoun-ye-to-you
@@ -23463,6 +23557,7 @@ JER,22,6,13,art,are,verb-art-to-are
 JER,22,6,27,thee,you,pronoun-thee-to-you
 JER,22,7,7,thee,you,pronoun-thee-to-you
 JER,22,7,18,thy,your,possessive-thy-to-your
+JER,22,8,18,Wherefore,Why,wherefore-why-jer-22-8-18
 JER,22,8,19,hath,has,verb-hath-to-has
 JER,22,10,2,ye,you,pronoun-ye-to-you
 JER,22,10,16,goeth,goes,verb-goeth-to-goes
@@ -23521,6 +23616,7 @@ JER,22,26,12,thee,you,pronoun-thee-to-you
 JER,22,26,17,ye,you,pronoun-ye-to-you
 JER,22,26,24,ye,you,pronoun-ye-to-you
 JER,22,27,10,thither,there,direction-thither-to-there
+JER,22,28,17,wherefore,why,wherefore-why-jer-22-28-17
 JER,22,30,2,saith,says,verb-saith-to-says
 JER,22,30,6,ye,you,pronoun-ye-to-you
 JER,23,1,15,saith,says,verb-saith-to-says
@@ -23678,6 +23774,7 @@ JER,27,15,26,ye,you,pronoun-ye-to-you
 JER,27,15,29,ye,you,pronoun-ye-to-you
 JER,27,16,3,spake,spoke,verb-spake-to-spoke
 JER,27,16,14,saith,says,verb-saith-to-says
+JER,27,17,12,wherefore,why,wherefore-why-jer-27-17-12
 JER,27,19,3,saith,says,verb-saith-to-says
 JER,27,21,3,saith,says,verb-saith-to-says
 JER,27,22,19,saith,says,verb-saith-to-says
@@ -23776,6 +23873,7 @@ JER,30,4,9,spake,spoke,verb-spake-to-spoke
 JER,30,5,3,saith,says,verb-saith-to-says
 JER,30,6,2,ye,you,pronoun-ye-to-you
 JER,30,6,9,doth,does,verb-doth-to-does
+JER,30,6,13,wherefore,why,wherefore-why-jer-30-6-13
 JER,30,8,10,saith,says,verb-saith-to-says
 JER,30,8,23,thy,your,possessive-thy-to-your
 JER,30,8,28,thy,your,possessive-thy-to-your
@@ -23897,6 +23995,7 @@ JER,31,36,8,saith,says,verb-saith-to-says
 JER,31,37,2,saith,says,verb-saith-to-says
 JER,31,37,36,saith,says,verb-saith-to-says
 JER,31,38,5,saith,says,verb-saith-to-says
+JER,32,3,11,Wherefore,Why,wherefore-why-jer-32-3-11
 JER,32,3,12,dost,do,verb-dost-to-do
 JER,32,3,13,thou,you,pronoun-thou-to-you
 JER,32,3,18,saith,says,verb-saith-to-says
@@ -24202,6 +24301,7 @@ JER,40,14,16,hath,has,verb-hath-to-has
 JER,40,14,25,thee,you,pronoun-thee-to-you
 JER,40,15,7,spake,spoke,verb-spake-to-spoke
 JER,40,15,19,thee,you,pronoun-thee-to-you
+JER,40,15,35,wherefore,why,wherefore-why-jer-40-15-35
 JER,40,15,39,thee,you,pronoun-thee-to-you
 JER,40,15,48,thee,you,pronoun-thee-to-you
 JER,40,16,14,Thou,You,pronoun-thou-to-you
@@ -24266,6 +24366,7 @@ JER,44,2,41,dwelleth,dwells,verb-dwelleth-to-dwells
 JER,44,3,32,ye,you,pronoun-ye-to-you
 JER,44,6,5,mine,my,possessive-mine-before-listed-word-to-my
 JER,44,7,4,saith,says,verb-saith-to-says
+JER,44,7,15,Wherefore,Why,wherefore-why-jer-44-7-15
 JER,44,7,17,ye,you,pronoun-ye-to-you
 JER,44,8,3,ye,you,pronoun-ye-to-you
 JER,44,8,24,whither,where,direction-whither-to-where
@@ -24312,6 +24413,7 @@ JER,45,5,38,thou,you,pronoun-thou-to-you
 JER,45,5,39,goest,go,verb-goest-to-go
 JER,46,3,2,ye,you,pronoun-ye-to-you
 JER,46,4,7,ye,you,pronoun-ye-to-you
+JER,46,5,1,Wherefore,Why,wherefore-why-jer-46-5-1
 JER,46,5,31,saith,says,verb-saith-to-says
 JER,46,7,5,cometh,comes,verb-cometh-to-comes
 JER,46,8,2,riseth,rises,verb-riseth-to-rises
@@ -24439,6 +24541,7 @@ JER,49,1,18,doth,does,verb-doth-to-does
 JER,49,2,6,saith,says,verb-saith-to-says
 JER,49,2,51,saith,says,verb-saith-to-says
 JER,49,3,9,ye,you,pronoun-ye-to-you
+JER,49,4,1,Wherefore,Why,wherefore-why-jer-49-4-1
 JER,49,4,2,gloriest,glory,verb-gloriest-to-glory
 JER,49,4,3,thou,you,pronoun-thou-to-you
 JER,49,4,7,thy,your,possessive-thy-to-your
@@ -25217,6 +25320,7 @@ JHN,9,22,3,spake,spoke,verb-spake-to-spoke
 JHN,9,26,11,thee,you,pronoun-thee-to-you
 JHN,9,26,15,thine,your,possessive-thine-default-to-your
 JHN,9,27,10,ye,you,pronoun-ye-to-you
+JHN,9,27,14,wherefore,why,wherefore-why-jhn-9-27-14
 JHN,9,27,16,ye,you,pronoun-ye-to-you
 JHN,9,27,21,ye,you,pronoun-ye-to-you
 JHN,9,28,7,Thou,You,pronoun-thou-to-you
@@ -25974,6 +26078,7 @@ JOB,2,13,17,spake,spoke,verb-spake-to-spoke
 JOB,3,2,3,spake,spoke,verb-spake-to-spoke
 JOB,3,10,16,mine,my,possessive-mine-before-listed-word-to-my
 JOB,3,16,3,an,a,article-an-to-a-before-consonant-sound
+JOB,3,20,1,Wherefore,Why,wherefore-why-job-3-20-1
 JOB,3,21,7,cometh,comes,verb-cometh-to-comes
 JOB,3,23,15,hath,has,verb-hath-to-has
 JOB,3,24,4,cometh,comes,verb-cometh-to-comes
@@ -26166,6 +26271,7 @@ JOB,9,31,3,thou,you,pronoun-thou-to-you
 JOB,9,31,10,mine,my,possessive-mine-before-listed-word-to-my
 JOB,9,33,6,betwixt,between,spelling-betwixt-to-between
 JOB,10,2,10,shew,show,spelling-shew-to-show
+JOB,10,2,12,wherefore,why,wherefore-why-job-10-2-12
 JOB,10,2,13,thou,you,pronoun-thou-to-you
 JOB,10,2,14,contendest,contend,verb-contendest-to-contend
 JOB,10,3,5,thee,you,pronoun-thee-to-you
@@ -26227,6 +26333,7 @@ JOB,10,17,2,renewest,renew,verb-renewest-to-renew
 JOB,10,17,3,thy,your,possessive-thy-to-your
 JOB,10,17,8,increasest,increase,verb-increasest-to-increase
 JOB,10,17,9,thine,your,possessive-thine-default-to-your
+JOB,10,18,1,Wherefore,Why,wherefore-why-job-10-18-1
 JOB,10,18,3,hast,have,verb-hast-to-have
 JOB,10,18,4,thou,you,pronoun-thou-to-you
 JOB,11,3,2,thy,your,possessive-thy-to-your
@@ -26335,6 +26442,7 @@ JOB,13,8,7,ye,you,pronoun-ye-to-you
 JOB,13,9,14,mocketh,mocks,verb-mocketh-to-mocks
 JOB,13,9,17,ye,you,pronoun-ye-to-you
 JOB,13,10,7,ye,you,pronoun-ye-to-you
+JOB,13,14,1,Wherefore,Why,wherefore-why-job-13-14-1
 JOB,13,14,15,mine,my,possessive-mine-before-listed-word-to-my
 JOB,13,15,15,mine,my,possessive-mine-before-listed-word-to-my
 JOB,13,16,8,an,a,article-an-to-a-before-consonant-sound
@@ -26344,6 +26452,7 @@ JOB,13,21,10,thy,your,possessive-thy-to-your
 JOB,13,22,3,thou,you,pronoun-thou-to-you
 JOB,13,22,14,thou,you,pronoun-thou-to-you
 JOB,13,23,4,mine,my,possessive-mine-before-listed-word-to-my
+JOB,13,24,1,Wherefore,Why,wherefore-why-job-13-24-1
 JOB,13,24,2,hidest,hide,verb-hidest-to-hide
 JOB,13,24,3,thou,you,pronoun-thou-to-you
 JOB,13,24,4,thy,your,possessive-thy-to-your
@@ -26522,6 +26631,7 @@ JOB,17,14,7,art,are,verb-art-to-are
 JOB,17,14,13,Thou,You,pronoun-thou-to-you
 JOB,17,14,14,art,are,verb-art-to-are
 JOB,18,2,7,ye,you,pronoun-ye-to-you
+JOB,18,3,1,Wherefore,Why,wherefore-why-job-18-3-1
 JOB,18,4,2,teareth,tears,verb-teareth-to-tears
 JOB,18,4,13,thee,you,pronoun-thee-to-you
 JOB,18,8,14,walketh,walks,verb-walketh-to-walks
@@ -26573,6 +26683,7 @@ JOB,20,22,3,fulness,fullness,spelling-fulness-to-fullness
 JOB,20,25,5,cometh,comes,verb-cometh-to-comes
 JOB,20,25,14,cometh,comes,verb-cometh-to-comes
 JOB,21,6,10,taketh,takes,verb-taketh-to-takes
+JOB,21,7,1,Wherefore,Why,wherefore-why-job-21-7-1
 JOB,21,10,3,gendereth,genders,verb-gendereth-to-genders
 JOB,21,10,5,faileth,fails,verb-faileth-to-fails
 JOB,21,10,9,calveth,calves,verb-calveth-to-calves
@@ -27278,6 +27389,7 @@ JOL,2,13,30,repenteth,repents,verb-repenteth-to-repents
 JOL,2,14,2,knoweth,knows,verb-knoweth-to-knows
 JOL,2,17,21,thy,your,possessive-thy-to-your
 JOL,2,17,28,thine,your,possessive-thine-default-to-your
+JOL,2,17,39,wherefore,why,wherefore-why-jol-2-17-39
 JOL,2,19,22,ye,you,pronoun-ye-to-you
 JOL,2,20,52,hath,has,verb-hath-to-has
 JOL,2,22,4,ye,you,pronoun-ye-to-you
@@ -27537,6 +27649,7 @@ JOS,6,26,20,buildeth,builds,verb-buildeth-to-builds
 JOS,7,2,20,spake,spoke,verb-spake-to-spoke
 JOS,7,3,38,thither,there,direction-thither-to-there
 JOS,7,4,5,thither,there,direction-thither-to-there
+JOS,7,7,8,wherefore,why,wherefore-why-jos-7-7-8
 JOS,7,7,9,hast,have,verb-hast-to-have
 JOS,7,7,10,thou,you,pronoun-thou-to-you
 JOS,7,8,9,turneth,turns,verb-turneth-to-turns
@@ -27544,6 +27657,7 @@ JOS,7,9,30,wilt,will,verb-wilt-to-will
 JOS,7,9,31,thou,you,pronoun-thou-to-you
 JOS,7,9,34,thy,your,possessive-thy-to-your
 JOS,7,10,8,thee,you,pronoun-thee-to-you
+JOS,7,10,10,wherefore,why,wherefore-why-jos-7-10-10
 JOS,7,10,11,liest,lie,verb-liest-to-lie
 JOS,7,10,12,thou,you,pronoun-thou-to-you
 JOS,7,10,15,thy,your,possessive-thy-to-your
@@ -27601,6 +27715,7 @@ JOS,9,11,38,ye,you,pronoun-ye-to-you
 JOS,9,15,23,sware,swore,verb-sware-to-swore
 JOS,9,20,24,sware,swore,verb-sware-to-swore
 JOS,9,22,8,spake,spoke,verb-spake-to-spoke
+JOS,9,22,12,Wherefore,Why,wherefore-why-jos-9-22-12
 JOS,9,22,14,ye,you,pronoun-ye-to-you
 JOS,9,22,25,ye,you,pronoun-ye-to-you
 JOS,9,23,3,ye,you,pronoun-ye-to-you
@@ -27961,6 +28076,7 @@ LAM,3,37,5,saith,says,verb-saith-to-says
 LAM,3,37,8,cometh,comes,verb-cometh-to-comes
 LAM,3,37,14,commandeth,commands,verb-commandeth-to-commands
 LAM,3,38,9,proceedeth,proceeds,verb-proceedeth-to-proceeds
+LAM,3,39,1,Wherefore,Why,wherefore-why-lam-3-39-1
 LAM,3,39,2,doth,does,verb-doth-to-does
 LAM,3,42,7,thou,you,pronoun-thou-to-you
 LAM,3,42,8,hast,have,verb-hast-to-have
@@ -28033,6 +28149,7 @@ LAM,5,14,13,musick,music,spelling-musick-to-music
 LAM,5,19,1,Thou,You,pronoun-thou-to-you
 LAM,5,19,4,remainest,remain,verb-remainest-to-remain
 LAM,5,19,7,thy,your,possessive-thy-to-your
+LAM,5,20,1,Wherefore,Why,wherefore-why-lam-5-20-1
 LAM,5,20,2,dost,do,verb-dost-to-do
 LAM,5,20,3,thou,you,pronoun-thou-to-you
 LAM,5,21,2,thou,you,pronoun-thou-to-you
@@ -28208,6 +28325,7 @@ LEV,10,15,34,thine,yours,possessive-thine-after-punctuation-to-yours
 LEV,10,15,36,thy,your,possessive-thy-to-your
 LEV,10,15,39,thee,you,pronoun-thee-to-you
 LEV,10,15,48,hath,has,verb-hath-to-has
+LEV,10,17,1,Wherefore,Why,wherefore-why-lev-10-17-1
 LEV,10,17,3,ye,you,pronoun-ye-to-you
 LEV,10,17,20,hath,has,verb-hath-to-has
 LEV,10,18,14,ye,you,pronoun-ye-to-you
@@ -29861,6 +29979,7 @@ LUK,19,22,14,thee,you,pronoun-thee-to-you
 LUK,19,22,15,thou,you,pronoun-thou-to-you
 LUK,19,22,18,Thou,You,pronoun-thou-to-you
 LUK,19,22,19,knewest,knew,verb-knewest-to-knew
+LUK,19,23,1,Wherefore,Why,wherefore-why-luk-19-23-1
 LUK,19,23,3,gavest,gave,verb-gavest-to-gave
 LUK,19,23,5,thou,you,pronoun-thou-to-you
 LUK,19,23,19,mine,my,possessive-mine-before-listed-word-to-my
@@ -30126,6 +30245,7 @@ MAL,2,13,4,ye,you,pronoun-ye-to-you
 MAL,2,13,24,regardeth,regards,verb-regardeth-to-regards
 MAL,2,13,31,receiveth,receives,verb-receiveth-to-receives
 MAL,2,14,2,ye,you,pronoun-ye-to-you
+MAL,2,14,4,Wherefore,Why,wherefore-why-mal-2-14-4
 MAL,2,14,8,hath,has,verb-hath-to-has
 MAL,2,14,12,thee,you,pronoun-thee-to-you
 MAL,2,14,17,thy,your,possessive-thy-to-your
@@ -30133,6 +30253,7 @@ MAL,2,14,21,thou,you,pronoun-thou-to-you
 MAL,2,14,22,hast,have,verb-hast-to-have
 MAL,2,14,28,thy,your,possessive-thy-to-your
 MAL,2,14,34,thy,your,possessive-thy-to-your
+MAL,2,15,16,wherefore,why,wherefore-why-mal-2-15-16
 MAL,2,16,8,saith,says,verb-saith-to-says
 MAL,2,16,11,hateth,hates,verb-hateth-to-hates
 MAL,2,16,16,covereth,covers,verb-covereth-to-covers
@@ -30548,6 +30669,7 @@ MAT,8,31,8,thou,you,pronoun-thou-to-you
 MAT,9,2,34,thy,your,possessive-thy-to-your
 MAT,9,2,38,thee,you,pronoun-thee-to-you
 MAT,9,3,12,blasphemeth,blasphemes,verb-blasphemeth-to-blasphemes
+MAT,9,4,7,Wherefore,Why,wherefore-why-mat-9-4-7
 MAT,9,4,9,ye,you,pronoun-ye-to-you
 MAT,9,5,7,Thy,Your,possessive-thy-to-your
 MAT,9,5,11,thee,you,pronoun-thee-to-you
@@ -30761,6 +30883,7 @@ MAT,14,27,4,spake,spoke,verb-spake-to-spoke
 MAT,14,28,11,thou,you,pronoun-thou-to-you
 MAT,14,28,16,thee,you,pronoun-thee-to-you
 MAT,14,31,16,thou,you,pronoun-thou-to-you
+MAT,14,31,20,wherefore,why,wherefore-why-mat-14-31-20
 MAT,14,31,21,didst,did,verb-didst-to-did
 MAT,14,31,22,thou,you,pronoun-thou-to-you
 MAT,14,33,16,thou,you,pronoun-thou-to-you
@@ -31291,6 +31414,7 @@ MAT,26,45,2,cometh,comes,verb-cometh-to-comes
 MAT,26,45,8,saith,says,verb-saith-to-says
 MAT,26,46,12,doth,does,verb-doth-to-does
 MAT,26,47,5,spake,spoke,verb-spake-to-spoke
+MAT,26,50,7,wherefore,why,wherefore-why-mat-26-50-7
 MAT,26,50,8,art,are,verb-art-to-are
 MAT,26,50,9,thou,you,pronoun-thou-to-you
 MAT,26,52,9,thy,your,possessive-thy-to-your
@@ -32642,6 +32766,7 @@ NUM,9,1,4,spake,spoke,verb-spake-to-spoke
 NUM,9,3,10,ye,you,pronoun-ye-to-you
 NUM,9,3,33,ye,you,pronoun-ye-to-you
 NUM,9,4,3,spake,spoke,verb-spake-to-spoke
+NUM,9,7,17,wherefore,why,wherefore-why-num-9-7-17
 NUM,9,9,4,spake,spoke,verb-spake-to-spoke
 NUM,9,13,14,forbeareth,forbears,verb-forbeareth-to-forbears
 NUM,9,14,34,ye,you,pronoun-ye-to-you
@@ -32681,9 +32806,11 @@ NUM,10,35,28,thee,you,pronoun-thee-to-you
 NUM,10,35,31,thee,you,pronoun-thee-to-you
 NUM,11,4,3,mixt,mixed,spelling-mixt-to-mixed
 NUM,11,5,25,garlick,garlic,spelling-garlick-to-garlic
+NUM,11,11,7,Wherefore,Why,wherefore-why-num-11-11-7
 NUM,11,11,8,hast,have,verb-hast-to-have
 NUM,11,11,9,thou,you,pronoun-thou-to-you
 NUM,11,11,11,thy,your,possessive-thy-to-your
+NUM,11,11,14,wherefore,why,wherefore-why-num-11-11-14
 NUM,11,11,21,thy,your,possessive-thy-to-your
 NUM,11,11,24,thou,you,pronoun-thou-to-you
 NUM,11,11,25,layest,lay,verb-layest-to-lay
@@ -32725,6 +32852,7 @@ NUM,12,2,12,hath,has,verb-hath-to-has
 NUM,12,4,4,spake,spoke,verb-spake-to-spoke
 NUM,12,4,16,ye,you,pronoun-ye-to-you
 NUM,12,7,12,mine,my,possessive-mine-before-listed-word-to-my
+NUM,12,8,25,wherefore,why,wherefore-why-num-12-8-25
 NUM,12,8,28,ye,you,pronoun-ye-to-you
 NUM,12,11,11,thee,you,pronoun-thee-to-you
 NUM,12,12,17,cometh,comes,verb-cometh-to-comes
@@ -32744,6 +32872,7 @@ NUM,13,27,13,thou,you,pronoun-thou-to-you
 NUM,13,27,14,sentest,sent,verb-sentest-to-sent
 NUM,13,27,19,floweth,flows,verb-floweth-to-flows
 NUM,13,32,35,eateth,eats,verb-eateth-to-eats
+NUM,14,3,2,wherefore,why,wherefore-why-num-14-3-2
 NUM,14,3,3,hath,has,verb-hath-to-has
 NUM,14,7,3,spake,spoke,verb-spake-to-spoke
 NUM,14,8,22,floweth,flows,verb-floweth-to-flows
@@ -32793,6 +32922,7 @@ NUM,14,34,22,ye,you,pronoun-ye-to-you
 NUM,14,34,30,ye,you,pronoun-ye-to-you
 NUM,14,40,10,gat,got,verb-gat-to-got
 NUM,14,40,34,hath,has,verb-hath-to-has
+NUM,14,41,4,Wherefore,Why,wherefore-why-num-14-41-4
 NUM,14,41,7,ye,you,pronoun-ye-to-you
 NUM,14,42,12,ye,you,pronoun-ye-to-you
 NUM,14,43,12,ye,you,pronoun-ye-to-you
@@ -32857,6 +32987,7 @@ NUM,15,39,29,ye,you,pronoun-ye-to-you
 NUM,15,39,42,ye,you,pronoun-ye-to-you
 NUM,15,40,2,ye,you,pronoun-ye-to-you
 NUM,16,3,15,Ye,You,pronoun-ye-to-you
+NUM,16,3,37,wherefore,why,wherefore-why-num-16-3-37
 NUM,16,3,40,ye,you,pronoun-ye-to-you
 NUM,16,5,3,spake,spoke,verb-spake-to-spoke
 NUM,16,5,18,shew,show,spelling-shew-to-show
@@ -33042,6 +33173,7 @@ NUM,19,22,14,toucheth,touches,verb-toucheth-to-touches
 NUM,20,3,4,chode,chided,verb-chode-to-chided
 NUM,20,3,8,spake,spoke,verb-spake-to-spoke
 NUM,20,4,4,ye,you,pronoun-ye-to-you
+NUM,20,5,2,wherefore,why,wherefore-why-num-20-5-2
 NUM,20,5,4,ye,you,pronoun-ye-to-you
 NUM,20,7,4,spake,spoke,verb-spake-to-spoke
 NUM,20,8,6,thou,you,pronoun-thou-to-you
@@ -33077,6 +33209,7 @@ NUM,20,24,26,ye,you,pronoun-ye-to-you
 NUM,21,2,12,thou,you,pronoun-thou-to-you
 NUM,21,2,13,wilt,will,verb-wilt-to-will
 NUM,21,5,4,spake,spoke,verb-spake-to-spoke
+NUM,21,5,10,Wherefore,Why,wherefore-why-num-21-5-10
 NUM,21,5,12,ye,you,pronoun-ye-to-you
 NUM,21,5,37,loatheth,loathes,verb-loatheth-to-loathes
 NUM,21,7,21,thee,you,pronoun-thee-to-you
@@ -33146,6 +33279,7 @@ NUM,22,30,14,thou,you,pronoun-thou-to-you
 NUM,22,30,15,hast,have,verb-hast-to-have
 NUM,22,30,21,thine,your,possessive-thine-default-to-your
 NUM,22,30,33,thee,you,pronoun-thee-to-you
+NUM,22,32,10,Wherefore,Why,wherefore-why-num-22-32-10
 NUM,22,32,11,hast,have,verb-hast-to-have
 NUM,22,32,12,thou,you,pronoun-thou-to-you
 NUM,22,32,14,thine,your,possessive-thine-default-to-your
@@ -33160,6 +33294,7 @@ NUM,22,35,25,thou,you,pronoun-thou-to-you
 NUM,22,35,26,shalt,shall,verb-shalt-to-shall
 NUM,22,37,12,thee,you,pronoun-thee-to-you
 NUM,22,37,15,thee,you,pronoun-thee-to-you
+NUM,22,37,16,wherefore,why,wherefore-why-num-22-37-16
 NUM,22,37,17,camest,came,verb-camest-to-came
 NUM,22,37,18,thou,you,pronoun-thou-to-you
 NUM,22,37,29,thee,you,pronoun-thee-to-you
@@ -33389,6 +33524,7 @@ NUM,32,4,19,thy,your,possessive-thy-to-your
 NUM,32,5,10,thy,your,possessive-thy-to-your
 NUM,32,5,18,thy,your,possessive-thy-to-your
 NUM,32,6,23,ye,you,pronoun-ye-to-you
+NUM,32,7,2,wherefore,why,wherefore-why-num-32-7-2
 NUM,32,7,4,ye,you,pronoun-ye-to-you
 NUM,32,7,21,hath,has,verb-hath-to-has
 NUM,32,10,12,sware,swore,verb-sware-to-swore
@@ -34220,6 +34356,7 @@ PRO,17,13,2,rewardeth,rewards,verb-rewardeth-to-rewards
 PRO,17,14,9,letteth,lets,verb-letteth-to-lets
 PRO,17,15,3,justifieth,justifies,verb-justifieth-to-justifies
 PRO,17,15,9,condemneth,condemns,verb-condemneth-to-condemns
+PRO,17,16,1,Wherefore,Why,wherefore-why-pro-17-16-1
 PRO,17,16,17,hath,has,verb-hath-to-has
 PRO,17,17,3,loveth,loves,verb-loveth-to-loves
 PRO,17,18,6,striketh,strikes,verb-striketh-to-strikes
@@ -34978,6 +35115,7 @@ PSA,10,11,2,hath,has,verb-hath-to-has
 PSA,10,11,8,hath,has,verb-hath-to-has
 PSA,10,11,11,hideth,hides,verb-hideth-to-hides
 PSA,10,12,8,thine,your,possessive-thine-default-to-your
+PSA,10,13,1,Wherefore,Why,wherefore-why-psa-10-13-1
 PSA,10,13,2,doth,does,verb-doth-to-does
 PSA,10,13,8,hath,has,verb-hath-to-has
 PSA,10,13,13,Thou,You,pronoun-thou-to-you
@@ -35806,6 +35944,7 @@ PSA,44,21,9,knoweth,knows,verb-knoweth-to-knows
 PSA,44,22,3,thy,your,possessive-thy-to-your
 PSA,44,23,3,sleepest,sleep,verb-sleepest-to-sleep
 PSA,44,23,4,thou,you,pronoun-thou-to-you
+PSA,44,24,1,Wherefore,Why,wherefore-why-psa-44-24-1
 PSA,44,24,2,hidest,hide,verb-hidest-to-hide
 PSA,44,24,3,thou,you,pronoun-thou-to-you
 PSA,44,24,4,thy,your,possessive-thy-to-your
@@ -35876,6 +36015,7 @@ PSA,48,13,10,ye,you,pronoun-ye-to-you
 PSA,49,1,15,ye,you,pronoun-ye-to-you
 PSA,49,1,20,ye,you,pronoun-ye-to-you
 PSA,49,4,4,mine,my,possessive-mine-before-listed-word-to-my
+PSA,49,5,1,Wherefore,Why,wherefore-why-psa-49-5-1
 PSA,49,8,11,ceaseth,ceases,verb-ceaseth-to-ceases
 PSA,49,10,3,seeth,sees,verb-seeth-to-sees
 PSA,49,12,6,abideth,abides,verb-abideth-to-abides
@@ -36602,6 +36742,7 @@ PSA,79,6,22,thy,your,possessive-thy-to-your
 PSA,79,8,9,thy,your,possessive-thy-to-your
 PSA,79,9,12,thy,your,possessive-thy-to-your
 PSA,79,9,23,thy,your,possessive-thy-to-your
+PSA,79,10,1,Wherefore,Why,wherefore-why-psa-79-10-1
 PSA,79,10,27,thy,your,possessive-thy-to-your
 PSA,79,11,9,thee,you,pronoun-thee-to-you
 PSA,79,11,15,thy,your,possessive-thy-to-your
@@ -36909,6 +37050,7 @@ PSA,89,46,4,wilt,will,verb-wilt-to-will
 PSA,89,46,5,thou,you,pronoun-thou-to-you
 PSA,89,46,7,thyself,yourself,pronoun-thyself-to-yourself
 PSA,89,46,11,thy,your,possessive-thy-to-your
+PSA,89,47,7,wherefore,why,wherefore-why-psa-89-47-7
 PSA,89,47,8,hast,have,verb-hast-to-have
 PSA,89,47,9,thou,you,pronoun-thou-to-you
 PSA,89,48,6,liveth,lives,verb-liveth-to-lives
@@ -37382,6 +37524,7 @@ PSA,114,7,2,thou,you,pronoun-thou-to-you
 PSA,115,1,11,thy,your,possessive-thy-to-your
 PSA,115,1,16,thy,your,possessive-thy-to-your
 PSA,115,1,20,thy,your,possessive-thy-to-your
+PSA,115,2,1,Wherefore,Why,wherefore-why-psa-115-2-1
 PSA,115,3,9,hath,has,verb-hath-to-has
 PSA,115,3,13,hath,has,verb-hath-to-has
 PSA,115,8,14,trusteth,trusts,verb-trusteth-to-trusts
@@ -38467,6 +38610,7 @@ REV,17,1,22,hither,here,direction-hither-to-here
 REV,17,1,25,shew,show,spelling-shew-to-show
 REV,17,1,27,thee,you,pronoun-thee-to-you
 REV,17,1,35,sitteth,sits,verb-sitteth-to-sits
+REV,17,7,7,Wherefore,Why,wherefore-why-rev-17-7-7
 REV,17,7,8,didst,did,verb-didst-to-did
 REV,17,7,9,thou,you,pronoun-thou-to-you
 REV,17,7,14,thee,you,pronoun-thee-to-you
@@ -38768,6 +38912,7 @@ ROM,9,25,3,saith,says,verb-saith-to-says
 ROM,9,26,17,Ye,You,pronoun-ye-to-you
 ROM,9,27,3,crieth,cries,verb-crieth-to-cries
 ROM,9,31,10,hath,has,verb-hath-to-has
+ROM,9,32,1,Wherefore,Why,wherefore-why-rom-9-32-1
 ROM,9,32,24,stumblingstone,stumbling stone,split-stumblingstone
 ROM,9,33,11,stumblingstone,stumbling stone,split-stumblingstone
 ROM,9,33,18,believeth,believes,verb-believeth-to-believes
@@ -40868,9 +41013,11 @@ SIR,39,14,3,ye,you,pronoun-ye-to-you
 SIR,39,15,5,shew,show,spelling-shew-to-show
 SIR,39,15,22,ye,you,pronoun-ye-to-you
 SIR,39,16,13,commandeth,commands,verb-commandeth-to-commands
+SIR,39,17,8,wherefore,why,wherefore-why-sir-39-17-8
 SIR,39,17,28,an,a,article-an-to-a-before-consonant-sound
 SIR,39,18,7,pleaseth,pleases,verb-pleaseth-to-pleases
 SIR,39,20,2,seeth,sees,verb-seeth-to-sees
+SIR,39,21,10,wherefore,why,wherefore-why-sir-39-21-10
 SIR,39,21,15,hath,has,verb-hath-to-has
 SIR,39,23,3,hath,has,verb-hath-to-has
 SIR,39,24,12,stumblingblocks,stumbling blocks,split-stumblingblocks
@@ -41098,6 +41245,7 @@ SIR,51,17,12,giveth,gives,verb-giveth-to-gives
 SIR,51,19,3,hath,has,verb-hath-to-has
 SIR,51,22,3,hath,has,verb-hath-to-has
 SIR,51,23,5,ye,you,pronoun-ye-to-you
+SIR,51,24,1,Wherefore,Why,wherefore-why-sir-51-24-1
 SIR,51,24,3,ye,you,pronoun-ye-to-you
 SIR,51,24,8,ye,you,pronoun-ye-to-you
 SNG,1,2,12,thy,your,possessive-thy-to-your
@@ -41405,6 +41553,7 @@ TOB,3,8,35,thou,you,pronoun-thou-to-you
 TOB,3,8,36,hast,have,verb-hast-to-have
 TOB,3,8,42,wast,were,verb-wast-to-were
 TOB,3,8,43,thou,you,pronoun-thou-to-you
+TOB,3,9,1,Wherefore,Why,wherefore-why-tob-3-9-1
 TOB,3,9,2,dost,do,verb-dost-to-do
 TOB,3,9,3,thou,you,pronoun-thou-to-you
 TOB,3,9,13,thy,your,possessive-thy-to-your
@@ -41420,6 +41569,7 @@ TOB,3,14,1,Thou,You,pronoun-thou-to-you
 TOB,3,14,2,knowest,know,verb-knowest-to-know
 TOB,3,15,29,hath,has,verb-hath-to-has
 TOB,3,15,72,thee,you,pronoun-thee-to-you
+TOB,4,2,10,wherefore,why,wherefore-why-tob-4-2-10
 TOB,4,3,20,thy,your,possessive-thy-to-your
 TOB,4,3,29,thy,your,possessive-thy-to-your
 TOB,4,4,10,thee,you,pronoun-thee-to-you
