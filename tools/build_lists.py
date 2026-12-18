@@ -201,7 +201,7 @@ for g, by_count in [('pronoun', True), ('auxiliary', True), ('old_past_tense', T
     out += [f'## {LAB[g]}\n', INTRO[g] + '\n'] + table(g, by_count) + ['']
 
 out += ['## Single-verse exceptions\n',
-        'A few words are decided verse by verse. In the New Testament, “yea” becomes “yes” only where the Greek underneath is ναί (“yes”), and “nay” becomes “no” only where it is οὐ or οὐχί (“no”). Everywhere else these words mean “indeed”, “even” or “rather” (as in 1 Corinthians 2:10, “yea, the deep things of God”) and stay. In the Old Testament both stay throughout, because Hebrew has no word for “yes”. “Wherefore” becomes “why” where it asks why (150 places, found from the Hebrew or Greek underneath: לָמָּה, מַדּוּעַ, τί); where it means “therefore” it stays. “Bare” stays “bare” where it means “naked”, and “thine” becomes “yours” in a few places where it stands alone.\n',
+        'A few words are decided verse by verse. In the New Testament, “yea” becomes “yes” only where the Greek underneath is ναί (“yes”), and “nay” becomes “no” only where it is οὐ or οὐχί (“no”). Everywhere else these words mean “indeed”, “even” or “rather” (as in 1 Corinthians 2:10, “yea, the deep things of God”) and stay. In the Old Testament both stay throughout, because Hebrew has no word for “yes”. “Wherefore” becomes “why” where it asks why (154 places, found from the Hebrew or Greek underneath: לָמָּה, מַדּוּעַ, τί); where it means “therefore” it stays. “Bare” stays “bare” where it means “naked”, and “thine” becomes “yours” in a few places where it stands alone.\n',
         '| Verse | KJV | Shown as |', '|---|---|---|']
 
 

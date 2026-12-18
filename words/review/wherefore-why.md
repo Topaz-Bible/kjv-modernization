@@ -1,6 +1,6 @@
 # “Wherefore” that means “why”
 
-Groups 1 and 2 applied 2026-12-18 (EJ); group 3 still under review. The KJV has 462 “wherefore”s, Apocrypha included. Most mean “therefore”, which is still English, and they stay. These 154 mean “why”: that sense has left the language (it survives only in “the whys and wherefores”), so they would become “why”, the way “yea” became “yes” only where the Greek says *yes*.
+All three groups applied 2026-12-18 (EJ). Acts 22:30 reads “the certainty why he was accused”: “for which” would make the certainty the reason he was accused. The KJV has 462 “wherefore”s, Apocrypha included. Most mean “therefore”, which is still English, and they stay. These 154 mean “why”: that sense has left the language (it survives only in “the whys and wherefores”), so they would become “why”, the way “yea” became “yes” only where the Greek says *yes*.
 
 How they were found: the Hebrew or Greek under each one (לָמָּה *lamah*, מַדּוּעַ *maddua* and עַל־מָה *al-mah*, all “why”; τί, ἱνατί “why”), checked against whether the KJV sentence is a question and whether the BSB says “why” there. Every case where those disagreed was read by hand. Many Old Testament “wherefore”s aren't yet linked to a Hebrew word; for those the why-word was found in the verse (“wherefore then” is וְלָמָּה *ve-lamah*, “and why”). The Apocrypha has no source links, so its list is by reading alone.
 
@@ -170,7 +170,7 @@ The same “why”, reported rather than asked: “shew me wherefore thou conten
 | 2ES 4:23 | 23 | namely, **wherefore** Israel is given up as a reproach to the heathen … | — (no source links) |
 | 2ES 10:38 | 17 | tell thee **wherefore** thou art afraid … | — (no source links) |
 
-## 3. “The cause wherefore” (4): your call
+## 3. “The cause wherefore” (4): “the cause why”
 
 “What is the cause wherefore ye are come?” (Acts 10:21). Here it means “for which”. “The cause why ye are come” reads fine today; Acts 22:30 “the certainty wherefore” is clumsier as “the certainty why”. Could change, or stay.
 

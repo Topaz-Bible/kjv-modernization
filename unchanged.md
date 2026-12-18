@@ -36,8 +36,8 @@ it means. When a change would need us to choose a meaning, the KJV's word stays.
 
 **Words still in use, kept as the KJV's voice:** unto, behold, lo, verily, brethren, begat, thereof,
 wherefore (where it means “therefore”), wherewith. Changing them would be style, not form.
-Where “wherefore” asks *why*, it becomes “why” (150 places): that sense has left the language. The four
-“the cause wherefore” (Acts 10:21, 22:30, 23:28, 2 Maccabees 12:40) are still being looked at.
+Where “wherefore” asks *why*, it becomes “why” (154 places): that sense has left the language. So do the four
+“the cause wherefore” (Acts 10:21, 22:30, 23:28, 2 Maccabees 12:40): “the cause why”.
 
 **Yea and nay.** "Yea" becomes "yes" only where the Greek is ναί, *yes* (23 places). Everywhere else
 it means "indeed", "even" or "rather", and stays:

@@ -6702,6 +6702,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2MA,12,29,2,thence,there,direction-thence-after-from-to-there
 2MA,12,29,8,lieth,lies,verb-lieth-to-lies
 2MA,12,36,22,shew,show,spelling-shew-to-show
+2MA,12,40,38,wherefore,why,wherefore-why-2ma-12-40-38
 2MA,12,45,21,an,a,article-an-to-a-before-consonant-sound
 2MA,13,2,21,an,a,article-an-to-a-before-consonant-sound
 2MA,13,23,16,intreated,entreated,spelling-intreated-to-entreated
@@ -8067,6 +8068,7 @@ ACT,10,15,18,thou,you,pronoun-thou-to-you
 ACT,10,19,16,thee,you,pronoun-thee-to-you
 ACT,10,20,5,thee,you,pronoun-thee-to-you
 ACT,10,21,22,ye,you,pronoun-ye-to-you
+ACT,10,21,28,wherefore,why,wherefore-why-act-10-21-28
 ACT,10,21,29,ye,you,pronoun-ye-to-you
 ACT,10,22,13,feareth,fears,verb-feareth-to-fears
 ACT,10,22,31,an,a,article-an-to-a-before-consonant-sound
@@ -8330,6 +8332,7 @@ ACT,22,26,18,doest,do,verb-doest-to-do
 ACT,22,27,12,art,are,verb-art-to-are
 ACT,22,27,13,thou,you,pronoun-thou-to-you
 ACT,22,27,18,Yea,Yes,yea-g3483-act-22-27-18
+ACT,22,30,11,wherefore,why,wherefore-why-act-22-30-11
 ACT,23,3,9,thee,you,pronoun-thee-to-you
 ACT,23,3,10,thou,you,pronoun-thou-to-you
 ACT,23,3,14,sittest,sit,verb-sittest-to-sit
@@ -8362,6 +8365,7 @@ ACT,23,22,20,thou,you,pronoun-thou-to-you
 ACT,23,22,21,hast,have,verb-hast-to-have
 ACT,23,22,22,shewed,showed,spelling-shewed-to-showed
 ACT,23,26,9,sendeth,sends,verb-sendeth-to-sends
+ACT,23,28,9,wherefore,why,wherefore-why-act-23-28-9
 ACT,23,30,20,thee,you,pronoun-thee-to-you
 ACT,23,30,31,thee,you,pronoun-thee-to-you
 ACT,23,35,4,thee,you,pronoun-thee-to-you

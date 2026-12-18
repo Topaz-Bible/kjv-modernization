@@ -75,7 +75,7 @@ function modernize(tokens, place, profile) {
   | nay | no | οὐ (G3756), οὐχί (G3780) |
 
   Every other *yea* and *nay* keeps its sense of "indeed", "even" or "rather", and the Old Testament is left alone. Each of these changes is stored as an override, generated from the Greek.
-- **Wherefore.** "Wherefore" becomes "why" where the word underneath asks why: לָמָּה, מַדּוּעַ or עַל־מָה in Hebrew, τί, διὰ τί or ἱνατί in Greek. Where it means "therefore" it stays. 150 overrides ([review/wherefore-why.md](review/wherefore-why.md)).
+- **Wherefore.** "Wherefore" becomes "why" where the word underneath asks why: לָמָּה, מַדּוּעַ or עַל־מָה in Hebrew, τί, διὰ τί or ἱνατί in Greek. Where it means "therefore" it stays. 154 overrides ([review/wherefore-why.md](review/wherefore-why.md)).
 
 ## Scope
 
@@ -88,7 +88,7 @@ function modernize(tokens, place, profile) {
 
 - **Yea/nay.** "Yea" becomes "yes" in 23 places and "nay" becomes "no" in 16, all in the New Testament. Each is a location override: "in Matthew 5:37, word 6, change *yea* to *yes*." The Greek was used to *choose* those places. An English-only reader just applies the list.
 - **Table/tablet.** "Table(s)" becomes "tablet(s)" in 46 places, each a location override: where the Hebrew is לוּחַ (H3871) or the Greek πλάξ (G4109) or πινακίδιον (G4093), and the "tables of brass" in 1 Maccabees.
-- **Wherefore/why.** "Wherefore" becomes "why" in 150 places, each a location override, chosen where the Hebrew or Greek asks why.
+- **Wherefore/why.** "Wherefore" becomes "why" in 154 places, each a location override, chosen where the Hebrew or Greek asks why.
 - **Bare/bore.** "Bare" becomes "bore" everywhere except 14 listed verses where it means "naked" ("made bare his holy arm").
 
 For the simplest possible integration, skip the rule engine and use `every-change.csv`. For each row, find the verse, find the word by its position, check that it is the `kjv` word, and show `modernized` instead.

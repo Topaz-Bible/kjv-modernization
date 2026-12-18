@@ -1,8 +1,8 @@
 # Every word the modernized KJV changes
 
-The Topaz Bible's “Modern overlay” option changes **42,568** of the KJV's **931,489** words (about 4.6%). It uses 1,287 word rules and 299 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
+The Topaz Bible's “Modern overlay” option changes **42,572** of the KJV's **931,489** words (about 4.6%). It uses 1,287 word rules and 303 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
 
-Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.588.8.
+Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.588.9.
 
 ## At a glance
 
@@ -15,7 +15,7 @@ Counts are how many times each change happens in the KJV, Apocrypha included. Ge
 | Old past tenses (spake → spoke, bare → bore) | 82 | 1,305 |
 | Old spellings (shew → show) | 134 | 2,087 |
 | Here, there and where (hither → here, from thence → from there) | 7 | 474 |
-| Single-verse exceptions | 299 | 284 changed, the rest kept as written |
+| Single-verse exceptions | 303 | 288 changed, the rest kept as written |
 
 ## Pronouns (thou, thee, ye, thy, thine, mine)
 
@@ -1355,7 +1355,7 @@ The old “-eth” ending, the forerunner of today’s “-s”: “he believeth
 
 ## Single-verse exceptions
 
-A few words are decided verse by verse. In the New Testament, “yea” becomes “yes” only where the Greek underneath is ναί (“yes”), and “nay” becomes “no” only where it is οὐ or οὐχί (“no”). Everywhere else these words mean “indeed”, “even” or “rather” (as in 1 Corinthians 2:10, “yea, the deep things of God”) and stay. In the Old Testament both stay throughout, because Hebrew has no word for “yes”. “Wherefore” becomes “why” where it asks why (150 places, found from the Hebrew or Greek underneath: לָמָּה, מַדּוּעַ, τί); where it means “therefore” it stays. “Bare” stays “bare” where it means “naked”, and “thine” becomes “yours” in a few places where it stands alone.
+A few words are decided verse by verse. In the New Testament, “yea” becomes “yes” only where the Greek underneath is ναί (“yes”), and “nay” becomes “no” only where it is οὐ or οὐχί (“no”). Everywhere else these words mean “indeed”, “even” or “rather” (as in 1 Corinthians 2:10, “yea, the deep things of God”) and stay. In the Old Testament both stay throughout, because Hebrew has no word for “yes”. “Wherefore” becomes “why” where it asks why (154 places, found from the Hebrew or Greek underneath: לָמָּה, מַדּוּעַ, τί); where it means “therefore” it stays. “Bare” stays “bare” where it means “naked”, and “thine” becomes “yours” in a few places where it stands alone.
 
 | Verse | KJV | Shown as |
 |---|---|---|
@@ -1538,11 +1538,14 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | John 21:16 | yea | yes |
 | Acts 4:32 | ought | aught |
 | Acts 5:8 | yea | yes |
+| Acts 10:21 | wherefore | why |
 | Acts 14:6 | ware | aware |
 | Acts 16:37 | nay | no |
 | Acts 19:32 | wherefore | why |
 | Acts 22:24 | wherefore | why |
 | Acts 22:27 | yea | yes |
+| Acts 22:30 | wherefore | why |
+| Acts 23:28 | wherefore | why |
 | Acts 24:19 | ought | aught |
 | Romans 3:27 | nay | no |
 | Romans 9:32 | wherefore | why |
@@ -1623,6 +1626,7 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | 1SA 12:5 | ought | aught |
 | 2SA 12:9 | wherefore | why |
 | 2SA 12:23 | wherefore | why |
+| 2MA 12:40 | wherefore | why |
 | JOB 13:14 | wherefore | why |
 | JOB 13:24 | wherefore | why |
 | 2ES 13:51 | wherefore | why |

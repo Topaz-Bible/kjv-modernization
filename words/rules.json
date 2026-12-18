@@ -2,7 +2,7 @@
  "name": "Topaz Bible — KJV Modernized Word Forms",
  "licence": "CC0-1.0",
  "source_profile": "eng.bible.kjv.modernized",
- "package_version": "1.4-primary.20261110.588.8",
+ "package_version": "1.4-primary.20261110.588.9",
  "mode": "display_only",
  "matching": {
   "token_field": "t",
@@ -34,9 +34,9 @@
  },
  "stats": {
   "tokens_in_kjv": 931489,
-  "tokens_changed": 42568,
+  "tokens_changed": 42572,
   "rules": 1287,
-  "location_overrides": 299
+  "location_overrides": 303
  },
  "rules": [
   {
@@ -19344,6 +19344,70 @@
    "replace": {
     "text": "why"
    }
+  },
+  {
+   "id": "wherefore-why-act-10-21-28",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "ACT",
+    "chapter": 10,
+    "verse": 21,
+    "token": 28
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-act-22-30-11",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "ACT",
+    "chapter": 22,
+    "verse": 30,
+    "token": 11
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-act-23-28-9",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "ACT",
+    "chapter": 23,
+    "verse": 28,
+    "token": 9
+   },
+   "replace": {
+    "text": "why"
+   }
+  },
+  {
+   "id": "wherefore-why-2ma-12-40-38",
+   "enabled": true,
+   "match": {
+    "text": "wherefore"
+   },
+   "location": {
+    "book_id": "2MA",
+    "chapter": 12,
+    "verse": 40,
+    "token": 38
+   },
+   "replace": {
+    "text": "why"
+   }
   }
  ],
  "occurrences": {
@@ -19829,6 +19893,7 @@
   "verb-declareth-to-declares": 7,
   "spelling-governours-to-governors": 2,
   "verb-breaketh-to-breaks": 25,
+  "wherefore-why-2ma-12-40-38": 1,
   "spelling-enterprize-to-enterprise": 2,
   "verb-delighteth-to-delights": 17,
   "verb-lacketh-to-lacks": 5,
@@ -19897,6 +19962,7 @@
   "verb-persecutest-to-persecute": 6,
   "verb-lodgeth-to-lodges": 2,
   "split-fourfooted": 4,
+  "wherefore-why-act-10-21-28": 1,
   "override-ware-adjective-act-14-6-3-to-aware": 1,
   "spelling-jailor-to-jailer": 1,
   "nay-g3756-act-16-37-28": 1,
@@ -19909,7 +19975,9 @@
   "verb-tarriest-to-tarry": 1,
   "wherefore-why-act-22-24-25": 1,
   "yea-g3483-act-22-27-18": 1,
+  "wherefore-why-act-22-30-11": 1,
   "verb-revilest-to-revile": 1,
+  "wherefore-why-act-23-28-9": 1,
   "override-ought-anything-act-24-19-14-to-aught": 1,
   "verb-persuadest-to-persuade": 1,
   "verb-strake-to-struck": 2,
