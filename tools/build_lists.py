@@ -161,10 +161,7 @@ for r in rows:
     if r['type'] == 'rule':
         rule_rows[r['group']].append(r)
 
-BN = dict(GEN='Genesis', EXO='Exodus', LEV='Leviticus', NUM='Numbers', DEU='Deuteronomy', JOS='Joshua', JDG='Judges',
-          RUT='Ruth', JOB='Job', ISA='Isaiah', JER='Jeremiah', EZK='Ezekiel', JOL='Joel', PSA='Psalm', MAT='Matthew', MRK='Mark',
-          LUK='Luke', JHN='John', ACT='Acts', ROM='Romans', **{'1SA': '1 Samuel', '1CO': '1 Corinthians', '2CO': '2 Corinthians'},
-          PHM='Philemon', JAS='James', REV='Revelation', SIR='Sirach')
+BN = dict(x.split(' ', 1) for x in '''GEN Genesis|EXO Exodus|LEV Leviticus|NUM Numbers|DEU Deuteronomy|JOS Joshua|JDG Judges|RUT Ruth|1SA 1 Samuel|2SA 2 Samuel|1KI 1 Kings|2KI 2 Kings|1CH 1 Chronicles|2CH 2 Chronicles|EZR Ezra|NEH Nehemiah|EST Esther|JOB Job|PSA Psalm|PRO Proverbs|ECC Ecclesiastes|SNG Song of Solomon|ISA Isaiah|JER Jeremiah|LAM Lamentations|EZK Ezekiel|DAN Daniel|HOS Hosea|JOL Joel|AMO Amos|OBA Obadiah|JON Jonah|MIC Micah|NAM Nahum|HAB Habakkuk|ZEP Zephaniah|HAG Haggai|ZEC Zechariah|MAL Malachi|1ES 1 Esdras|2ES 2 Esdras|TOB Tobit|JDT Judith|ESG Additions to Esther|WIS Wisdom|SIR Sirach|BAR Baruch|S3Y Song of the Three|SUS Susanna|BEL Bel and the Dragon|MAN Prayer of Manasses|1MA 1 Maccabees|2MA 2 Maccabees|MAT Matthew|MRK Mark|LUK Luke|JHN John|ACT Acts|ROM Romans|1CO 1 Corinthians|2CO 2 Corinthians|GAL Galatians|EPH Ephesians|PHP Philippians|COL Colossians|1TH 1 Thessalonians|2TH 2 Thessalonians|1TI 1 Timothy|2TI 2 Timothy|TIT Titus|PHM Philemon|HEB Hebrews|JAS James|1PE 1 Peter|2PE 2 Peter|1JN 1 John|2JN 2 John|3JN 3 John|JUD Jude|REV Revelation'''.split('|'))   # canonical order, Apocrypha between the Testaments
 ORDER = list(BN)
 
 out = ['# Every word the modernized KJV changes\n',
@@ -201,7 +198,7 @@ for g, by_count in [('pronoun', True), ('auxiliary', True), ('old_past_tense', T
     out += [f'## {LAB[g]}\n', INTRO[g] + '\n'] + table(g, by_count) + ['']
 
 out += ['## Single-verse exceptions\n',
-        'A few words are decided verse by verse. In the New Testament, “yea” becomes “yes” only where the Greek underneath is ναί (“yes”), and “nay” becomes “no” only where it is οὐ or οὐχί (“no”). Everywhere else these words mean “indeed”, “even” or “rather” (as in 1 Corinthians 2:10, “yea, the deep things of God”) and stay. In the Old Testament both stay throughout, because Hebrew has no word for “yes”. “Wherefore” becomes “why” where it asks why (154 places, found from the Hebrew or Greek underneath: לָמָּה, מַדּוּעַ, τί); where it means “therefore” it stays. “Man child” and “men children” become “male child” and “male children” (12 places), and Leviticus 12:5’s “maid child” “female child”; Exodus 34:23 keeps “men children”, which there means grown men (see unchanged.md). “Bare” stays “bare” where it means “naked”, and “thine” becomes “yours” in a few places where it stands alone.\n',
+        'A few words are decided verse by verse. In the New Testament, “yea” becomes “yes” only where the Greek underneath is ναί (“yes”), and “nay” becomes “no” only where it is οὐ or οὐχί (“no”). Everywhere else these words mean “indeed”, “even” or “rather” (as in 1 Corinthians 2:10, “yea, the deep things of God”) and stay. In the Old Testament both stay throughout, because Hebrew has no word for “yes”. “Wherefore” becomes “why” where it asks why (154 places, found from the Hebrew or Greek underneath: לָמָּה, מַדּוּעַ, τί); where it means “therefore” it stays. “Man child” and “men children” become “male child” and “male children” (12 places), and Leviticus 12:5’s “maid child” “female child”; Exodus 34:23 keeps “men children”, which there means grown men (see unchanged.md). “Save” and “saving” become “except” where they mean “except” (66 places, found from the Hebrew or Greek underneath: εἰ μή, πλήν, זוּלָה, בִּלְעֲדֵי, רַק and others), and “forty stripes save one” in 2 Corinthians 11:24 becomes “forty stripes less one”; where “save” means rescue it stays. “Bare” stays “bare” where it means “naked”, and “thine” becomes “yours” in a few places where it stands alone.\n',
         '| Verse | KJV | Shown as |', '|---|---|---|']
 
 
