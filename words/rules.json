@@ -2,7 +2,7 @@
  "name": "Topaz Bible — KJV Modernized Word Forms",
  "licence": "CC0-1.0",
  "source_profile": "eng.bible.kjv.modernized",
- "package_version": "1.4-primary.20261110.588.9",
+ "package_version": "1.4-primary.20261110.588.11",
  "mode": "display_only",
  "matching": {
   "token_field": "t",
@@ -34,9 +34,9 @@
  },
  "stats": {
   "tokens_in_kjv": 931489,
-  "tokens_changed": 42572,
+  "tokens_changed": 42585,
   "rules": 1287,
-  "location_overrides": 303
+  "location_overrides": 316
  },
  "rules": [
   {
@@ -19408,6 +19408,214 @@
    "replace": {
     "text": "why"
    }
+  },
+  {
+   "id": "male-child-gen-17-10-19",
+   "enabled": true,
+   "match": {
+    "text": "man"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 17,
+    "verse": 10,
+    "token": 19
+   },
+   "replace": {
+    "text": "male"
+   }
+  },
+  {
+   "id": "male-child-gen-17-12-14",
+   "enabled": true,
+   "match": {
+    "text": "man"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 17,
+    "verse": 12,
+    "token": 14
+   },
+   "replace": {
+    "text": "male"
+   }
+  },
+  {
+   "id": "male-child-gen-17-14-4",
+   "enabled": true,
+   "match": {
+    "text": "man"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 17,
+    "verse": 14,
+    "token": 4
+   },
+   "replace": {
+    "text": "male"
+   }
+  },
+  {
+   "id": "male-child-lev-12-2-17",
+   "enabled": true,
+   "match": {
+    "text": "man"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 12,
+    "verse": 2,
+    "token": 17
+   },
+   "replace": {
+    "text": "male"
+   }
+  },
+  {
+   "id": "female-child-lev-12-5-6",
+   "enabled": true,
+   "match": {
+    "text": "maid"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 12,
+    "verse": 5,
+    "token": 6
+   },
+   "replace": {
+    "text": "female"
+   }
+  },
+  {
+   "id": "male-child-1sa-1-11-38",
+   "enabled": true,
+   "match": {
+    "text": "man"
+   },
+   "location": {
+    "book_id": "1SA",
+    "chapter": 1,
+    "verse": 11,
+    "token": 38
+   },
+   "replace": {
+    "text": "male"
+   }
+  },
+  {
+   "id": "male-child-job-3-3-20",
+   "enabled": true,
+   "match": {
+    "text": "man"
+   },
+   "location": {
+    "book_id": "JOB",
+    "chapter": 3,
+    "verse": 3,
+    "token": 20
+   },
+   "replace": {
+    "text": "male"
+   }
+  },
+  {
+   "id": "male-child-isa-66-7-16",
+   "enabled": true,
+   "match": {
+    "text": "man"
+   },
+   "location": {
+    "book_id": "ISA",
+    "chapter": 66,
+    "verse": 7,
+    "token": 16
+   },
+   "replace": {
+    "text": "male"
+   }
+  },
+  {
+   "id": "male-child-jer-20-15-13",
+   "enabled": true,
+   "match": {
+    "text": "man"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 20,
+    "verse": 15,
+    "token": 13
+   },
+   "replace": {
+    "text": "male"
+   }
+  },
+  {
+   "id": "male-child-rev-12-5-6",
+   "enabled": true,
+   "match": {
+    "text": "man"
+   },
+   "location": {
+    "book_id": "REV",
+    "chapter": 12,
+    "verse": 5,
+    "token": 6
+   },
+   "replace": {
+    "text": "male"
+   }
+  },
+  {
+   "id": "male-child-rev-12-13-21",
+   "enabled": true,
+   "match": {
+    "text": "man"
+   },
+   "location": {
+    "book_id": "REV",
+    "chapter": 12,
+    "verse": 13,
+    "token": 21
+   },
+   "replace": {
+    "text": "male"
+   }
+  },
+  {
+   "id": "male-child-exo-1-17-19",
+   "enabled": true,
+   "match": {
+    "text": "men"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 1,
+    "verse": 17,
+    "token": 19
+   },
+   "replace": {
+    "text": "male"
+   }
+  },
+  {
+   "id": "male-child-exo-1-18-24",
+   "enabled": true,
+   "match": {
+    "text": "men"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 1,
+    "verse": 18,
+    "token": 24
+   },
+   "replace": {
+    "text": "male"
+   }
   }
  ],
  "occurrences": {
@@ -19678,6 +19886,7 @@
   "verb-resisteth-to-resists": 5,
   "verb-saluteth-to-salutes": 5,
   "verb-weepest-to-weep": 4,
+  "male-child-1sa-1-11-38": 1,
   "verb-killeth-to-kills": 25,
   "verb-lifteth-to-lifts": 13,
   "verb-raiseth-to-raises": 9,
@@ -20135,6 +20344,8 @@
   "verb-availeth-to-avails": 5,
   "spelling-withal-before-listed-word-to-with": 6,
   "spelling-morter-to-mortar": 11,
+  "male-child-exo-1-17-19": 1,
+  "male-child-exo-1-18-24": 1,
   "wherefore-why-exo-2-13-26": 1,
   "verb-smitest-to-smite": 2,
   "verb-intendest-to-intend": 1,
@@ -20249,6 +20460,9 @@
   "verb-deceiveth-to-deceives": 6,
   "verb-tillest-to-till": 1,
   "spelling-asswaged-to-assuaged": 2,
+  "male-child-gen-17-10-19": 1,
+  "male-child-gen-17-12-14": 1,
+  "male-child-gen-17-14-4": 1,
   "spelling-fetcht-to-fetched": 1,
   "wherefore-why-gen-18-13-7": 1,
   "verb-fearest-to-fear": 3,
@@ -20389,6 +20603,7 @@
   "verb-meetest-to-meet-after-thou": 2,
   "verb-offereth-to-offers": 18,
   "verb-rendereth-to-renders": 1,
+  "male-child-isa-66-7-16": 1,
   "verb-upbraideth-to-upbraids": 4,
   "verb-wavereth-to-wavers": 1,
   "verb-tempteth-to-tempts": 2,
@@ -20452,6 +20667,7 @@
   "tablet-h3871-jer-17-1-24": 1,
   "verb-hatcheth-to-hatches": 1,
   "verb-mocketh-to-mocks": 5,
+  "male-child-jer-20-15-13": 1,
   "wherefore-why-jer-20-18-1": 1,
   "wherefore-why-jer-22-8-18": 1,
   "verb-closest-to-close": 1,
@@ -20504,6 +20720,7 @@
   "verb-walkedst-to-walked": 1,
   "verb-betrayeth-to-betrays": 4,
   "verb-escheweth-to-eschews": 2,
+  "male-child-job-3-3-20": 1,
   "wherefore-why-job-3-20-1": 1,
   "verb-faintest-to-faint": 1,
   "verb-swalloweth-to-swallows": 2,
@@ -20605,6 +20822,8 @@
   "wherefore-why-lev-10-17-1": 1,
   "split-clovenfooted": 3,
   "override-ought-anything-lev-11-25-4-to-aught": 1,
+  "male-child-lev-12-2-17": 1,
+  "female-child-lev-12-5-6": 1,
   "override-bare-adjective-lev-13-45-17": 1,
   "override-bare-adjective-lev-13-55-47": 1,
   "spelling-plaistered-to-plastered": 2,
@@ -20868,6 +21087,8 @@
   "verb-satisfiest-to-satisfy": 1,
   "verb-relieveth-to-relieves": 1,
   "verb-ascendeth-to-ascends": 2,
+  "male-child-rev-12-5-6": 1,
+  "male-child-rev-12-13-21": 1,
   "verb-exerciseth-to-exercises": 1,
   "yea-g3483-rev-14-13-23": 1,
   "wherefore-why-rev-17-7-7": 1,

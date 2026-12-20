@@ -65,6 +65,15 @@ these keep the KJV's word (8 places, and 5 in the Apocrypha):
 In the Apocrypha: 1 Esdras 9:48, 2 Maccabees 8:14 and 15:9, Sirach 13:3 ("he threateneth withal:",
 kept by a single-verse exception, since it ends a phrase but means *besides*) and 17:7.
 
+**Men children in Exodus 34:23.** "A man child" becomes "a male child", the KJV's own phrase in
+Joshua 17:2 (12 places, and "a maid child" → "a female child" in Leviticus 12:5): "man-child" today
+means a grown man who acts like a child. One place keeps the KJV's words: "Thrice in the year shall
+all your men children appear before the Lord God" (Exodus 34:23). These are the grown men who went up
+to the feasts. "Male children" would read as boys, and "males" (the KJV's word for the same law in
+Exodus 23:17) would be correcting the translation, not updating its English. "Men children" is odd,
+but its "men" still says they are men. Genesis 17:10 and 14 also mean every male of any age, but there
+the KJV chose a phrase about children, and the KJVo updates that phrase rather than its choice.
+
 **Bare.** "Bare" becomes "bore" (she bare a son → she bore a son), except in 14 verses where it means
 *naked*: "The Lord hath made bare his holy arm" (Isaiah 52:10).
 

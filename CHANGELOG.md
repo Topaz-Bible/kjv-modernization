@@ -3,6 +3,7 @@
 ## Unreleased
 
 - **“Wherefore” → “why”** where it asks why: 154 places (151 verses), chosen from the Hebrew or Greek underneath. Where it means “therefore” it stays.
+- **“Man child” → “male child”** (and “men children” → “male children”): 12 places, plus “maid child” → “female child” in Leviticus 12:5. Exodus 34:23 keeps “men children” (unchanged.md).
 
 ## 1.4.0 — 2026-12-14
 

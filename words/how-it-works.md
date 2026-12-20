@@ -76,6 +76,7 @@ function modernize(tokens, place, profile) {
 
   Every other *yea* and *nay* keeps its sense of "indeed", "even" or "rather", and the Old Testament is left alone. Each of these changes is stored as an override, generated from the Greek.
 - **Wherefore.** "Wherefore" becomes "why" where the word underneath asks why: לָמָּה, מַדּוּעַ or עַל־מָה in Hebrew, τί, διὰ τί or ἱνατί in Greek. Where it means "therefore" it stays. 154 overrides ([review/wherefore-why.md](review/wherefore-why.md)).
+- **Man child.** "Man" / "men" before "child" / "children" becomes "male" in 12 verses, and "maid" in Leviticus 12:5 "female": 13 overrides. Exodus 34:23 is left out on purpose ([unchanged.md](../unchanged.md)).
 
 ## Scope
 

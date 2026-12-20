@@ -69,6 +69,7 @@ which the BSB writes apart, then read by hand. Left as they are: words still wri
   - Everywhere else they mean "indeed", "even" or "rather", and they stay. 1 Corinthians 2:10 keeps "yea, the deep things of God".
   - The Old Testament keeps both throughout, because Hebrew has no word for *yes*.
 - **Wherefore.** It becomes "why" only where it asks why: "wherefore didst thou doubt?" (Matthew 14:31), "shew me wherefore thou contendest with me" (Job 10:2). 154 places, chosen by the Hebrew or Greek underneath (לָמָּה, מַדּוּעַ, τί). Where it means "therefore" it stays. The list and how it was made: [review/wherefore-why.md](review/wherefore-why.md).
+- **Man child.** "A man child" becomes "a male child" and "the men children" "the male children" (12 places: Gen 17:10, 12, 14; Exod 1:17, 18; Lev 12:2; 1 Sam 1:11; Job 3:3; Isa 66:7; Jer 20:15; Rev 12:5, 13), the KJV's own phrase in Joshua 17:2. Today "man-child" means a grown man who acts like a child. Its pair in Leviticus 12:5, "a maid child", becomes "a female child". Exodus 34:23 keeps "men children" ([unchanged.md](../unchanged.md)).
 - **Tables.** "Tables" becomes "tablets" where they are written on: the tables of stone, "the table of
   thine heart" (Proverbs 3:3), Zacharias's "writing table" (Luke 1:63), "tables of brass" (1 Maccabees).
   The Hebrew לוּחַ and the Greek πλάξ and πινακίδιον mark the 46 places. A table to eat at or set
