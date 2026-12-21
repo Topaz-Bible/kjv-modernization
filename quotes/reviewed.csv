@@ -1395,3 +1395,7 @@ EPH,002.011:016,002.011:016,add,"word used as a word (2026-12-02): nicknames, ""
 EPH,002.011:023,002.011:023,add,"word used as a word (2026-12-02): see 2:11 ""Uncircumcision""",,,1
 JAS,002.018:006,002.018:012,add,"added by hand: the objector's words (BSB quotes them), EJ 2026-12-02",,,
 JDT,012.006:006,012.006:018,add,"Apocrypha: the speech tag reads ""saving"" in the source text, a typo for ""saying"" (sent to the KJV package lane), so the speech-tag pass missed it (EJ 2026-12-20)",,,
+REV,022.006:006,022.007:017,fix,"two speakers in one quote: the angel (22:6), then Christ's ""Behold, I come quickly"" (22:7), as the BSB marks them (EJ 2026-12-21)",022.006:006,022.006:034,
+REV,022.007:001,022.007:017,add,"Christ's words, apart from the angel's in 22:6 (EJ 2026-12-21)",,,
+REV,022.010:006,022.013:015,fix,"two speakers in one quote: the angel (22:10-11), then Christ (22:12-13), as the BSB marks them (EJ 2026-12-21)",022.010:006,022.011:039,
+REV,022.012:001,022.013:015,add,"Christ's words, apart from the angel's in 22:10-11 (EJ 2026-12-21)",,,
