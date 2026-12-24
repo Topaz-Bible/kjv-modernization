@@ -20,8 +20,8 @@ Version in the [Topaz Bible](https://topaz.bible) ("o" for overlay). Read side b
 The King James text itself is never edited. Every change here is laid over it
 when it is shown, and with the overlay off the reader sees the KJV word for
 word. **Spelling, punctuation and layout may change; the words and what they
-mean may not.** A change may alter how a word is spelled or set, but never
-which word it is.
+mean may not.** A change may alter how a word is spelled or set, but not
+which word it is, with one narrow exception below.
 
 - *thou* → *you* and *believeth* → *believes* are the same words in today's
   forms, so they change.
@@ -29,6 +29,23 @@ which word it is.
   unchanged](unchanged.md) lists every change we decided against, and why:
   *wist* isn't *knew*, *every one* isn't always *everyone*, Old Testament
   *yea* isn't *yes*, and *bewray* isn't *betray*.
+
+**The exception: a sense that has left the language.** A few words are still
+in use but no longer carry the sense the KJV gives them: "without" for
+*outside*, "save" for *except*, "wherefore" for *why*. One is replaced only
+when it passes all three parts of this test:
+
+1. **The old sense is gone** from everyday English, so a reader stumbles or
+   misreads.
+2. **One modern word fits every time**, with the rest of the sentence
+   untouched.
+3. **The Hebrew or Greek decides which places change**, not our judgment of
+   the English. (Words with no link to the original yet, and the Apocrypha,
+   are read by hand.)
+
+*Conversation*, meaning "way of life", fails the second part: it would need
+"conduct" in one verse, "citizenship" in another and "way" in a third.
+Choosing among them is translating, so it stays.
 
 This continues work the KJV's own editors began. The editions of 1762 and 1769
 standardized its spelling and punctuation; that 1769 text is what people call
@@ -38,7 +55,7 @@ standardized its spelling and punctuation; that 1769 text is what people call
 
 | Layer | What it does | Size | Status |
 |---|---|---|---|
-| [Word forms](words/) | *thou* → *you*, *believeth* → *believes*, *spake* → *spoke*, *shew* → *show*, *divers* → *diverse*, *stumblingblock* → *stumbling block*, *can not* → *cannot* | 1,287 rules, 149 single-verse exceptions, 1,152 joined pairs; 42,418 words changed | **In the KJVo** |
+| [Word forms](words/) | *thou* → *you*, *believeth* → *believes*, *spake* → *spoke*, *shew* → *show*, *divers* → *diverse*, *stumblingblock* → *stumbling block*, *can not* → *cannot* | 1,287 rules, 503 single-verse exceptions, 1,152 joined pairs; 42,772 words changed | **In the KJVo** |
 | [Punctuation](punctuation/) | The KJV's marks given today's weights: colons and semicolons, run-on sentences, mid-sentence capitals, dashes | 17,047 edits; 4,955 verse starts; 1,111 sentence starts | **In the KJVo** |
 | [Quotation marks](quotes/) | " " and ' ' around speech, sayings and words used as words, carried over from the BSB and read against the NIV and ESV | 7,605 quotes | **In the KJVo**, still being reviewed |
 | [Names](names/) | Old Testament names in the New Testament take their Old Testament spelling (*Elias* → *Elijah*, *Esaias* → *Isaiah*); given names take capitals ("called the Valley of Achor") | 1,059 names; 69 capitals | **In the KJVo** |

@@ -7,6 +7,11 @@ see what the KJVo keeps on purpose, and developers reusing these lists can see w
 The test throughout: a change may alter how a word is spelled or set, never which word it is or what
 it means. When a change would need us to choose a meaning, the KJV's word stays.
 
+The one exception is a word whose old sense has left the language, and it must pass a three-part test: the
+sense is gone, one modern word fits every time, and the Hebrew or Greek decides which places change
+([README](README.md#the-one-rule-form-not-translation)). "Without" (*outside*), "save" (*except*) and "wherefore" (*why*) pass. The words
+below don't.
+
 ## Words
 
 **Words whose meaning has shifted.** Swapping in today's word would mean choosing a translation.
@@ -15,7 +20,7 @@ it means. When a change would need us to choose a meaning, the KJV's word stays.
 |---|---|---|
 | let | hinder | "only he who now letteth will let" (2 Thessalonians 2:7). *letteth* becomes *lets* (the ending), but the word stays |
 | prevent | go before | "we… shall not prevent them which are asleep" (1 Thessalonians 4:15) |
-| conversation | way of life | "Only let your conversation be as it becometh the gospel" (Philippians 1:27) |
+| conversation | way of life | "Only let your conversation be as it becometh the gospel" (Philippians 1:27). No one word fits: "conduct" (1 Peter 1:15), "citizenship" (Philippians 3:20), "way" (Psalm 50:23) |
 | charity | love | "and have not charity" (1 Corinthians 13:1) |
 | suffer | allow | "Suffer little children… to come unto me" (Mark 10:14) |
 | quick | alive | "to judge the quick and the dead" (2 Timothy 4:1) |
@@ -64,6 +69,14 @@ these keep the KJV's word (8 places, and 5 in the Apocrypha):
 
 In the Apocrypha: 1 Esdras 9:48, 2 Maccabees 8:14 and 15:9, Sirach 13:3 ("he threateneth withal:",
 kept by a single-verse exception, since it ends a phrase but means *besides*) and 17:7.
+
+**Without.** Where it means the opposite of "within" it becomes "outside" (120 places). Two places keep the
+KJV's word though neither *lacking* nor *outside* quite fits: "things without our measure" (2 Corinthians 10:13, 15)
+means *beyond* our measure.
+
+**Says he.** "Saith" becomes "says", never "said", even in the middle of a story: "Then says he unto me"
+(Revelation 22:9). "Saith" is a present tense, and the KJV mostly uses it where the Greek tells the story
+in the present. "Said" would change the tense the KJV chose.
 
 **Men children in Exodus 34:23.** "A man child" becomes "a male child", the KJV's own phrase in
 Joshua 17:2 (12 places, and "a maid child" → "a female child" in Leviticus 12:5): "man-child" today

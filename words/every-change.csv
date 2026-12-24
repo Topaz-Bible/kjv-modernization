@@ -466,7 +466,9 @@ book,chapter,verse,word,kjv,modernized,rule
 1CO,5,7,15,ye,you,pronoun-ye-to-you
 1CO,5,10,22,ye,you,pronoun-ye-to-you
 1CO,5,11,39,an,a,article-an-to-a-before-consonant-sound
+1CO,5,12,13,without,outside,without-outside-1co-5-12-13
 1CO,5,12,16,ye,you,pronoun-ye-to-you
+1CO,5,13,5,without,outside,without-outside-1co-5-13-5
 1CO,5,13,7,judgeth,judges,verb-judgeth-to-judges
 1CO,6,2,2,ye,you,pronoun-ye-to-you
 1CO,6,2,22,ye,you,pronoun-ye-to-you
@@ -488,6 +490,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1CO,6,16,11,an,a,article-an-to-a-before-consonant-sound
 1CO,6,16,18,saith,says,verb-saith-to-says
 1CO,6,18,8,doeth,does,verb-doeth-to-does
+1CO,6,18,10,without,outside,without-outside-1co-6-18-10
 1CO,6,18,16,committeth,commits,verb-committeth-to-commits
 1CO,6,18,18,sinneth,sins,verb-sinneth-to-sins
 1CO,6,19,3,ye,you,pronoun-ye-to-you
@@ -981,6 +984,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1ES,9,7,9,Ye,You,pronoun-ye-to-you
 1ES,9,10,14,thou,you,pronoun-thou-to-you
 1ES,9,10,15,hast,have,verb-hast-to-have
+1ES,9,11,18,without,outside,without-outside-1es-9-11-18
 1ES,9,39,3,spake,spoke,verb-spake-to-spoke
 1ES,9,49,2,spake,spoke,verb-spake-to-spoke
 1JN,1,2,15,shew,show,spelling-shew-to-show
@@ -1410,6 +1414,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1KI,5,9,43,thou,you,pronoun-thou-to-you
 1KI,5,9,44,shalt,shall,verb-shalt-to-shall
 1KI,5,15,9,bare,bore,verb-bare-to-bore
+1KI,6,6,23,without,outside,without-outside-1ki-6-6-23
 1KI,6,7,19,thither,there,direction-thither-to-there
 1KI,6,12,5,thou,you,pronoun-thou-to-you
 1KI,6,12,6,art,are,verb-art-to-are
@@ -1419,8 +1424,11 @@ book,chapter,verse,word,kjv,modernized,rule
 1KI,6,12,39,spake,spoke,verb-spake-to-spoke
 1KI,6,12,42,thy,your,possessive-thy-to-your
 1KI,6,15,25,cieling,ceiling,spelling-cieling-to-ceiling
+1KI,6,29,25,without,outside,without-outside-1ki-6-29-25
+1KI,6,30,13,without,outside,without-outside-1ki-6-30-13
 1KI,7,2,15,an,a,article-an-to-a-before-consonant-sound
 1KI,7,8,22,an,a,article-an-to-a-before-consonant-sound
+1KI,7,9,19,without,outside,without-outside-1ki-7-9-19
 1KI,7,26,4,an,a,article-an-to-a-before-consonant-sound
 1KI,7,30,6,brasen,brazen,spelling-brasen-to-brazen
 1KI,7,31,29,an,a,article-an-to-a-before-consonant-sound
@@ -1428,6 +1436,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1KI,7,45,9,basons,basins,spelling-basons-to-basins
 1KI,7,48,26,shewbread,showbread,spelling-shewbread-to-showbread
 1KI,7,50,9,basons,basins,spelling-basons-to-basins
+1KI,8,8,28,without,outside,without-outside-1ki-8-8-28
 1KI,8,9,7,save,except,save-except-1ki-8-9-7
 1KI,8,9,10,tables,tablets,tablet-h3871-1ki-8-9-10
 1KI,8,12,2,spake,spoke,verb-spake-to-spoke
@@ -2415,6 +2424,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,15,29,4,ye,you,pronoun-ye-to-you
 1MA,15,30,7,ye,you,pronoun-ye-to-you
 1MA,15,30,17,ye,you,pronoun-ye-to-you
+1MA,15,30,21,without,outside,without-outside-1ma-15-30-21
 1MA,15,31,17,ye,you,pronoun-ye-to-you
 1MA,15,33,16,holden,held,spelling-holden-to-held
 1MA,15,33,19,appertaineth,appertains,verb-appertaineth-to-appertains
@@ -3644,6 +3654,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1TH,4,10,21,ye,you,pronoun-ye-to-you
 1TH,4,11,3,ye,you,pronoun-ye-to-you
 1TH,4,12,2,ye,you,pronoun-ye-to-you
+1TH,4,12,10,without,outside,without-outside-1th-4-12-10
 1TH,4,12,13,ye,you,pronoun-ye-to-you
 1TH,4,13,17,ye,you,pronoun-ye-to-you
 1TH,5,1,9,ye,you,pronoun-ye-to-you
@@ -3669,6 +3680,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1TI,2,10,3,becometh,becomes,verb-becometh-to-becomes
 1TI,3,1,16,desireth,desires,verb-desireth-to-desires
 1TI,3,4,3,ruleth,rules,verb-ruleth-to-rules
+1TI,3,7,12,without,outside,without-outside-1ti-3-7-12
 1TI,3,8,8,doubletongued,double-tongued,split-doubletongued
 1TI,3,14,6,thee,you,pronoun-thee-to-you
 1TI,3,14,11,thee,you,pronoun-thee-to-you
@@ -3800,6 +3812,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CH,4,11,11,basons,basins,spelling-basons-to-basins
 2CH,4,19,23,shewbread,showbread,spelling-shewbread-to-showbread
 2CH,4,22,6,basons,basins,spelling-basons-to-basins
+2CH,5,9,29,without,outside,without-outside-2ch-5-9-29
 2CH,5,10,7,save,except,save-except-2ch-5-10-7
 2CH,5,10,10,tables,tablets,tablet-h3871-2ch-5-10-10
 2CH,5,12,45,an,a,article-an-to-a-before-consonant-sound
@@ -4223,6 +4236,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CH,24,5,41,ye,you,pronoun-ye-to-you
 2CH,24,6,14,hast,have,verb-hast-to-have
 2CH,24,6,15,thou,you,pronoun-thou-to-you
+2CH,24,8,13,without,outside,without-outside-2ch-24-8-13
 2CH,24,14,36,withal,with,spelling-withal-at-phrase-end-to-with
 2CH,24,15,13,an,a,article-an-to-a-before-consonant-sound
 2CH,24,20,25,saith,says,verb-saith-to-says
@@ -4310,6 +4324,8 @@ book,chapter,verse,word,kjv,modernized,rule
 2CH,31,1,20,brake,broke,verb-brake-to-broke
 2CH,31,10,42,hath,has,verb-hath-to-has
 2CH,31,16,17,entereth,enters,verb-entereth-to-enters
+2CH,32,3,20,without,outside,without-outside-2ch-32-3-20
+2CH,32,5,24,without,outside,without-outside-2ch-32-5-24
 2CH,32,6,26,spake,spoke,verb-spake-to-spoke
 2CH,32,10,2,saith,says,verb-saith-to-says
 2CH,32,10,9,ye,you,pronoun-ye-to-you
@@ -4330,6 +4346,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CH,32,24,17,spake,spoke,verb-spake-to-spoke
 2CH,33,10,4,spake,spoke,verb-spake-to-spoke
 2CH,33,13,8,intreated,entreated,spelling-intreated-to-entreated
+2CH,33,14,8,without,outside,without-outside-2ch-33-14-8
 2CH,33,18,22,spake,spoke,verb-spake-to-spoke
 2CH,33,19,8,intreated,entreated,spelling-intreated-to-entreated
 2CH,34,4,3,brake,broke,verb-brake-to-broke
@@ -4472,6 +4489,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CO,6,18,9,ye,you,pronoun-ye-to-you
 2CO,6,18,16,saith,says,verb-saith-to-says
 2CO,7,3,14,ye,you,pronoun-ye-to-you
+2CO,7,5,20,without,outside,without-outside-2co-7-5-20
 2CO,7,6,4,comforteth,comforts,verb-comforteth-to-comforts
 2CO,7,8,25,hath,has,verb-hath-to-has
 2CO,7,9,6,ye,you,pronoun-ye-to-you
@@ -4537,6 +4555,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CO,11,20,2,ye,you,pronoun-ye-to-you
 2CO,11,24,10,save,less,save-less-2co-11-24-10
 2CO,11,26,15,mine,my,possessive-mine-before-listed-word-to-my
+2CO,11,28,6,without,outside,without-outside-2co-11-28-6
 2CO,11,28,9,cometh,comes,verb-cometh-to-comes
 2CO,11,30,14,mine,my,possessive-mine-before-listed-word-to-my
 2CO,11,31,15,knoweth,knows,verb-knoweth-to-knows
@@ -6249,6 +6268,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,10,15,48,thine,your,possessive-thine-default-to-your
 2KI,10,17,30,spake,spoke,verb-spake-to-spoke
 2KI,10,19,45,subtilty,subtlety,spelling-subtilty-to-subtlety
+2KI,10,24,16,without,outside,without-outside-2ki-10-24-16
 2KI,10,24,34,letteth,lets,verb-letteth-to-lets
 2KI,10,27,3,brake,broke,verb-brake-to-broke
 2KI,10,27,10,brake,broke,verb-brake-to-broke
@@ -6266,6 +6286,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,11,8,30,ye,you,pronoun-ye-to-you
 2KI,11,8,36,goeth,goes,verb-goeth-to-goes
 2KI,11,8,41,cometh,comes,verb-cometh-to-comes
+2KI,11,15,23,without,outside,without-outside-2ki-11-15-23
 2KI,11,15,29,followeth,follows,verb-followeth-to-follows
 2KI,11,18,15,brake,broke,verb-brake-to-broke
 2KI,11,18,23,brake,broke,verb-brake-to-broke
@@ -6313,6 +6334,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,16,14,6,brasen,brazen,spelling-brasen-to-brazen
 2KI,16,15,71,brasen,brazen,spelling-brasen-to-brazen
 2KI,16,17,26,brasen,brazen,spelling-brasen-to-brazen
+2KI,16,18,18,without,outside,without-outside-2ki-16-18-18
 2KI,17,12,12,Ye,You,pronoun-ye-to-you
 2KI,17,13,21,ye,you,pronoun-ye-to-you
 2KI,17,21,21,drave,drove,verb-drave-to-drove
@@ -6530,6 +6552,8 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,22,20,12,shalt,shall,verb-shalt-to-shall
 2KI,22,20,16,thy,your,possessive-thy-to-your
 2KI,22,20,21,thine,your,possessive-thine-default-to-your
+2KI,23,4,55,without,outside,without-outside-2ki-23-4-55
+2KI,23,6,13,without,outside,without-outside-2ki-23-6-13
 2KI,23,7,3,brake,broke,verb-brake-to-broke
 2KI,23,8,29,brake,broke,verb-brake-to-broke
 2KI,23,12,45,brake,broke,verb-brake-to-broke
@@ -6551,6 +6575,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2MA,1,3,5,an,a,article-an-to-a-before-consonant-sound
 2MA,1,9,5,ye,you,pronoun-ye-to-you
 2MA,1,11,4,hath,has,verb-hath-to-has
+2MA,1,16,34,without,outside,without-outside-2ma-1-16-34
 2MA,1,17,9,hath,has,verb-hath-to-has
 2MA,1,18,33,ye,you,pronoun-ye-to-you
 2MA,1,19,26,an,a,article-an-to-a-before-consonant-sound
@@ -7951,6 +7976,7 @@ ACT,5,9,10,ye,you,pronoun-ye-to-you
 ACT,5,9,29,thy,your,possessive-thy-to-your
 ACT,5,9,38,thee,you,pronoun-thee-to-you
 ACT,5,13,5,durst,dared,verb-durst-to-dared
+ACT,5,23,15,without,outside,without-outside-act-5-23-15
 ACT,5,25,12,ye,you,pronoun-ye-to-you
 ACT,5,28,9,ye,you,pronoun-ye-to-you
 ACT,5,28,18,ye,you,pronoun-ye-to-you
@@ -8722,6 +8748,7 @@ BAR,2,20,17,thy,your,possessive-thy-to-your
 BAR,2,21,2,saith,says,verb-saith-to-says
 BAR,2,21,17,ye,you,pronoun-ye-to-you
 BAR,2,22,3,ye,you,pronoun-ye-to-you
+BAR,2,23,14,without,outside,without-outside-bar-2-23-14
 BAR,2,24,7,thy,your,possessive-thy-to-your
 BAR,2,24,16,hast,have,verb-hast-to-have
 BAR,2,24,17,thou,you,pronoun-thou-to-you
@@ -8914,6 +8941,7 @@ BEL,1,6,16,seest,see,verb-seest-to-see
 BEL,1,6,17,thou,you,pronoun-thou-to-you
 BEL,1,6,22,eateth,eats,verb-eateth-to-eats
 BEL,1,6,24,drinketh,drinks,verb-drinketh-to-drinks
+BEL,1,7,19,without,outside,without-outside-bel-1-7-19
 BEL,1,8,16,ye,you,pronoun-ye-to-you
 BEL,1,8,24,devoureth,devours,verb-devoureth-to-devours
 BEL,1,8,26,expences,expenses,spelling-expences-to-expenses
@@ -9019,6 +9047,7 @@ COL,3,24,15,ye,you,pronoun-ye-to-you
 COL,3,25,4,doeth,does,verb-doeth-to-does
 COL,3,25,13,hath,has,verb-hath-to-has
 COL,4,1,14,ye,you,pronoun-ye-to-you
+COL,4,5,8,without,outside,without-outside-col-4-5-8
 COL,4,6,5,alway,always,spelling-alway-to-always
 COL,4,6,12,ye,you,pronoun-ye-to-you
 COL,4,6,16,ye,you,pronoun-ye-to-you
@@ -11448,6 +11477,7 @@ DEU,23,10,17,chanceth,chances,verb-chanceth-to-chances
 DEU,23,11,7,cometh,comes,verb-cometh-to-comes
 DEU,23,12,1,Thou,You,pronoun-thou-to-you
 DEU,23,12,2,shalt,shall,verb-shalt-to-shall
+DEU,23,12,7,without,outside,without-outside-deu-23-12-7
 DEU,23,12,10,whither,where,direction-whither-to-where
 DEU,23,12,11,thou,you,pronoun-thou-to-you
 DEU,23,12,12,shalt,shall,verb-shalt-to-shall
@@ -11627,6 +11657,7 @@ DEU,25,3,30,thee,you,pronoun-thee-to-you
 DEU,25,4,1,Thou,You,pronoun-thou-to-you
 DEU,25,4,2,shalt,shall,verb-shalt-to-shall
 DEU,25,4,9,treadeth,treads,verb-treadeth-to-treads
+DEU,25,5,22,without,outside,without-outside-deu-25-5-22
 DEU,25,5,46,an,a,article-an-to-a-before-consonant-sound
 DEU,25,6,10,beareth,bears,verb-beareth-to-bears
 DEU,25,7,30,refuseth,refuses,verb-refuseth-to-refuses
@@ -12424,6 +12455,7 @@ DEU,32,18,11,hast,have,verb-hast-to-have
 DEU,32,18,16,thee,you,pronoun-thee-to-you
 DEU,32,22,7,mine,my,possessive-mine-before-listed-word-to-my
 DEU,32,23,10,mine,my,possessive-mine-before-listed-word-to-my
+DEU,32,25,3,without,outside,without-outside-deu-32-25-3
 DEU,32,27,31,hath,has,verb-hath-to-has
 DEU,32,35,3,belongeth,belongs,verb-belongeth-to-belongs
 DEU,32,35,6,recompence,recompense,spelling-recompence-to-recompense
@@ -14036,6 +14068,7 @@ EXO,25,9,7,thee,you,pronoun-thee-to-you
 EXO,25,9,25,ye,you,pronoun-ye-to-you
 EXO,25,11,2,thou,you,pronoun-thou-to-you
 EXO,25,11,3,shalt,shall,verb-shalt-to-shall
+EXO,25,11,11,without,outside,without-outside-exo-25-11-11
 EXO,25,11,12,shalt,shall,verb-shalt-to-shall
 EXO,25,11,13,thou,you,pronoun-thou-to-you
 EXO,25,11,17,shalt,shall,verb-shalt-to-shall
@@ -14162,6 +14195,7 @@ EXO,26,34,2,thou,you,pronoun-thou-to-you
 EXO,26,34,3,shalt,shall,verb-shalt-to-shall
 EXO,26,35,2,thou,you,pronoun-thou-to-you
 EXO,26,35,3,shalt,shall,verb-shalt-to-shall
+EXO,26,35,7,without,outside,without-outside-exo-26-35-7
 EXO,26,35,9,vail,veil,spelling-vail-to-veil
 EXO,26,35,27,thou,you,pronoun-thou-to-you
 EXO,26,35,28,shalt,shall,verb-shalt-to-shall
@@ -14205,6 +14239,7 @@ EXO,27,18,8,an,a,article-an-to-a-before-consonant-sound
 EXO,27,20,2,thou,you,pronoun-thou-to-you
 EXO,27,20,3,shalt,shall,verb-shalt-to-shall
 EXO,27,20,12,thee,you,pronoun-thee-to-you
+EXO,27,21,7,without,outside,without-outside-exo-27-21-7
 EXO,27,21,9,vail,veil,spelling-vail-to-veil
 EXO,28,1,3,thou,you,pronoun-thou-to-you
 EXO,28,1,5,thee,you,pronoun-thee-to-you
@@ -14320,6 +14355,7 @@ EXO,29,13,3,shalt,shall,verb-shalt-to-shall
 EXO,29,13,9,covereth,covers,verb-covereth-to-covers
 EXO,29,14,13,shalt,shall,verb-shalt-to-shall
 EXO,29,14,14,thou,you,pronoun-thou-to-you
+EXO,29,14,18,without,outside,without-outside-exo-29-14-18
 EXO,29,15,1,Thou,You,pronoun-thou-to-you
 EXO,29,15,2,shalt,shall,verb-shalt-to-shall
 EXO,29,16,2,thou,you,pronoun-thou-to-you
@@ -14539,6 +14575,8 @@ EXO,33,5,33,thee,you,pronoun-thee-to-you
 EXO,33,5,38,thy,your,possessive-thy-to-your
 EXO,33,5,41,thee,you,pronoun-thee-to-you
 EXO,33,5,50,thee,you,pronoun-thee-to-you
+EXO,33,7,9,without,outside,without-outside-exo-33-7-9
+EXO,33,7,47,without,outside,without-outside-exo-33-7-47
 EXO,33,11,4,spake,spoke,verb-spake-to-spoke
 EXO,33,11,13,speaketh,speaks,verb-speaketh-to-speaks
 EXO,33,12,8,thou,you,pronoun-thou-to-you
@@ -14695,6 +14733,7 @@ EXO,36,5,3,spake,spoke,verb-spake-to-spoke
 EXO,36,17,28,coupleth,couples,verb-coupleth-to-couples
 EXO,36,35,5,vail,veil,spelling-vail-to-veil
 EXO,36,37,4,an,a,article-an-to-a-before-consonant-sound
+EXO,37,2,10,without,outside,without-outside-exo-37-2-10
 EXO,37,12,8,an,a,article-an-to-a-before-consonant-sound
 EXO,37,16,24,withal,with,spelling-withal-at-phrase-end-to-with
 EXO,37,27,34,withal,with,spelling-withal-at-phrase-end-to-with
@@ -14755,6 +14794,7 @@ EXO,40,15,3,shalt,shall,verb-shalt-to-shall
 EXO,40,15,7,thou,you,pronoun-thou-to-you
 EXO,40,15,8,didst,did,verb-didst-to-did
 EXO,40,21,13,vail,veil,spelling-vail-to-veil
+EXO,40,22,19,without,outside,without-outside-exo-40-22-19
 EXO,40,22,21,vail,veil,spelling-vail-to-veil
 EXO,40,26,15,vail,veil,spelling-vail-to-veil
 EXO,40,30,21,withal,with,spelling-withal-at-phrase-end-to-with
@@ -14787,6 +14827,7 @@ EZK,2,8,14,thou,you,pronoun-thou-to-you
 EZK,2,8,21,thy,your,possessive-thy-to-your
 EZK,2,8,28,thee,you,pronoun-thee-to-you
 EZK,2,9,6,an,a,article-an-to-a-before-consonant-sound
+EZK,2,10,13,without,outside,without-outside-ezk-2-10-13
 EZK,3,1,11,thou,you,pronoun-thou-to-you
 EZK,3,1,12,findest,find,verb-findest-to-find
 EZK,3,3,10,thy,your,possessive-thy-to-your
@@ -15025,6 +15066,7 @@ EZK,7,10,15,hath,has,verb-hath-to-has
 EZK,7,10,18,hath,has,verb-hath-to-has
 EZK,7,12,7,draweth,draws,verb-draweth-to-draws
 EZK,7,14,13,goeth,goes,verb-goeth-to-goes
+EZK,7,15,4,without,outside,without-outside-ezk-7-15-4
 EZK,7,19,50,stumblingblock,stumbling block,split-stumblingblock
 EZK,7,25,2,cometh,comes,verb-cometh-to-comes
 EZK,8,1,25,mine,my,possessive-mine-before-listed-word-to-my
@@ -16828,22 +16870,30 @@ EZK,40,4,48,thou,you,pronoun-thou-to-you
 EZK,40,4,49,seest,see,verb-seest-to-see
 EZK,40,5,29,an,a,article-an-to-a-before-consonant-sound
 EZK,40,6,8,looketh,looks,verb-looketh-to-looks
+EZK,40,19,20,without,outside,without-outside-ezk-40-19-20
 EZK,40,19,21,an,a,article-an-to-a-before-consonant-sound
 EZK,40,22,19,looketh,looks,verb-looketh-to-looks
 EZK,40,23,27,an,a,article-an-to-a-before-consonant-sound
 EZK,40,27,23,an,a,article-an-to-a-before-consonant-sound
+EZK,40,40,5,without,outside,without-outside-ezk-40-40-5
 EZK,40,40,8,goeth,goes,verb-goeth-to-goes
 EZK,40,42,17,an,a,article-an-to-a-before-consonant-sound
 EZK,40,42,24,an,a,article-an-to-a-before-consonant-sound
 EZK,40,43,5,an,a,article-an-to-a-before-consonant-sound
+EZK,40,44,2,without,outside,without-outside-ezk-40-44-2
 EZK,40,47,6,an,a,article-an-to-a-before-consonant-sound
 EZK,40,47,11,an,a,article-an-to-a-before-consonant-sound
+EZK,41,9,12,without,outside,without-outside-ezk-41-9-12
 EZK,41,13,6,an,a,article-an-to-a-before-consonant-sound
 EZK,41,13,21,an,a,article-an-to-a-before-consonant-sound
 EZK,41,14,18,an,a,article-an-to-a-before-consonant-sound
 EZK,41,15,31,an,a,article-an-to-a-before-consonant-sound
 EZK,41,16,21,cieled,ceiled,spelling-cieled-to-ceiled
+EZK,41,17,12,without,outside,without-outside-ezk-41-17-12
+EZK,41,17,22,without,outside,without-outside-ezk-41-17-22
+EZK,41,25,35,without,outside,without-outside-ezk-41-25-35
 EZK,42,2,5,an,a,article-an-to-a-before-consonant-sound
+EZK,42,7,6,without,outside,without-outside-ezk-42-7-6
 EZK,42,8,22,an,a,article-an-to-a-before-consonant-sound
 EZK,42,9,15,goeth,goes,verb-goeth-to-goes
 EZK,42,12,35,entereth,enters,verb-entereth-to-enters
@@ -16865,6 +16915,7 @@ EZK,43,20,33,shalt,shall,verb-shalt-to-shall
 EZK,43,20,34,thou,you,pronoun-thou-to-you
 EZK,43,21,1,Thou,You,pronoun-thou-to-you
 EZK,43,21,2,shalt,shall,verb-shalt-to-shall
+EZK,43,21,23,without,outside,without-outside-ezk-43-21-23
 EZK,43,22,6,thou,you,pronoun-thou-to-you
 EZK,43,22,7,shalt,shall,verb-shalt-to-shall
 EZK,43,23,2,thou,you,pronoun-thou-to-you
@@ -16933,6 +16984,7 @@ EZK,45,21,12,ye,you,pronoun-ye-to-you
 EZK,45,24,21,an,a,article-an-to-a-before-consonant-sound
 EZK,46,1,2,saith,says,verb-saith-to-says
 EZK,46,1,13,looketh,looks,verb-looketh-to-looks
+EZK,46,2,15,without,outside,without-outside-ezk-46-2-15
 EZK,46,5,27,an,a,article-an-to-a-before-consonant-sound
 EZK,46,7,31,an,a,article-an-to-a-before-consonant-sound
 EZK,46,9,19,entereth,enters,verb-entereth-to-enters
@@ -16947,6 +16999,7 @@ EZK,46,14,2,thou,you,pronoun-thou-to-you
 EZK,46,14,3,shalt,shall,verb-shalt-to-shall
 EZK,46,14,23,an,a,article-an-to-a-before-consonant-sound
 EZK,46,16,2,saith,says,verb-saith-to-says
+EZK,47,2,19,without,outside,without-outside-ezk-47-2-19
 EZK,47,2,28,looketh,looks,verb-looketh-to-looks
 EZK,47,6,9,hast,have,verb-hast-to-have
 EZK,47,6,10,thou,you,pronoun-thou-to-you
@@ -17095,6 +17148,7 @@ EZR,10,6,26,thither,there,direction-thither-to-there
 EZR,10,10,11,Ye,You,pronoun-ye-to-you
 EZR,10,12,13,thou,you,pronoun-thou-to-you
 EZR,10,12,14,hast,have,verb-hast-to-have
+EZR,10,13,21,without,outside,without-outside-ezr-10-13-21
 GAL,1,6,4,ye,you,pronoun-ye-to-you
 GAL,1,9,21,ye,you,pronoun-ye-to-you
 GAL,1,13,2,ye,you,pronoun-ye-to-you
@@ -17354,6 +17408,7 @@ GEN,6,14,2,thee,you,pronoun-thee-to-you
 GEN,6,14,9,shalt,shall,verb-shalt-to-shall
 GEN,6,14,10,thou,you,pronoun-thou-to-you
 GEN,6,14,16,shalt,shall,verb-shalt-to-shall
+GEN,6,14,21,without,outside,without-outside-gen-6-14-21
 GEN,6,15,7,thou,you,pronoun-thou-to-you
 GEN,6,15,8,shalt,shall,verb-shalt-to-shall
 GEN,6,16,3,shalt,shall,verb-shalt-to-shall
@@ -17412,6 +17467,7 @@ GEN,9,6,2,sheddeth,sheds,verb-sheddeth-to-sheds
 GEN,9,7,4,ye,you,pronoun-ye-to-you
 GEN,9,8,3,spake,spoke,verb-spake-to-spoke
 GEN,9,20,6,an,a,article-an-to-a-before-consonant-sound
+GEN,9,22,18,without,outside,without-outside-gen-9-22-18
 GEN,10,19,11,thou,you,pronoun-thou-to-you
 GEN,10,19,12,comest,come,verb-comest-to-come
 GEN,10,19,18,thou,you,pronoun-thou-to-you
@@ -17646,6 +17702,7 @@ GEN,19,14,6,spake,spoke,verb-spake-to-spoke
 GEN,19,15,14,thy,your,possessive-thy-to-your
 GEN,19,15,17,thy,your,possessive-thy-to-your
 GEN,19,15,24,thou,you,pronoun-thou-to-you
+GEN,19,16,41,without,outside,without-outside-gen-19-16-41
 GEN,19,17,18,thy,your,possessive-thy-to-your
 GEN,19,17,23,thee,you,pronoun-thee-to-you
 GEN,19,17,26,thou,you,pronoun-thou-to-you
@@ -17833,6 +17890,7 @@ GEN,24,8,13,thou,you,pronoun-thou-to-you
 GEN,24,8,14,shalt,shall,verb-shalt-to-shall
 GEN,24,8,26,thither,there,direction-thither-to-there
 GEN,24,9,15,sware,swore,verb-sware-to-swore
+GEN,24,11,9,without,outside,without-outside-gen-24-11-9
 GEN,24,12,13,thee,you,pronoun-thee-to-you
 GEN,24,12,21,shew,show,spelling-shew-to-show
 GEN,24,14,17,thy,your,possessive-thy-to-your
@@ -17858,6 +17916,7 @@ GEN,24,31,6,thou,you,pronoun-thou-to-you
 GEN,24,31,11,wherefore,why,wherefore-why-gen-24-31-11
 GEN,24,31,12,standest,stand,verb-standest-to-stand
 GEN,24,31,13,thou,you,pronoun-thou-to-you
+GEN,24,31,14,without,outside,without-outside-gen-24-31-14
 GEN,24,33,21,mine,my,possessive-mine-before-listed-word-to-my
 GEN,24,35,4,hath,has,verb-hath-to-has
 GEN,24,35,16,hath,has,verb-hath-to-has
@@ -19239,6 +19298,9 @@ HEB,13,5,18,hath,has,verb-hath-to-has
 HEB,13,5,24,thee,you,pronoun-thee-to-you
 HEB,13,5,27,thee,you,pronoun-thee-to-you
 HEB,13,9,6,divers,diverse,spelling-divers-to-diverse
+HEB,13,11,22,without,outside,without-outside-heb-13-11-22
+HEB,13,12,15,without,outside,without-outside-heb-13-12-15
+HEB,13,13,8,without,outside,without-outside-heb-13-13-8
 HEB,13,21,18,wellpleasing,well-pleasing,split-wellpleasing
 HEB,13,23,2,ye,you,pronoun-ye-to-you
 HOS,1,2,20,thee,you,pronoun-thee-to-you
@@ -19333,6 +19395,7 @@ HOS,6,11,7,an,a,article-an-to-a-before-consonant-sound
 HOS,6,11,10,thee,you,pronoun-thee-to-you
 HOS,7,1,26,cometh,comes,verb-cometh-to-comes
 HOS,7,1,33,spoileth,spoils,verb-spoileth-to-spoils
+HOS,7,1,34,without,outside,without-outside-hos-7-1-34
 HOS,7,4,13,ceaseth,ceases,verb-ceaseth-to-ceases
 HOS,7,4,18,hath,has,verb-hath-to-has
 HOS,7,6,18,sleepeth,sleeps,verb-sleepeth-to-sleeps
@@ -20122,6 +20185,7 @@ ISA,33,4,12,caterpiller,caterpillar,spelling-caterpiller-to-caterpillar
 ISA,33,5,7,dwelleth,dwells,verb-dwelleth-to-dwells
 ISA,33,5,11,hath,has,verb-hath-to-has
 ISA,33,6,10,thy,your,possessive-thy-to-your
+ISA,33,7,7,without,outside,without-outside-isa-33-7-7
 ISA,33,8,8,ceaseth,ceases,verb-ceaseth-to-ceases
 ISA,33,8,10,hath,has,verb-hath-to-has
 ISA,33,8,15,hath,has,verb-hath-to-has
@@ -22518,6 +22582,7 @@ JDT,10,16,14,shew,show,spelling-shew-to-show
 JDT,10,16,19,thy,your,possessive-thy-to-your
 JDT,10,16,25,thee,you,pronoun-thee-to-you
 JDT,10,17,7,an,a,article-an-to-a-before-consonant-sound
+JDT,10,18,26,without,outside,without-outside-jdt-10-18-26
 JDT,10,22,3,shewed,showed,spelling-shewed-to-showed
 JDT,11,1,14,thine,your,possessive-thine-default-to-your
 JDT,11,2,4,thy,your,possessive-thy-to-your
@@ -22599,6 +22664,8 @@ JDT,12,4,33,hath,has,verb-hath-to-has
 JDT,12,6,12,thine,your,possessive-thine-default-to-your
 JDT,12,11,26,thee,you,pronoun-thee-to-you
 JDT,12,14,18,pleaseth,pleases,verb-pleaseth-to-pleases
+JDT,13,1,18,without,outside,without-outside-jdt-13-1-18
+JDT,13,3,9,without,outside,without-outside-jdt-13-3-9
 JDT,13,3,35,spake,spoke,verb-spake-to-spoke
 JDT,13,4,40,mine,my,possessive-mine-before-listed-word-to-my
 JDT,13,5,8,thine,your,possessive-thine-default-to-your
@@ -23127,6 +23194,7 @@ JER,9,15,3,saith,says,verb-saith-to-says
 JER,9,17,2,saith,says,verb-saith-to-says
 JER,9,17,8,ye,you,pronoun-ye-to-you
 JER,9,20,9,ye,you,pronoun-ye-to-you
+JER,9,21,21,without,outside,without-outside-jer-9-21-21
 JER,9,22,3,saith,says,verb-saith-to-says
 JER,9,22,8,carcases,carcasses,spelling-carcases-to-carcasses
 JER,9,23,2,saith,says,verb-saith-to-says
@@ -23577,6 +23645,7 @@ JER,21,2,15,maketh,makes,verb-maketh-to-makes
 JER,21,3,8,ye,you,pronoun-ye-to-you
 JER,21,4,2,saith,says,verb-saith-to-says
 JER,21,4,23,ye,you,pronoun-ye-to-you
+JER,21,4,37,without,outside,without-outside-jer-21-4-37
 JER,21,7,3,saith,says,verb-saith-to-says
 JER,21,8,5,thou,you,pronoun-thou-to-you
 JER,21,8,6,shalt,shall,verb-shalt-to-shall
@@ -25870,6 +25939,7 @@ JHN,18,9,13,thou,you,pronoun-thou-to-you
 JHN,18,9,14,gavest,gave,verb-gavest-to-gave
 JHN,18,11,8,thy,your,possessive-thy-to-your
 JHN,18,11,18,hath,has,verb-hath-to-has
+JHN,18,16,7,without,outside,without-outside-jhn-18-16-7
 JHN,18,16,22,spake,spoke,verb-spake-to-spoke
 JHN,18,17,2,saith,says,verb-saith-to-says
 JHN,18,17,11,Art,Are,verb-art-to-are
@@ -25961,6 +26031,7 @@ JHN,20,2,5,cometh,comes,verb-cometh-to-comes
 JHN,20,2,18,saith,says,verb-saith-to-says
 JHN,20,6,2,cometh,comes,verb-cometh-to-comes
 JHN,20,6,13,seeth,sees,verb-seeth-to-sees
+JHN,20,11,4,without,outside,without-outside-jhn-20-11-4
 JHN,20,12,2,seeth,sees,verb-seeth-to-sees
 JHN,20,13,8,weepest,weep,verb-weepest-to-weep
 JHN,20,13,9,thou,you,pronoun-thou-to-you
@@ -27696,6 +27767,7 @@ JOS,6,18,18,ye,you,pronoun-ye-to-you
 JOS,6,22,30,hath,has,verb-hath-to-has
 JOS,6,22,32,ye,you,pronoun-ye-to-you
 JOS,6,22,33,sware,swore,verb-sware-to-swore
+JOS,6,23,38,without,outside,without-outside-jos-6-23-38
 JOS,6,25,19,dwelleth,dwells,verb-dwelleth-to-dwells
 JOS,6,26,17,riseth,rises,verb-riseth-to-rises
 JOS,6,26,20,buildeth,builds,verb-buildeth-to-builds
@@ -28254,7 +28326,9 @@ LEV,4,1,4,spake,spoke,verb-spake-to-spoke
 LEV,4,3,25,hath,has,verb-hath-to-has
 LEV,4,6,23,vail,veil,spelling-vail-to-veil
 LEV,4,8,21,covereth,covers,verb-covereth-to-covers
+LEV,4,12,9,without,outside,without-outside-lev-4-12-9
 LEV,4,17,24,vail,veil,spelling-vail-to-veil
+LEV,4,21,8,without,outside,without-outside-lev-4-21-8
 LEV,4,22,4,hath,has,verb-hath-to-has
 LEV,4,23,7,hath,has,verb-hath-to-has
 LEV,4,27,14,doeth,does,verb-doeth-to-does
@@ -28291,6 +28365,7 @@ LEV,6,6,20,thy,your,possessive-thy-to-your
 LEV,6,7,26,hath,has,verb-hath-to-has
 LEV,6,8,4,spake,spoke,verb-spake-to-spoke
 LEV,6,10,28,hath,has,verb-hath-to-has
+LEV,6,11,18,without,outside,without-outside-lev-6-11-18
 LEV,6,17,5,baken,baked,spelling-baken-to-baked
 LEV,6,18,35,toucheth,touches,verb-toucheth-to-touches
 LEV,6,19,4,spake,spoke,verb-spake-to-spoke
@@ -28334,6 +28409,7 @@ LEV,7,32,12,an,a,article-an-to-a-before-consonant-sound
 LEV,7,33,8,offereth,offers,verb-offereth-to-offers
 LEV,8,1,4,spake,spoke,verb-spake-to-spoke
 LEV,8,3,3,thou,you,pronoun-thou-to-you
+LEV,8,17,16,without,outside,without-outside-lev-8-17-16
 LEV,8,32,4,remaineth,remains,verb-remaineth-to-remains
 LEV,8,32,13,ye,you,pronoun-ye-to-you
 LEV,8,33,2,ye,you,pronoun-ye-to-you
@@ -28349,6 +28425,7 @@ LEV,9,6,13,ye,you,pronoun-ye-to-you
 LEV,9,7,12,thy,your,possessive-thy-to-your
 LEV,9,7,16,thy,your,possessive-thy-to-your
 LEV,9,7,24,thyself,yourself,pronoun-thyself-to-yourself
+LEV,9,11,11,without,outside,without-outside-lev-9-11-11
 LEV,9,17,9,an,a,article-an-to-a-before-consonant-sound
 LEV,9,19,16,covereth,covers,verb-covereth-to-covers
 LEV,10,3,12,spake,spoke,verb-spake-to-spoke
@@ -28489,10 +28566,12 @@ LEV,13,33,20,hath,has,verb-hath-to-has
 LEV,13,39,27,groweth,grows,verb-groweth-to-grows
 LEV,13,41,4,hath,has,verb-hath-to-has
 LEV,13,43,31,appeareth,appears,verb-appeareth-to-appears
+LEV,13,46,22,without,outside,without-outside-lev-13-46-22
 LEV,13,49,39,shewed,showed,spelling-shewed-to-showed
 LEV,13,50,14,hath,has,verb-hath-to-has
 LEV,13,55,33,thou,you,pronoun-thou-to-you
 LEV,13,55,34,shalt,shall,verb-shalt-to-shall
+LEV,13,55,50,without,outside,without-outside-lev-13-55-50
 LEV,13,57,28,thou,you,pronoun-thou-to-you
 LEV,13,57,29,shalt,shall,verb-shalt-to-shall
 LEV,13,58,16,thou,you,pronoun-thou-to-you
@@ -28505,6 +28584,8 @@ LEV,14,34,2,ye,you,pronoun-ye-to-you
 LEV,14,35,4,owneth,owns,verb-owneth-to-owns
 LEV,14,35,15,seemeth,seems,verb-seemeth-to-seems
 LEV,14,37,22,strakes,streaks,spelling-strakes-to-streaks
+LEV,14,40,26,without,outside,without-outside-lev-14-40-26
+LEV,14,41,24,without,outside,without-outside-lev-14-41-24
 LEV,14,42,21,morter,mortar,spelling-morter-to-mortar
 LEV,14,42,24,plaister,plaster,spelling-plaister-to-plaster
 LEV,14,43,16,hath,has,verb-hath-to-has
@@ -28561,6 +28642,7 @@ LEV,16,15,22,vail,veil,spelling-vail-to-veil
 LEV,16,16,41,remaineth,remains,verb-remaineth-to-remains
 LEV,16,17,15,goeth,goes,verb-goeth-to-goes
 LEV,16,20,4,hath,has,verb-hath-to-has
+LEV,16,27,31,without,outside,without-outside-lev-16-27-31
 LEV,16,28,4,burneth,burns,verb-burneth-to-burns
 LEV,16,29,23,ye,you,pronoun-ye-to-you
 LEV,16,29,46,sojourneth,sojourns,verb-sojourneth-to-sojourns
@@ -28946,6 +29028,7 @@ LEV,23,41,26,ye,you,pronoun-ye-to-you
 LEV,23,42,1,Ye,You,pronoun-ye-to-you
 LEV,24,1,4,spake,spoke,verb-spake-to-spoke
 LEV,24,2,10,thee,you,pronoun-thee-to-you
+LEV,24,3,1,Without,Outside,without-outside-lev-24-3-1
 LEV,24,3,3,vail,veil,spelling-vail-to-veil
 LEV,24,5,2,thou,you,pronoun-thou-to-you
 LEV,24,5,3,shalt,shall,verb-shalt-to-shall
@@ -28956,6 +29039,7 @@ LEV,24,7,3,shalt,shall,verb-shalt-to-shall
 LEV,24,12,15,shewed,showed,spelling-shewed-to-showed
 LEV,24,13,4,spake,spoke,verb-spake-to-spoke
 LEV,24,14,5,hath,has,verb-hath-to-has
+LEV,24,14,7,without,outside,without-outside-lev-24-14-7
 LEV,24,15,2,thou,you,pronoun-thou-to-you
 LEV,24,15,3,shalt,shall,verb-shalt-to-shall
 LEV,24,15,12,curseth,curses,verb-curseth-to-curses
@@ -29183,6 +29267,7 @@ LUK,1,4,2,thou,you,pronoun-thou-to-you
 LUK,1,4,3,mightest,might,verb-mightest-to-might
 LUK,1,4,11,thou,you,pronoun-thou-to-you
 LUK,1,4,12,hast,have,verb-hast-to-have
+LUK,1,10,10,without,outside,without-outside-luk-1-10-10
 LUK,1,13,11,thy,your,possessive-thy-to-your
 LUK,1,13,16,thy,your,possessive-thy-to-your
 LUK,1,13,21,thee,you,pronoun-thee-to-you
@@ -29514,6 +29599,7 @@ LUK,8,18,17,hath,has,verb-hath-to-has
 LUK,8,18,28,seemeth,seems,verb-seemeth-to-seems
 LUK,8,20,10,Thy,Your,possessive-thy-to-your
 LUK,8,20,13,thy,your,possessive-thy-to-your
+LUK,8,20,16,without,outside,without-outside-luk-8-20-16
 LUK,8,20,20,thee,you,pronoun-thee-to-you
 LUK,8,25,27,commandeth,commands,verb-commandeth-to-commands
 LUK,8,27,24,ware,wore,override-ware-past-of-wear-luk-8-27-24-to-wore
@@ -29679,6 +29765,7 @@ LUK,11,36,31,thee,you,pronoun-thee-to-you
 LUK,11,37,4,spake,spoke,verb-spake-to-spoke
 LUK,11,39,9,ye,you,pronoun-ye-to-you
 LUK,11,40,1,Ye,You,pronoun-ye-to-you
+LUK,11,40,11,without,outside,without-outside-luk-11-40-11
 LUK,11,41,9,ye,you,pronoun-ye-to-you
 LUK,11,42,7,ye,you,pronoun-ye-to-you
 LUK,11,42,28,ye,you,pronoun-ye-to-you
@@ -29801,6 +29888,7 @@ LUK,13,15,10,doth,does,verb-doth-to-does
 LUK,13,16,13,hath,has,verb-hath-to-has
 LUK,13,25,12,hath,has,verb-hath-to-has
 LUK,13,25,18,ye,you,pronoun-ye-to-you
+LUK,13,25,22,without,outside,without-outside-luk-13-25-22
 LUK,13,25,48,ye,you,pronoun-ye-to-you
 LUK,13,26,3,ye,you,pronoun-ye-to-you
 LUK,13,26,13,thy,your,possessive-thy-to-your
@@ -30875,8 +30963,10 @@ MAT,12,44,11,whence,where,direction-whence-after-from-to-where
 MAT,12,44,21,findeth,finds,verb-findeth-to-finds
 MAT,12,45,2,goeth,goes,verb-goeth-to-goes
 MAT,12,45,5,taketh,takes,verb-taketh-to-takes
+MAT,12,46,15,without,outside,without-outside-mat-12-46-15
 MAT,12,47,7,thy,your,possessive-thy-to-your
 MAT,12,47,10,thy,your,possessive-thy-to-your
+MAT,12,47,13,without,outside,without-outside-mat-12-47-13
 MAT,12,47,18,thee,you,pronoun-thee-to-you
 MAT,13,3,3,spake,spoke,verb-spake-to-spoke
 MAT,13,8,12,an,a,article-an-to-a-before-consonant-sound
@@ -31505,6 +31595,7 @@ MAT,26,65,22,ye,you,pronoun-ye-to-you
 MAT,26,66,3,ye,you,pronoun-ye-to-you
 MAT,26,68,5,thou,you,pronoun-thou-to-you
 MAT,26,68,12,thee,you,pronoun-thee-to-you
+MAT,26,69,4,without,outside,without-outside-mat-26-69-4
 MAT,26,69,15,Thou,You,pronoun-thou-to-you
 MAT,26,69,17,wast,were,verb-wast-to-were
 MAT,26,70,12,thou,you,pronoun-thou-to-you
@@ -31777,6 +31868,7 @@ MRK,1,44,14,thy,your,possessive-thy-to-your
 MRK,1,44,16,shew,show,spelling-shew-to-show
 MRK,1,44,17,thyself,yourself,pronoun-thyself-to-yourself
 MRK,1,44,24,thy,your,possessive-thy-to-your
+MRK,1,45,30,without,outside,without-outside-mrk-1-45-30
 MRK,2,5,15,thy,your,possessive-thy-to-your
 MRK,2,5,19,thee,you,pronoun-thee-to-you
 MRK,2,7,2,doth,does,verb-doth-to-does
@@ -31819,11 +31911,14 @@ MRK,3,22,20,casteth,casts,verb-casteth-to-casts
 MRK,3,26,15,hath,has,verb-hath-to-has
 MRK,3,29,10,hath,has,verb-hath-to-has
 MRK,3,30,5,hath,has,verb-hath-to-has
+MRK,3,31,11,without,outside,without-outside-mrk-3-31-11
 MRK,3,32,13,thy,your,possessive-thy-to-your
 MRK,3,32,16,thy,your,possessive-thy-to-your
+MRK,3,32,18,without,outside,without-outside-mrk-3-32-18
 MRK,3,32,21,thee,you,pronoun-thee-to-you
 MRK,4,8,26,an,a,article-an-to-a-before-consonant-sound
 MRK,4,9,8,hath,has,verb-hath-to-has
+MRK,4,11,25,without,outside,without-outside-mrk-4-11-25
 MRK,4,13,7,ye,you,pronoun-ye-to-you
 MRK,4,13,15,ye,you,pronoun-ye-to-you
 MRK,4,14,3,soweth,sows,verb-soweth-to-sows
@@ -31937,9 +32032,11 @@ MRK,7,12,2,ye,you,pronoun-ye-to-you
 MRK,7,12,9,ought,aught,override-ought-anything-mrk-7-12-9-to-aught
 MRK,7,13,13,ye,you,pronoun-ye-to-you
 MRK,7,13,22,ye,you,pronoun-ye-to-you
+MRK,7,15,5,without,outside,without-outside-mrk-7-15-5
 MRK,7,18,3,saith,says,verb-saith-to-says
 MRK,7,18,7,ye,you,pronoun-ye-to-you
 MRK,7,18,13,ye,you,pronoun-ye-to-you
+MRK,7,18,20,without,outside,without-outside-mrk-7-18-20
 MRK,7,18,21,entereth,enters,verb-entereth-to-enters
 MRK,7,19,3,entereth,enters,verb-entereth-to-enters
 MRK,7,19,13,goeth,goes,verb-goeth-to-goes
@@ -32096,6 +32193,7 @@ MRK,11,3,10,ye,you,pronoun-ye-to-you
 MRK,11,3,13,ye,you,pronoun-ye-to-you
 MRK,11,3,17,hath,has,verb-hath-to-has
 MRK,11,3,27,hither,here,direction-hither-to-here
+MRK,11,4,14,without,outside,without-outside-mrk-11-4-14
 MRK,11,5,13,ye,you,pronoun-ye-to-you
 MRK,11,8,18,strawed,strewed,verb-strawed-to-strewed
 MRK,11,9,17,cometh,comes,verb-cometh-to-comes
@@ -32675,6 +32773,7 @@ NEH,11,19,14,an,a,article-an-to-a-before-consonant-sound
 NEH,13,9,10,thither,there,direction-thither-to-there
 NEH,13,17,19,ye,you,pronoun-ye-to-you
 NEH,13,18,22,ye,you,pronoun-ye-to-you
+NEH,13,20,12,without,outside,without-outside-neh-13-20-12
 NEH,13,21,12,ye,you,pronoun-ye-to-you
 NEH,13,21,17,ye,you,pronoun-ye-to-you
 NEH,13,22,41,thy,your,possessive-thy-to-your
@@ -32743,7 +32842,9 @@ NUM,4,43,15,entereth,enters,verb-entereth-to-enters
 NUM,5,1,4,spake,spoke,verb-spake-to-spoke
 NUM,5,2,19,hath,has,verb-hath-to-has
 NUM,5,3,6,ye,you,pronoun-ye-to-you
+NUM,5,3,9,without,outside,without-outside-num-5-3-9
 NUM,5,3,13,ye,you,pronoun-ye-to-you
+NUM,5,4,12,without,outside,without-outside-num-5-4-12
 NUM,5,4,18,spake,spoke,verb-spake-to-spoke
 NUM,5,5,4,spake,spoke,verb-spake-to-spoke
 NUM,5,7,37,hath,has,verb-hath-to-has
@@ -33055,6 +33156,8 @@ NUM,15,30,6,ought,aught,override-ought-anything-num-15-30-6-to-aught
 NUM,15,30,20,reproacheth,reproaches,verb-reproacheth-to-reproaches
 NUM,15,31,3,hath,has,verb-hath-to-has
 NUM,15,31,11,hath,has,verb-hath-to-has
+NUM,15,35,23,without,outside,without-outside-num-15-35-23
+NUM,15,36,7,without,outside,without-outside-num-15-36-7
 NUM,15,37,4,spake,spoke,verb-spake-to-spoke
 NUM,15,38,35,ribband,ribbon,spelling-ribband-to-ribbon
 NUM,15,39,11,ye,you,pronoun-ye-to-you
@@ -33229,7 +33332,9 @@ NUM,19,1,4,spake,spoke,verb-spake-to-spoke
 NUM,19,2,11,hath,has,verb-hath-to-has
 NUM,19,2,23,thee,you,pronoun-thee-to-you
 NUM,19,3,2,ye,you,pronoun-ye-to-you
+NUM,19,3,16,without,outside,without-outside-num-19-3-16
 NUM,19,8,4,burneth,burns,verb-burneth-to-burns
+NUM,19,9,19,without,outside,without-outside-num-19-9-19
 NUM,19,10,4,gathereth,gathers,verb-gathereth-to-gathers
 NUM,19,10,34,sojourneth,sojourns,verb-sojourneth-to-sojourns
 NUM,19,11,3,toucheth,touches,verb-toucheth-to-touches
@@ -33576,9 +33681,11 @@ NUM,31,2,11,thou,you,pronoun-thou-to-you
 NUM,31,2,15,thy,your,possessive-thy-to-your
 NUM,31,3,3,spake,spoke,verb-spake-to-spoke
 NUM,31,4,13,ye,you,pronoun-ye-to-you
+NUM,31,13,19,without,outside,without-outside-num-31-13-19
 NUM,31,15,7,ye,you,pronoun-ye-to-you
 NUM,31,17,15,hath,has,verb-hath-to-has
 NUM,31,19,3,ye,you,pronoun-ye-to-you
+NUM,31,19,5,without,outside,without-outside-num-31-19-5
 NUM,31,19,11,hath,has,verb-hath-to-has
 NUM,31,19,17,hath,has,verb-hath-to-has
 NUM,31,23,8,ye,you,pronoun-ye-to-you
@@ -33651,6 +33758,7 @@ NUM,35,1,4,spake,spoke,verb-spake-to-spoke
 NUM,35,2,23,ye,you,pronoun-ye-to-you
 NUM,35,4,8,ye,you,pronoun-ye-to-you
 NUM,35,5,2,ye,you,pronoun-ye-to-you
+NUM,35,5,6,without,outside,without-outside-num-35-5-6
 NUM,35,6,6,ye,you,pronoun-ye-to-you
 NUM,35,6,20,ye,you,pronoun-ye-to-you
 NUM,35,6,30,thither,there,direction-thither-to-there
@@ -33676,7 +33784,9 @@ NUM,35,18,7,an,a,article-an-to-a-before-consonant-sound
 NUM,35,19,12,meeteth,meets,verb-meeteth-to-meets
 NUM,35,21,37,meeteth,meets,verb-meeteth-to-meets
 NUM,35,25,29,whither,where,direction-whither-to-where
+NUM,35,26,10,without,outside,without-outside-num-35-26-10
 NUM,35,26,19,whither,where,direction-whither-to-where
+NUM,35,27,8,without,outside,without-outside-num-35-27-8
 NUM,35,30,2,killeth,kills,verb-killeth-to-kills
 NUM,35,31,2,ye,you,pronoun-ye-to-you
 NUM,35,32,2,ye,you,pronoun-ye-to-you
@@ -33857,6 +33967,7 @@ PRO,1,15,5,thou,you,pronoun-thou-to-you
 PRO,1,15,12,thy,your,possessive-thy-to-your
 PRO,1,19,14,taketh,takes,verb-taketh-to-takes
 PRO,1,20,2,crieth,cries,verb-crieth-to-cries
+PRO,1,20,3,without,outside,without-outside-pro-1-20-3
 PRO,1,20,5,uttereth,utters,verb-uttereth-to-utters
 PRO,1,21,2,crieth,cries,verb-crieth-to-cries
 PRO,1,21,19,uttereth,utters,verb-uttereth-to-utters
@@ -34112,6 +34223,7 @@ PRO,7,5,5,thee,you,pronoun-thee-to-you
 PRO,7,5,14,flattereth,flatters,verb-flattereth-to-flatters
 PRO,7,10,12,an,a,article-an-to-a-before-consonant-sound
 PRO,7,10,15,subtil,subtle,spelling-subtil-to-subtle
+PRO,7,12,4,without,outside,without-outside-pro-7-12-4
 PRO,7,12,10,lieth,lies,verb-lieth-to-lies
 PRO,7,14,11,payed,paid,spelling-payed-to-paid
 PRO,7,15,7,thee,you,pronoun-thee-to-you
@@ -34592,6 +34704,7 @@ PRO,22,9,12,giveth,gives,verb-giveth-to-gives
 PRO,22,11,3,loveth,loves,verb-loveth-to-loves
 PRO,22,12,10,overthroweth,overthrows,verb-overthroweth-to-overthrows
 PRO,22,13,4,saith,says,verb-saith-to-says
+PRO,22,13,9,without,outside,without-outside-pro-22-13-9
 PRO,22,16,3,oppresseth,oppresses,verb-oppresseth-to-oppresses
 PRO,22,16,13,giveth,gives,verb-giveth-to-gives
 PRO,22,17,3,thine,your,possessive-thine-default-to-your
@@ -34727,6 +34840,7 @@ PRO,24,24,7,Thou,You,pronoun-thou-to-you
 PRO,24,24,8,art,are,verb-art-to-are
 PRO,24,26,8,giveth,gives,verb-giveth-to-gives
 PRO,24,27,2,thy,your,possessive-thy-to-your
+PRO,24,27,4,without,outside,without-outside-pro-24-27-4
 PRO,24,27,10,thyself,yourself,pronoun-thyself-to-yourself
 PRO,24,27,17,thine,your,possessive-thine-default-to-your
 PRO,24,28,6,thy,your,possessive-thy-to-your
@@ -35647,6 +35761,7 @@ PSA,31,10,15,faileth,fails,verb-faileth-to-fails
 PSA,31,10,18,mine,my,possessive-mine-before-listed-word-to-my
 PSA,31,11,7,mine,my,possessive-mine-before-listed-word-to-my
 PSA,31,11,18,mine,my,possessive-mine-before-listed-word-to-my
+PSA,31,11,25,without,outside,without-outside-psa-31-11-25
 PSA,31,14,5,thee,you,pronoun-thee-to-you
 PSA,31,14,10,Thou,You,pronoun-thou-to-you
 PSA,31,14,11,art,are,verb-art-to-are
@@ -38615,6 +38730,7 @@ REV,10,8,31,standeth,stands,verb-standeth-to-stands
 REV,10,9,31,thy,your,possessive-thy-to-your
 REV,10,9,39,thy,your,possessive-thy-to-your
 REV,10,11,6,Thou,You,pronoun-thou-to-you
+REV,11,2,6,without,outside,without-outside-rev-11-2-6
 REV,11,5,9,proceedeth,proceeds,verb-proceedeth-to-proceeds
 REV,11,5,15,devoureth,devours,verb-devoureth-to-devours
 REV,11,7,12,ascendeth,ascends,verb-ascendeth-to-ascends
@@ -38666,6 +38782,7 @@ REV,14,13,24,saith,says,verb-saith-to-says
 REV,14,15,23,thy,your,possessive-thy-to-your
 REV,14,15,33,thee,you,pronoun-thee-to-you
 REV,14,18,30,thy,your,possessive-thy-to-your
+REV,14,20,6,without,outside,without-outside-rev-14-20-6
 REV,15,3,23,thy,your,possessive-thy-to-your
 REV,15,3,32,thy,your,possessive-thy-to-your
 REV,15,3,34,thou,you,pronoun-thou-to-you
@@ -38783,6 +38900,7 @@ REV,22,9,14,thy,your,possessive-thy-to-your
 REV,22,9,15,fellowservant,fellow servant,split-fellowservant
 REV,22,9,18,thy,your,possessive-thy-to-your
 REV,22,10,3,saith,says,verb-saith-to-says
+REV,22,15,2,without,outside,without-outside-rev-22-15-2
 REV,22,15,15,loveth,loves,verb-loveth-to-loves
 REV,22,15,17,maketh,makes,verb-maketh-to-makes
 REV,22,16,5,mine,my,possessive-mine-before-listed-word-to-my
@@ -40375,6 +40493,7 @@ SIR,21,15,28,displeaseth,displeases,verb-displeaseth-to-displeases
 SIR,21,15,32,casteth,casts,verb-casteth-to-casts
 SIR,21,20,3,lifteth,lifts,verb-lifteth-to-lifts
 SIR,21,20,13,doth,does,verb-doth-to-does
+SIR,21,23,20,without,outside,without-outside-sir-21-23-20
 SIR,21,27,4,curseth,curses,verb-curseth-to-curses
 SIR,21,27,7,curseth,curses,verb-curseth-to-curses
 SIR,21,28,3,defileth,defiles,verb-defileth-to-defiles
@@ -41487,6 +41606,7 @@ SNG,7,13,25,thee,you,pronoun-thee-to-you
 SNG,8,1,3,thou,you,pronoun-thou-to-you
 SNG,8,1,4,wert,were,verb-wert-to-were
 SNG,8,1,19,thee,you,pronoun-thee-to-you
+SNG,8,1,20,without,outside,without-outside-sng-8-1-20
 SNG,8,1,24,thee,you,pronoun-thee-to-you
 SNG,8,2,4,thee,you,pronoun-thee-to-you
 SNG,8,2,7,thee,you,pronoun-thee-to-you

@@ -77,6 +77,7 @@ function modernize(tokens, place, profile) {
   Every other *yea* and *nay* keeps its sense of "indeed", "even" or "rather", and the Old Testament is left alone. Each of these changes is stored as an override, generated from the Greek.
 - **Wherefore.** "Wherefore" becomes "why" where the word underneath asks why: לָמָּה, מַדּוּעַ or עַל־מָה in Hebrew, τί, διὰ τί or ἱνατί in Greek. Where it means "therefore" it stays. 154 overrides ([review/wherefore-why.md](review/wherefore-why.md)).
 - **Save.** "Save" and "saving" become "except" where the word underneath means except (εἰ μή, πλήν, παρεκτός in Greek; זוּלָה, בִּלְעֲדֵי, רַק, אֶפֶס and others in Hebrew), and "less" in 2 Corinthians 11:24: 67 overrides. Unlinked words were read by hand ([review/save-except.md](review/save-except.md)).
+- **Without.** "Without" becomes "outside" where the word underneath means outside (חוּץ, חִיצוֹן in Hebrew; ἔξω, ἔξωθεν, ἐκτός in Greek): 120 overrides. Unlinked words were read by hand ([review/without-outside.md](review/without-outside.md)).
 - **Man child.** "Man" / "men" before "child" / "children" becomes "male" in 12 verses, and "maid" in Leviticus 12:5 "female": 13 overrides. Exodus 34:23 is left out on purpose ([unchanged.md](../unchanged.md)).
 
 ## Scope
@@ -86,11 +87,12 @@ function modernize(tokens, place, profile) {
 
 ## Do you need Greek or Hebrew to use this?
 
-**No.** Every rule matches English text alone. Four sets of changes were *decided* by looking at the Greek and Hebrew, but all ship as plain English instructions:
+**No.** Every rule matches English text alone. A few sets of changes were *decided* by looking at the Greek and Hebrew, but all ship as plain English instructions:
 
 - **Yea/nay.** "Yea" becomes "yes" in 23 places and "nay" becomes "no" in 16, all in the New Testament. Each is a location override: "in Matthew 5:37, word 6, change *yea* to *yes*." The Greek was used to *choose* those places. An English-only reader just applies the list.
 - **Table/tablet.** "Table(s)" becomes "tablet(s)" in 46 places, each a location override: where the Hebrew is לוּחַ (H3871) or the Greek πλάξ (G4109) or πινακίδιον (G4093), and the "tables of brass" in 1 Maccabees.
 - **Wherefore/why.** "Wherefore" becomes "why" in 154 places, each a location override, chosen where the Hebrew or Greek asks why.
+- **Without/outside.** "Without" becomes "outside" in 120 places, each a location override, chosen where the Hebrew or Greek means outside.
 - **Bare/bore.** "Bare" becomes "bore" everywhere except 14 listed verses where it means "naked" ("made bare his holy arm").
 
 For the simplest possible integration, skip the rule engine and use `every-change.csv`. For each row, find the verse, find the word by its position, check that it is the `kjv` word, and show `modernized` instead.

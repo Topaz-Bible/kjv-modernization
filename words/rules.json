@@ -2,7 +2,7 @@
  "name": "Topaz Bible — KJV Modernized Word Forms",
  "licence": "CC0-1.0",
  "source_profile": "eng.bible.kjv.modernized",
- "package_version": "1.4-primary.20261110.588.12",
+ "package_version": "1.4-primary.20261110.588.18",
  "mode": "display_only",
  "matching": {
   "token_field": "t",
@@ -34,9 +34,9 @@
  },
  "stats": {
   "tokens_in_kjv": 931489,
-  "tokens_changed": 42652,
+  "tokens_changed": 42772,
   "rules": 1287,
-  "location_overrides": 383
+  "location_overrides": 503
  },
  "rules": [
   {
@@ -20755,6 +20755,2046 @@
    "replace": {
     "text": "except"
    }
+  },
+  {
+   "id": "without-outside-gen-6-14-21",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 6,
+    "verse": 14,
+    "token": 21
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-gen-9-22-18",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 9,
+    "verse": 22,
+    "token": 18
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-gen-19-16-41",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 19,
+    "verse": 16,
+    "token": 41
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-gen-24-11-9",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 24,
+    "verse": 11,
+    "token": 9
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-gen-24-31-14",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "GEN",
+    "chapter": 24,
+    "verse": 31,
+    "token": 14
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-exo-25-11-11",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 25,
+    "verse": 11,
+    "token": 11
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-exo-26-35-7",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 26,
+    "verse": 35,
+    "token": 7
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-exo-27-21-7",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 27,
+    "verse": 21,
+    "token": 7
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-exo-29-14-18",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 29,
+    "verse": 14,
+    "token": 18
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-exo-33-7-9",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 33,
+    "verse": 7,
+    "token": 9
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-exo-33-7-47",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 33,
+    "verse": 7,
+    "token": 47
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-exo-37-2-10",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 37,
+    "verse": 2,
+    "token": 10
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-exo-40-22-19",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EXO",
+    "chapter": 40,
+    "verse": 22,
+    "token": 19
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-lev-4-12-9",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 4,
+    "verse": 12,
+    "token": 9
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-lev-4-21-8",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 4,
+    "verse": 21,
+    "token": 8
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-lev-6-11-18",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 6,
+    "verse": 11,
+    "token": 18
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-lev-8-17-16",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 8,
+    "verse": 17,
+    "token": 16
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-lev-9-11-11",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 9,
+    "verse": 11,
+    "token": 11
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-lev-13-46-22",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 13,
+    "verse": 46,
+    "token": 22
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-lev-13-55-50",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 13,
+    "verse": 55,
+    "token": 50
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-lev-14-40-26",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 14,
+    "verse": 40,
+    "token": 26
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-lev-14-41-24",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 14,
+    "verse": 41,
+    "token": 24
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-lev-16-27-31",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 16,
+    "verse": 27,
+    "token": 31
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-lev-24-3-1",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 24,
+    "verse": 3,
+    "token": 1
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-lev-24-14-7",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LEV",
+    "chapter": 24,
+    "verse": 14,
+    "token": 7
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-num-5-3-9",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 5,
+    "verse": 3,
+    "token": 9
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-num-5-4-12",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 5,
+    "verse": 4,
+    "token": 12
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-num-15-35-23",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 15,
+    "verse": 35,
+    "token": 23
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-num-15-36-7",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 15,
+    "verse": 36,
+    "token": 7
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-num-19-3-16",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 19,
+    "verse": 3,
+    "token": 16
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-num-19-9-19",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 19,
+    "verse": 9,
+    "token": 19
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-num-31-13-19",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 31,
+    "verse": 13,
+    "token": 19
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-num-31-19-5",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 31,
+    "verse": 19,
+    "token": 5
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-num-35-5-6",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 35,
+    "verse": 5,
+    "token": 6
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-num-35-26-10",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 35,
+    "verse": 26,
+    "token": 10
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-num-35-27-8",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "NUM",
+    "chapter": 35,
+    "verse": 27,
+    "token": 8
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-deu-23-12-7",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "DEU",
+    "chapter": 23,
+    "verse": 12,
+    "token": 7
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-deu-25-5-22",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "DEU",
+    "chapter": 25,
+    "verse": 5,
+    "token": 22
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-deu-32-25-3",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "DEU",
+    "chapter": 32,
+    "verse": 25,
+    "token": 3
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-jos-6-23-38",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "JOS",
+    "chapter": 6,
+    "verse": 23,
+    "token": 38
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-1ki-6-6-23",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "1KI",
+    "chapter": 6,
+    "verse": 6,
+    "token": 23
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-1ki-6-29-25",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "1KI",
+    "chapter": 6,
+    "verse": 29,
+    "token": 25
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-1ki-6-30-13",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "1KI",
+    "chapter": 6,
+    "verse": 30,
+    "token": 13
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-1ki-7-9-19",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "1KI",
+    "chapter": 7,
+    "verse": 9,
+    "token": 19
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-1ki-8-8-28",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "1KI",
+    "chapter": 8,
+    "verse": 8,
+    "token": 28
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-2ki-10-24-16",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2KI",
+    "chapter": 10,
+    "verse": 24,
+    "token": 16
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-2ki-11-15-23",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2KI",
+    "chapter": 11,
+    "verse": 15,
+    "token": 23
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-2ki-16-18-18",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2KI",
+    "chapter": 16,
+    "verse": 18,
+    "token": 18
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-2ki-23-4-55",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2KI",
+    "chapter": 23,
+    "verse": 4,
+    "token": 55
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-2ki-23-6-13",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2KI",
+    "chapter": 23,
+    "verse": 6,
+    "token": 13
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-2ch-5-9-29",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2CH",
+    "chapter": 5,
+    "verse": 9,
+    "token": 29
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-2ch-24-8-13",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2CH",
+    "chapter": 24,
+    "verse": 8,
+    "token": 13
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-2ch-32-3-20",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2CH",
+    "chapter": 32,
+    "verse": 3,
+    "token": 20
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-2ch-32-5-24",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2CH",
+    "chapter": 32,
+    "verse": 5,
+    "token": 24
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-2ch-33-14-8",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2CH",
+    "chapter": 33,
+    "verse": 14,
+    "token": 8
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-ezr-10-13-21",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EZR",
+    "chapter": 10,
+    "verse": 13,
+    "token": 21
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-neh-13-20-12",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "NEH",
+    "chapter": 13,
+    "verse": 20,
+    "token": 12
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-psa-31-11-25",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "PSA",
+    "chapter": 31,
+    "verse": 11,
+    "token": 25
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-pro-1-20-3",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "PRO",
+    "chapter": 1,
+    "verse": 20,
+    "token": 3
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-pro-7-12-4",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "PRO",
+    "chapter": 7,
+    "verse": 12,
+    "token": 4
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-pro-22-13-9",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "PRO",
+    "chapter": 22,
+    "verse": 13,
+    "token": 9
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-pro-24-27-4",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "PRO",
+    "chapter": 24,
+    "verse": 27,
+    "token": 4
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-sng-8-1-20",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "SNG",
+    "chapter": 8,
+    "verse": 1,
+    "token": 20
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-isa-33-7-7",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "ISA",
+    "chapter": 33,
+    "verse": 7,
+    "token": 7
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-jer-9-21-21",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 9,
+    "verse": 21,
+    "token": 21
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-jer-21-4-37",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "JER",
+    "chapter": 21,
+    "verse": 4,
+    "token": 37
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-ezk-2-10-13",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EZK",
+    "chapter": 2,
+    "verse": 10,
+    "token": 13
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-ezk-7-15-4",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EZK",
+    "chapter": 7,
+    "verse": 15,
+    "token": 4
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-ezk-40-19-20",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EZK",
+    "chapter": 40,
+    "verse": 19,
+    "token": 20
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-ezk-40-40-5",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EZK",
+    "chapter": 40,
+    "verse": 40,
+    "token": 5
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-ezk-40-44-2",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EZK",
+    "chapter": 40,
+    "verse": 44,
+    "token": 2
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-ezk-41-9-12",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EZK",
+    "chapter": 41,
+    "verse": 9,
+    "token": 12
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-ezk-41-17-12",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EZK",
+    "chapter": 41,
+    "verse": 17,
+    "token": 12
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-ezk-41-17-22",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EZK",
+    "chapter": 41,
+    "verse": 17,
+    "token": 22
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-ezk-41-25-35",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EZK",
+    "chapter": 41,
+    "verse": 25,
+    "token": 35
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-ezk-42-7-6",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EZK",
+    "chapter": 42,
+    "verse": 7,
+    "token": 6
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-ezk-43-21-23",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EZK",
+    "chapter": 43,
+    "verse": 21,
+    "token": 23
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-ezk-46-2-15",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EZK",
+    "chapter": 46,
+    "verse": 2,
+    "token": 15
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-ezk-47-2-19",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "EZK",
+    "chapter": 47,
+    "verse": 2,
+    "token": 19
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-hos-7-1-34",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "HOS",
+    "chapter": 7,
+    "verse": 1,
+    "token": 34
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-1es-9-11-18",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "1ES",
+    "chapter": 9,
+    "verse": 11,
+    "token": 18
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-jdt-10-18-26",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "JDT",
+    "chapter": 10,
+    "verse": 18,
+    "token": 26
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-jdt-13-1-18",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "JDT",
+    "chapter": 13,
+    "verse": 1,
+    "token": 18
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-jdt-13-3-9",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "JDT",
+    "chapter": 13,
+    "verse": 3,
+    "token": 9
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-sir-21-23-20",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "SIR",
+    "chapter": 21,
+    "verse": 23,
+    "token": 20
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-bar-2-23-14",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "BAR",
+    "chapter": 2,
+    "verse": 23,
+    "token": 14
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-bel-1-7-19",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "BEL",
+    "chapter": 1,
+    "verse": 7,
+    "token": 19
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-1ma-15-30-21",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "1MA",
+    "chapter": 15,
+    "verse": 30,
+    "token": 21
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-2ma-1-16-34",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2MA",
+    "chapter": 1,
+    "verse": 16,
+    "token": 34
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-mat-12-46-15",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "MAT",
+    "chapter": 12,
+    "verse": 46,
+    "token": 15
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-mat-12-47-13",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "MAT",
+    "chapter": 12,
+    "verse": 47,
+    "token": 13
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-mat-26-69-4",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "MAT",
+    "chapter": 26,
+    "verse": 69,
+    "token": 4
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-mrk-1-45-30",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "MRK",
+    "chapter": 1,
+    "verse": 45,
+    "token": 30
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-mrk-3-31-11",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "MRK",
+    "chapter": 3,
+    "verse": 31,
+    "token": 11
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-mrk-3-32-18",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "MRK",
+    "chapter": 3,
+    "verse": 32,
+    "token": 18
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-mrk-4-11-25",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "MRK",
+    "chapter": 4,
+    "verse": 11,
+    "token": 25
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-mrk-7-15-5",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "MRK",
+    "chapter": 7,
+    "verse": 15,
+    "token": 5
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-mrk-7-18-20",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "MRK",
+    "chapter": 7,
+    "verse": 18,
+    "token": 20
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-mrk-11-4-14",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "MRK",
+    "chapter": 11,
+    "verse": 4,
+    "token": 14
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-luk-1-10-10",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LUK",
+    "chapter": 1,
+    "verse": 10,
+    "token": 10
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-luk-8-20-16",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LUK",
+    "chapter": 8,
+    "verse": 20,
+    "token": 16
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-luk-11-40-11",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LUK",
+    "chapter": 11,
+    "verse": 40,
+    "token": 11
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-luk-13-25-22",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "LUK",
+    "chapter": 13,
+    "verse": 25,
+    "token": 22
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-jhn-18-16-7",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "JHN",
+    "chapter": 18,
+    "verse": 16,
+    "token": 7
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-jhn-20-11-4",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "JHN",
+    "chapter": 20,
+    "verse": 11,
+    "token": 4
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-act-5-23-15",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "ACT",
+    "chapter": 5,
+    "verse": 23,
+    "token": 15
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-1co-5-12-13",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "1CO",
+    "chapter": 5,
+    "verse": 12,
+    "token": 13
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-1co-5-13-5",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "1CO",
+    "chapter": 5,
+    "verse": 13,
+    "token": 5
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-1co-6-18-10",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "1CO",
+    "chapter": 6,
+    "verse": 18,
+    "token": 10
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-2co-7-5-20",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2CO",
+    "chapter": 7,
+    "verse": 5,
+    "token": 20
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-2co-11-28-6",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2CO",
+    "chapter": 11,
+    "verse": 28,
+    "token": 6
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-col-4-5-8",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "COL",
+    "chapter": 4,
+    "verse": 5,
+    "token": 8
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-1th-4-12-10",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "1TH",
+    "chapter": 4,
+    "verse": 12,
+    "token": 10
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-1ti-3-7-12",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "1TI",
+    "chapter": 3,
+    "verse": 7,
+    "token": 12
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-heb-13-11-22",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "HEB",
+    "chapter": 13,
+    "verse": 11,
+    "token": 22
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-heb-13-12-15",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "HEB",
+    "chapter": 13,
+    "verse": 12,
+    "token": 15
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-heb-13-13-8",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "HEB",
+    "chapter": 13,
+    "verse": 13,
+    "token": 8
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-rev-11-2-6",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "REV",
+    "chapter": 11,
+    "verse": 2,
+    "token": 6
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-rev-14-20-6",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "REV",
+    "chapter": 14,
+    "verse": 20,
+    "token": 6
+   },
+   "replace": {
+    "text": "outside"
+   }
+  },
+  {
+   "id": "without-outside-rev-22-15-2",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "REV",
+    "chapter": 22,
+    "verse": 15,
+    "token": 2
+   },
+   "replace": {
+    "text": "outside"
+   }
   }
  ],
  "occurrences": {
@@ -20840,8 +22880,11 @@
   "split-dwellingplace": 4,
   "spelling-intreat-to-entreat": 20,
   "verb-leaveneth-to-leavens": 2,
+  "without-outside-1co-5-12-13": 1,
+  "without-outside-1co-5-13-5": 1,
   "verb-goeth-to-goes": 150,
   "verb-doeth-to-does": 107,
+  "without-outside-1co-6-18-10": 1,
   "verb-committeth-to-commits": 19,
   "verb-sinneth-to-sins": 26,
   "verb-believeth-to-believes": 47,
@@ -20924,6 +22967,7 @@
   "verb-gavest-to-gave": 52,
   "verb-mightest-to-might": 23,
   "verb-sware-to-swore": 85,
+  "without-outside-1es-9-11-18": 1,
   "verb-cleanseth-to-cleanses": 3,
   "verb-keepeth-to-keeps": 55,
   "verb-shineth-to-shines": 9,
@@ -20960,7 +23004,12 @@
   "save-except-1ki-3-18-33": 1,
   "verb-springeth-to-springs": 4,
   "verb-sentest-to-sent": 5,
+  "without-outside-1ki-6-6-23": 1,
   "spelling-cieling-to-ceiling": 1,
+  "without-outside-1ki-6-29-25": 1,
+  "without-outside-1ki-6-30-13": 1,
+  "without-outside-1ki-7-9-19": 1,
+  "without-outside-1ki-8-8-28": 1,
   "save-except-1ki-8-9-7": 1,
   "tablet-h3871-1ki-8-9-10": 1,
   "verb-keepest-to-keep": 5,
@@ -21019,6 +23068,7 @@
   "tablet-apoc-1ma-14-27-7": 1,
   "verb-bordereth-to-borders": 1,
   "tablet-apoc-1ma-14-48-11": 1,
+  "without-outside-1ma-15-30-21": 1,
   "spelling-holden-to-held": 13,
   "verb-demandest-to-demand": 1,
   "verb-fadeth-to-fades": 8,
@@ -21093,7 +23143,9 @@
   "verb-cherisheth-to-cherishes": 2,
   "split-fellowlabourer": 2,
   "verb-despiseth-to-despises": 21,
+  "without-outside-1th-4-12-10": 1,
   "spelling-broided-to-braided": 1,
+  "without-outside-1ti-3-7-12": 1,
   "split-doubletongued": 2,
   "verb-trusteth-to-trusts": 19,
   "verb-continueth-to-continues": 5,
@@ -21102,6 +23154,7 @@
   "save-except-2ch-2-6-31": 1,
   "spelling-cieled-to-ceiled": 4,
   "spelling-vail-to-veil": 38,
+  "without-outside-2ch-5-9-29": 1,
   "save-except-2ch-5-10-7": 1,
   "tablet-h3871-2ch-5-10-10": 1,
   "verb-shewest-to-show": 8,
@@ -21112,11 +23165,15 @@
   "verb-rulest-to-rule": 2,
   "save-except-2ch-21-17-40": 1,
   "save-except-2ch-23-6-11": 1,
+  "without-outside-2ch-24-8-13": 1,
   "verb-trode-to-trod": 8,
   "verb-digged-to-dug": 38,
   "verb-reacheth-to-reaches": 16,
   "verb-prepareth-to-prepares": 5,
   "verb-entereth-to-enters": 21,
+  "without-outside-2ch-32-3-20": 1,
+  "without-outside-2ch-32-5-24": 1,
+  "without-outside-2ch-33-14-8": 1,
   "verb-strowed-to-strewed": 1,
   "verb-heardest-to-heard": 14,
   "verb-humbledst-to-humbled": 1,
@@ -21138,6 +23195,7 @@
   "spelling-stedfastly-to-steadfastly": 11,
   "verb-constraineth-to-constrains": 2,
   "spelling-recompence-to-recompense": 25,
+  "without-outside-2co-7-5-20": 1,
   "spelling-intreaty-to-entreaty": 1,
   "split-fellowhelper": 1,
   "verb-soweth-to-sows": 18,
@@ -21150,6 +23208,7 @@
   "spelling-throughly-to-thoroughly": 12,
   "wherefore-why-2co-11-11-1": 1,
   "save-less-2co-11-24-10": 1,
+  "without-outside-2co-11-28-6": 1,
   "verb-gathereth-to-gathers": 22,
   "verb-hidest-to-hide": 7,
   "verb-findest-to-find": 4,
@@ -21238,13 +23297,19 @@
   "verb-weepeth-to-weeps": 5,
   "wherefore-why-2ki-9-11-19": 1,
   "verb-driveth-to-drives": 7,
+  "without-outside-2ki-10-24-16": 1,
   "verb-letteth-to-lets": 4,
+  "without-outside-2ki-11-15-23": 1,
   "save-except-2ki-15-4-1": 1,
+  "without-outside-2ki-16-18-18": 1,
   "verb-puttest-to-put": 7,
   "verb-rebellest-to-rebel": 2,
   "verb-persuadeth-to-persuades": 2,
   "verb-wipeth-to-wipes": 2,
+  "without-outside-2ki-23-4-55": 1,
+  "without-outside-2ki-23-6-13": 1,
   "save-except-2ki-24-14-30": 1,
+  "without-outside-2ma-1-16-34": 1,
   "verb-deliverest-to-deliver": 5,
   "spelling-inclosing-to-enclosing": 1,
   "verb-undertaketh-to-undertakes": 2,
@@ -21323,6 +23388,7 @@
   "spelling-bishoprick-to-bishopric": 1,
   "override-ought-anything-act-4-32-22-to-aught": 1,
   "yea-g3483-act-5-8-19": 1,
+  "without-outside-act-5-23-15": 1,
   "verb-ceaseth-to-ceases": 10,
   "verb-diddest-to-did": 1,
   "verb-understandest-to-understand": 4,
@@ -21368,6 +23434,7 @@
   "verb-herdman-to-herdsman": 1,
   "save-except-amo-9-8-25": 1,
   "verb-floweth-to-flows": 14,
+  "without-outside-bar-2-23-14": 1,
   "verb-endurest-to-endure": 1,
   "spelling-waxen-to-waxed": 15,
   "verb-obeyeth-to-obeys": 5,
@@ -21377,9 +23444,11 @@
   "verb-reproacheth-to-reproaches": 8,
   "verb-bloweth-to-blows": 7,
   "verb-rotteth-to-rots": 2,
+  "without-outside-bel-1-7-19": 1,
   "split-fellowservant": 6,
   "split-holyday": 2,
   "verb-increaseth-to-increases": 17,
+  "without-outside-col-4-5-8": 1,
   "split-fellowprisoner": 2,
   "split-fellowworkers": 1,
   "verb-changeth-to-changes": 5,
@@ -21458,10 +23527,12 @@
   "verb-coverest-to-cover": 2,
   "verb-slayeth-to-slays": 7,
   "verb-chanceth-to-chances": 1,
+  "without-outside-deu-23-12-7": 1,
   "verb-settest-to-set": 7,
   "verb-cuttest-to-cut": 1,
   "verb-beatest-to-beat": 2,
   "verb-gatherest-to-gather": 1,
+  "without-outside-deu-25-5-22": 1,
   "verb-refuseth-to-refuses": 9,
   "verb-possessest-to-possess": 1,
   "override-ought-anything-deu-26-14-14-to-aught": 1,
@@ -21476,6 +23547,7 @@
   "override-thine-standalone-deu-30-4-to-yours": 1,
   "verb-stirreth-to-stirs": 8,
   "verb-fluttereth-to-flutters": 1,
+  "without-outside-deu-32-25-3": 1,
   "verb-coucheth-to-couches": 1,
   "verb-enlargeth-to-enlarges": 4,
   "verb-teareth-to-tears": 6,
@@ -21548,9 +23620,13 @@
   "save-except-exo-22-20-7": 1,
   "verb-blindeth-to-blinds": 1,
   "tablet-h3871-exo-24-12-22": 1,
+  "without-outside-exo-25-11-11": 1,
   "verb-coupleth-to-couples": 2,
+  "without-outside-exo-26-35-7": 1,
+  "without-outside-exo-27-21-7": 1,
   "split-shoulderpieces": 4,
   "verb-covereth-to-covers": 28,
+  "without-outside-exo-29-14-18": 1,
   "override-ought-anything-exo-29-34-3-to-aught": 1,
   "verb-dresseth-to-dresses": 1,
   "verb-numberest-to-number": 3,
@@ -21565,6 +23641,8 @@
   "tablet-h3871-exo-32-16-20": 1,
   "tablet-h3871-exo-32-19-32": 1,
   "verb-strawed-to-strewed": 5,
+  "without-outside-exo-33-7-9": 1,
+  "without-outside-exo-33-7-47": 1,
   "spelling-clift-to-cleft": 1,
   "tablet-h3871-exo-34-1-10": 1,
   "tablet-h3871-exo-34-1-23": 1,
@@ -21573,12 +23651,16 @@
   "tablet-h3871-exo-34-4-39": 1,
   "tablet-h3871-exo-34-28-26": 1,
   "tablet-h3871-exo-34-29-16": 1,
+  "without-outside-exo-37-2-10": 1,
   "spelling-inclosed-to-enclosed": 8,
+  "without-outside-exo-40-22-19": 1,
   "split-stiffhearted": 1,
+  "without-outside-ezk-2-10-13": 1,
   "spelling-pourtray-to-portray": 1,
   "spelling-fitches-to-vetches": 4,
   "split-dwellingplaces": 5,
   "verb-watcheth-to-watches": 6,
+  "without-outside-ezk-7-15-4": 1,
   "verb-provoketh-to-provokes": 3,
   "spelling-pourtrayed-to-portrayed": 3,
   "verb-concerneth-to-concerns": 4,
@@ -21616,10 +23698,22 @@
   "verb-devourest-to-devour": 1,
   "verb-meanest-to-mean-after-thou": 1,
   "verb-writest-to-write": 2,
+  "without-outside-ezk-40-19-20": 1,
+  "without-outside-ezk-40-40-5": 1,
+  "without-outside-ezk-40-44-2": 1,
+  "without-outside-ezk-41-9-12": 1,
+  "without-outside-ezk-41-17-12": 1,
+  "without-outside-ezk-41-17-22": 1,
+  "without-outside-ezk-41-25-35": 1,
+  "without-outside-ezk-42-7-6": 1,
+  "without-outside-ezk-43-21-23": 1,
   "verb-erreth-to-errs": 2,
+  "without-outside-ezk-46-2-15": 1,
+  "without-outside-ezk-47-2-19": 1,
   "verb-moveth-to-moves": 8,
   "spelling-marishes-to-marshes": 1,
   "verb-runneth-to-runs": 12,
+  "without-outside-ezr-10-13-21": 1,
   "save-except-gal-1-19-9": 1,
   "verb-compellest-to-compel": 1,
   "verb-hangeth-to-hangs": 3,
@@ -21631,15 +23725,20 @@
   "verb-deceiveth-to-deceives": 6,
   "save-except-gal-6-14-8": 1,
   "verb-tillest-to-till": 1,
+  "without-outside-gen-6-14-21": 1,
   "spelling-asswaged-to-assuaged": 2,
+  "without-outside-gen-9-22-18": 1,
   "save-except-gen-14-24-1": 1,
   "male-child-gen-17-10-19": 1,
   "male-child-gen-17-12-14": 1,
   "male-child-gen-17-14-4": 1,
   "spelling-fetcht-to-fetched": 1,
   "wherefore-why-gen-18-13-7": 1,
+  "without-outside-gen-19-16-41": 1,
   "verb-fearest-to-fear": 3,
+  "without-outside-gen-24-11-9": 1,
   "wherefore-why-gen-24-31-11": 1,
+  "without-outside-gen-24-31-14": 1,
   "verb-lien-to-lain": 3,
   "wherefore-why-gen-26-27-6": 1,
   "verb-badest-to-bad": 1,
@@ -21693,10 +23792,14 @@
   "split-mercyseat": 1,
   "verb-scourgeth-to-scourges": 1,
   "verb-yieldeth-to-yields": 4,
+  "without-outside-heb-13-11-22": 1,
+  "without-outside-heb-13-12-15": 1,
+  "without-outside-heb-13-13-8": 1,
   "split-wellpleasing": 2,
   "verb-slideth-to-slides": 1,
   "verb-committest-to-commit": 1,
   "verb-spoileth-to-spoils": 4,
+  "without-outside-hos-7-1-34": 1,
   "split-firstripe": 4,
   "spelling-putrifying-to-putrefying": 1,
   "split-pruninghooks": 3,
@@ -21733,6 +23836,7 @@
   "verb-deviseth-to-devises": 8,
   "override-bare-adjective-isa-32-11-18": 1,
   "verb-spoilest-to-spoil": 1,
+  "without-outside-isa-33-7-7": 1,
   "verb-stoppeth-to-stops": 4,
   "spelling-recompences-to-recompenses": 2,
   "verb-melteth-to-melts": 7,
@@ -21813,7 +23917,10 @@
   "split-waitingwoman": 2,
   "verb-breakest-to-break": 2,
   "verb-protecteth-to-protects": 1,
+  "without-outside-jdt-10-18-26": 1,
   "wherefore-why-jdt-11-3-5": 1,
+  "without-outside-jdt-13-1-18": 1,
+  "without-outside-jdt-13-3-9": 1,
   "verb-wanderest-to-wander": 1,
   "verb-snuffeth-to-snuffs": 1,
   "wherefore-why-jer-2-29-1": 1,
@@ -21831,6 +23938,7 @@
   "split-stumblingblocks": 4,
   "verb-roareth-to-roars": 3,
   "verb-rusheth-to-rushes": 1,
+  "without-outside-jer-9-21-21": 1,
   "verb-cutteth-to-cuts": 7,
   "verb-uttereth-to-utters": 9,
   "verb-rejoicest-to-rejoice": 1,
@@ -21845,6 +23953,7 @@
   "verb-mocketh-to-mocks": 5,
   "male-child-jer-20-15-13": 1,
   "wherefore-why-jer-20-18-1": 1,
+  "without-outside-jer-21-4-37": 1,
   "wherefore-why-jer-22-8-18": 1,
   "verb-closest-to-close": 1,
   "wherefore-why-jer-22-28-17": 1,
@@ -21892,7 +24001,9 @@
   "verb-needest-to-need": 1,
   "override-thine-first-jhn-17-10-to-yours": 1,
   "override-thine-second-jhn-17-10-to-yours": 1,
+  "without-outside-jhn-18-16-7": 1,
   "spelling-spunge-to-sponge": 3,
+  "without-outside-jhn-20-11-4": 1,
   "yea-g3483-jhn-21-15-25": 1,
   "yea-g3483-jhn-21-16-20": 1,
   "verb-girdedst-to-girded": 1,
@@ -21984,6 +24095,7 @@
   "spelling-fats-to-vats": 2,
   "verb-repentest-to-repent": 2,
   "verb-overfloweth-to-overflows": 1,
+  "without-outside-jos-6-23-38": 1,
   "wherefore-why-jos-7-7-8": 1,
   "wherefore-why-jos-7-10-10": 1,
   "wherefore-why-jos-9-22-12": 1,
@@ -22000,15 +24112,25 @@
   "verb-affecteth-to-affects": 1,
   "verb-drewest-to-drew": 2,
   "wherefore-why-lam-5-20-1": 1,
+  "without-outside-lev-4-12-9": 1,
+  "without-outside-lev-4-21-8": 1,
+  "without-outside-lev-6-11-18": 1,
   "verb-sprinkleth-to-sprinkles": 2,
+  "without-outside-lev-8-17-16": 1,
+  "without-outside-lev-9-11-11": 1,
   "wherefore-why-lev-10-17-1": 1,
   "split-clovenfooted": 3,
   "override-ought-anything-lev-11-25-4-to-aught": 1,
   "male-child-lev-12-2-17": 1,
   "female-child-lev-12-5-6": 1,
   "override-bare-adjective-lev-13-45-17": 1,
+  "without-outside-lev-13-46-22": 1,
   "override-bare-adjective-lev-13-55-47": 1,
+  "without-outside-lev-13-55-50": 1,
+  "without-outside-lev-14-40-26": 1,
+  "without-outside-lev-14-41-24": 1,
   "spelling-plaistered-to-plastered": 2,
+  "without-outside-lev-16-27-31": 1,
   "verb-hunteth-to-hunts": 1,
   "verb-vomiteth-to-vomits": 1,
   "spelling-spued-to-spewed": 1,
@@ -22017,6 +24139,8 @@
   "split-brokenfooted": 1,
   "split-brokenhanded": 1,
   "verb-reapest-to-reap": 2,
+  "without-outside-lev-24-3-1": 1,
+  "without-outside-lev-24-14-7": 1,
   "verb-blasphemeth-to-blasphemes": 5,
   "spelling-jubile-to-jubilee": 22,
   "override-ought-anything-lev-25-14-5-to-aught": 1,
@@ -22025,6 +24149,7 @@
   "verb-pursueth-to-pursues": 8,
   "verb-valuest-to-value": 1,
   "override-ought-anything-lev-27-31-9-to-aught": 1,
+  "without-outside-luk-1-10-10": 1,
   "tablet-g4093-luk-1-63-7": 1,
   "save-except-luk-4-26-9": 1,
   "save-except-luk-4-27-20": 1,
@@ -22033,11 +24158,13 @@
   "verb-perceivest-to-perceive": 2,
   "yea-g3483-luk-7-26-11": 1,
   "verb-forgiveth-to-forgives": 3,
+  "without-outside-luk-8-20-16": 1,
   "override-ware-past-of-wear-luk-8-27-24-to-wore": 1,
   "save-except-luk-8-51-15": 1,
   "verb-foameth-to-foams": 2,
   "verb-spendest-to-spend": 1,
   "verb-knocketh-to-knocks": 4,
+  "without-outside-luk-11-40-11": 1,
   "verb-reproachest-to-reproach": 1,
   "yea-g3483-luk-12-5-23": 1,
   "verb-consisteth-to-consists": 1,
@@ -22049,6 +24176,7 @@
   "nay-g3780-luk-13-3-4": 1,
   "nay-g3780-luk-13-5-4": 1,
   "verb-cumbereth-to-cumbers": 1,
+  "without-outside-luk-13-25-22": 1,
   "verb-killest-to-kill": 2,
   "verb-stonest-to-stone": 2,
   "verb-consulteth-to-consults": 1,
@@ -22084,6 +24212,8 @@
   "verb-loseth-to-loses": 2,
   "yea-g3483-mat-11-9-11": 1,
   "save-except-mat-11-27-25": 1,
+  "without-outside-mat-12-46-15": 1,
+  "without-outside-mat-12-47-13": 1,
   "verb-dureth-to-dures": 1,
   "nay-g3756-mat-13-29-4": 1,
   "yea-g3483-mat-13-51-15": 1,
@@ -22102,19 +24232,27 @@
   "verb-deliveredst-to-delivered": 4,
   "verb-dippeth-to-dips": 2,
   "wherefore-why-mat-26-50-7": 1,
+  "without-outside-mat-26-69-4": 1,
   "verb-bewrayeth-to-bewrays": 3,
   "verb-halteth-to-halts": 2,
   "verb-retaineth-to-retains": 3,
+  "without-outside-mrk-1-45-30": 1,
   "verb-seweth-to-sews": 1,
+  "without-outside-mrk-3-31-11": 1,
+  "without-outside-mrk-3-32-18": 1,
+  "without-outside-mrk-4-11-25": 1,
   "verb-troublest-to-trouble": 1,
   "save-except-mrk-5-37-9": 1,
   "save-except-mrk-6-5-9": 1,
   "save-except-mrk-6-8-12": 1,
   "override-ought-anything-mrk-7-12-9-to-aught": 1,
+  "without-outside-mrk-7-15-5": 1,
+  "without-outside-mrk-7-18-20": 1,
   "override-ought-anything-mrk-8-23-37-to-aught": 1,
   "save-except-mrk-9-8-15": 1,
   "verb-restoreth-to-restores": 2,
   "verb-pineth-to-pines": 1,
+  "without-outside-mrk-11-4-14": 1,
   "override-ought-anything-mrk-11-25-10-to-aught": 1,
   "verb-revengeth-to-revenges": 3,
   "verb-imagineth-to-imagines": 3,
@@ -22132,6 +24270,9 @@
   "verb-multipliedst-to-multiplied": 1,
   "verb-subduedst-to-subdued": 1,
   "verb-testifiedst-to-testified": 2,
+  "without-outside-neh-13-20-12": 1,
+  "without-outside-num-5-3-9": 1,
+  "without-outside-num-5-4-12": 1,
   "verb-lightest-to-light": 1,
   "wherefore-why-num-9-7-17": 1,
   "verb-oppresseth-to-oppresses": 5,
@@ -22147,8 +24288,12 @@
   "verb-preparest-to-prepare": 3,
   "override-ought-anything-num-15-24-6-to-aught": 1,
   "override-ought-anything-num-15-30-6-to-aught": 1,
+  "without-outside-num-15-35-23": 1,
+  "without-outside-num-15-36-7": 1,
   "spelling-ribband-to-ribbon": 1,
   "wherefore-why-num-16-3-37": 1,
+  "without-outside-num-19-3-16": 1,
+  "without-outside-num-19-9-19": 1,
   "wherefore-why-num-20-5-2": 1,
   "wherefore-why-num-21-5-10": 1,
   "verb-loatheth-to-loathes": 2,
@@ -22158,14 +24303,20 @@
   "wherefore-why-num-22-37-16": 1,
   "save-except-num-26-65-24": 1,
   "override-ought-anything-num-30-6-14-to-aught": 1,
+  "without-outside-num-31-13-19": 1,
+  "without-outside-num-31-19-5": 1,
   "wherefore-why-num-32-7-2": 1,
   "save-except-num-32-12-1": 1,
+  "without-outside-num-35-5-6": 1,
   "verb-inheriteth-to-inherits": 1,
+  "without-outside-num-35-26-10": 1,
+  "without-outside-num-35-27-8": 1,
   "split-fellowsoldier": 2,
   "verb-oweth-to-owes": 1,
   "override-ought-anything-phm-1-18-9-to-aught": 1,
   "yea-g3483-phm-1-20-1": 1,
   "split-fellowlabourers": 2,
+  "without-outside-pro-1-20-3": 1,
   "verb-hearkeneth-to-hearkens": 3,
   "verb-flattereth-to-flatters": 6,
   "verb-inclineth-to-inclines": 1,
@@ -22176,6 +24327,7 @@
   "verb-winketh-to-winks": 3,
   "verb-awakest-to-awake": 2,
   "tablet-h3871-pro-7-3-10": 1,
+  "without-outside-pro-7-12-4": 1,
   "verb-wrongeth-to-wrongs": 1,
   "verb-tendeth-to-tends": 5,
   "verb-concealeth-to-conceals": 2,
@@ -22202,7 +24354,9 @@
   "verb-scaleth-to-scales": 1,
   "verb-hardeneth-to-hardens": 4,
   "verb-foreseeth-to-foresees": 3,
+  "without-outside-pro-22-13-9": 1,
   "verb-stingeth-to-stings": 1,
+  "without-outside-pro-24-27-4": 1,
   "verb-refresheth-to-refreshes": 2,
   "verb-singeth-to-singes": 1,
   "verb-grieveth-to-grieves": 3,
@@ -22227,6 +24381,7 @@
   "verb-preventest-to-prevent": 1,
   "verb-inhabitest-to-inhabit": 1,
   "verb-anointest-to-anoint": 1,
+  "without-outside-psa-31-11-25": 1,
   "verb-imputeth-to-imputes": 2,
   "verb-forgavest-to-forgave": 2,
   "verb-encampeth-to-encamps": 2,
@@ -22290,13 +24445,16 @@
   "verb-satisfiest-to-satisfy": 1,
   "verb-relieveth-to-relieves": 1,
   "save-except-rev-2-17-48": 1,
+  "without-outside-rev-11-2-6": 1,
   "verb-ascendeth-to-ascends": 2,
   "male-child-rev-12-5-6": 1,
   "male-child-rev-12-13-21": 1,
   "verb-exerciseth-to-exercises": 1,
   "save-except-rev-13-17-9": 1,
   "yea-g3483-rev-14-13-23": 1,
+  "without-outside-rev-14-20-6": 1,
   "wherefore-why-rev-17-7-7": 1,
+  "without-outside-rev-22-15-2": 1,
   "verb-condemnest-to-condemn": 1,
   "verb-despisest-to-despise": 1,
   "verb-treasurest-to-treasure": 1,
@@ -22351,6 +24509,7 @@
   "split-lightminded": 1,
   "verb-promiseth-to-promises": 1,
   "verb-displeaseth-to-displeases": 1,
+  "without-outside-sir-21-23-20": 1,
   "verb-glueth-to-glues": 1,
   "verb-pricketh-to-pricks": 2,
   "verb-frayeth-to-frays": 1,
@@ -22392,6 +24551,7 @@
   "verb-annointedst-to-anointed": 1,
   "verb-savedst-to-saved": 1,
   "wherefore-why-sir-51-24-1": 1,
+  "without-outside-sng-8-1-20": 1,
   "spelling-inclose-to-enclose": 1,
   "save-except-sus-1-16-7": 1,
   "spelling-mastick-to-mastic": 1,
