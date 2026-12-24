@@ -70,9 +70,8 @@ these keep the KJV's word (8 places, and 5 in the Apocrypha):
 In the Apocrypha: 1 Esdras 9:48, 2 Maccabees 8:14 and 15:9, Sirach 13:3 ("he threateneth withal:",
 kept by a single-verse exception, since it ends a phrase but means *besides*) and 17:7.
 
-**Without.** Where it means the opposite of "within" it becomes "outside" (120 places). Two places keep the
-KJV's word though neither *lacking* nor *outside* quite fits: "things without our measure" (2 Corinthians 10:13, 15)
-means *beyond* our measure.
+**Without.** It stays where it means *lacking* or *apart from*. Where it means the opposite of "within" it becomes
+"outside" (120 places), and in "things without our measure" (2 Corinthians 10:13, 15) it becomes "beyond".
 
 **Says he.** "Saith" becomes "says", never "said", even in the middle of a story: "Then says he unto me"
 (Revelation 22:9). "Saith" is a present tense, and the KJV mostly uses it where the Greek tells the story

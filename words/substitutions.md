@@ -1,8 +1,8 @@
 # Every word the modernized KJV changes
 
-The Topaz Bible's “Modern overlay” option changes **42,772** of the KJV's **931,489** words (about 4.6%). It uses 1,287 word rules and 503 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
+The Topaz Bible's “Modern overlay” option changes **42,774** of the KJV's **931,489** words (about 4.6%). It uses 1,287 word rules and 505 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
 
-Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.588.18.
+Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.588.19.
 
 ## At a glance
 
@@ -15,7 +15,7 @@ Counts are how many times each change happens in the KJV, Apocrypha included. Ge
 | Old past tenses (spake → spoke, bare → bore) | 82 | 1,305 |
 | Old spellings (shew → show) | 134 | 2,087 |
 | Here, there and where (hither → here, from thence → from there) | 7 | 474 |
-| Single-verse exceptions | 503 | 488 changed, the rest kept as written |
+| Single-verse exceptions | 505 | 490 changed, the rest kept as written |
 
 ## Pronouns (thou, thee, ye, thy, thine, mine)
 
@@ -1832,6 +1832,8 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | 2 Corinthians 3:3 | tables | tablets |
 | 2 Corinthians 3:3 | tables | tablets |
 | 2 Corinthians 7:5 | without | outside |
+| 2 Corinthians 10:13 | without | beyond |
+| 2 Corinthians 10:15 | without | beyond |
 | 2 Corinthians 11:11 | wherefore | why |
 | 2 Corinthians 11:24 | save | less |
 | 2 Corinthians 11:28 | without | outside |

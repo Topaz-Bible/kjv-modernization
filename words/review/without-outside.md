@@ -1,10 +1,10 @@
 # “Without” that means “outside”
 
-Applied 2026-12-24 (EJ). The KJV has 516 “without”s, Apocrypha included. 396 of them mean *lacking* (“without form, and void”) or *apart from* (“without the law”) and stay. These 120 are the opposite of “within”: “For without are dogs” (Revelation 22:15), “suffered without the gate” (Hebrews 13:12). That sense has left everyday English, and a reader today takes “without the camp” to mean there was no camp. They become “outside”.
+Applied 2026-12-24 (EJ). The KJV has 516 “without”s, Apocrypha included. 394 of them mean *lacking* (“without form, and void”) or *apart from* (“without the law”) and stay. These 120 are the opposite of “within”: “For without are dogs” (Revelation 22:15), “suffered without the gate” (Hebrews 13:12). That sense has left everyday English, and a reader today takes “without the camp” to mean there was no camp. They become “outside”.
 
 How they were found: the Hebrew or Greek under each one. חוּץ and חִיצוֹן in Hebrew, ἔξω, ἔξωθεν and ἐκτός in Greek mean *outside* and nothing else, and none of them ever stands under a “without” that means *lacking*. The other 410 were read one by one, and 14 more mean *outside*: five in the Old and New Testaments and nine in the Apocrypha, which has no links.
 
-Left alone on purpose: “things without our measure” (2 Corinthians 10:13, 15). The Greek ἄμετρα is “unmeasured”, and the KJV means *beyond* our measure, a third sense. See [unchanged.md](../../unchanged.md).
+A third sense: “things without our measure” (2 Corinthians 10:13, 15). The Greek ἄμετρα is “unmeasured”, and the KJV means *beyond* our measure, so these two become “beyond”.
 
 A capital stays a capital: “Without the vail” → “Outside the veil” (Leviticus 24:3). `without-outside.csv` has the same list by word position.
 

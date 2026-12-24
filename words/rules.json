@@ -2,7 +2,7 @@
  "name": "Topaz Bible — KJV Modernized Word Forms",
  "licence": "CC0-1.0",
  "source_profile": "eng.bible.kjv.modernized",
- "package_version": "1.4-primary.20261110.588.18",
+ "package_version": "1.4-primary.20261110.588.19",
  "mode": "display_only",
  "matching": {
   "token_field": "t",
@@ -34,9 +34,9 @@
  },
  "stats": {
   "tokens_in_kjv": 931489,
-  "tokens_changed": 42772,
+  "tokens_changed": 42774,
   "rules": 1287,
-  "location_overrides": 503
+  "location_overrides": 505
  },
  "rules": [
   {
@@ -22795,6 +22795,40 @@
    "replace": {
     "text": "outside"
    }
+  },
+  {
+   "id": "without-beyond-2co-10-13-8",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2CO",
+    "chapter": 10,
+    "verse": 13,
+    "token": 8
+   },
+   "replace": {
+    "text": "beyond"
+   }
+  },
+  {
+   "id": "without-beyond-2co-10-15-5",
+   "enabled": true,
+   "category": "word",
+   "match": {
+    "text": "without"
+   },
+   "location": {
+    "book_id": "2CO",
+    "chapter": 10,
+    "verse": 15,
+    "token": 5
+   },
+   "replace": {
+    "text": "beyond"
+   }
   }
  ],
  "occurrences": {
@@ -23203,6 +23237,8 @@
   "verb-ministereth-to-ministers": 2,
   "verb-supplieth-to-supplies": 2,
   "verb-exalteth-to-exalts": 13,
+  "without-beyond-2co-10-13-8": 1,
+  "without-beyond-2co-10-15-5": 1,
   "spelling-subtilty-to-subtlety": 7,
   "verb-preacheth-to-preaches": 3,
   "spelling-throughly-to-thoroughly": 12,
