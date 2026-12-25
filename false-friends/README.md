@@ -6,8 +6,8 @@ Bible's own words are spelled and set. This layer replaces words, and says so.
 A *false friend* is a word you know, meaning something you don't expect. "Suffer the little children" isn't
 about suffering, and "meat" isn't always meat. In 1611 these were the plain words for *allow* and *food*.
 
-With the KJVo on, its second box, **"Also replace words that now mislead"**, shows these words in today's
-English. Tap a replaced word and the popup says which word the King James has there.
+With the KJVo on, its second box, **"Also replace archaic words"**, shows these words in today's
+English, and the Bible is labelled **KJVo+**, on the page and on every copied verse. Tap a replaced word and the popup says which word the King James has there.
 
 ## How this differs from the KJVo
 

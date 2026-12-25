@@ -49,7 +49,7 @@ Choosing among them is translating, so the KJVo leaves it.
 
 Readers who want those words replaced too can turn on a second, separate
 layer, [false friends](false-friends/): *suffer* → *allow*, *meat* → *food*,
-*save* → *except*. It is off to begin with, and every place it changes is listed.
+*save* → *except*. The Topaz Bible calls the result the **KJVo+**. It is off to begin with, and every place it changes is listed.
 
 This continues work the KJV's own editors began. The editions of 1762 and 1769
 standardized its spelling and punctuation; that 1769 text is what people call
