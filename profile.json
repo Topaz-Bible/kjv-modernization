@@ -45,6 +45,15 @@
       "default_on": false
     },
     {
+      "id": "false-friends",
+      "title": "False friends: words that now mislead, replaced",
+      "folder": "false-friends",
+      "data": "false-friends/replacements.csv",
+      "list": "false-friends/every-place.md",
+      "status": "optional, on top of the KJVo; replaces words, not forms",
+      "default_on": false
+    },
+    {
       "id": "headings",
       "title": "Headings",
       "folder": "headings",

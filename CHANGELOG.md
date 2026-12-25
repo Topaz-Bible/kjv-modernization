@@ -2,8 +2,9 @@
 
 ## Unreleased
 
+- **False friends, a new optional layer** ([false-friends/](false-friends/)): 711 places where a KJV word whose meaning has changed gives way to today's word, chosen place by place (*suffer* → *allow*, *permit*, *endure*; *meat* → *food*, *table*, *grain*). Eleven words. Off unless the reader turns it on; the KJVo itself still changes form only. KJV package 588.20.
+- **“Save” → “except” leaves the KJVo** for that layer (67 places). “But” or “only” fits some of them as well, so it isn't a word nobody would argue with. The README's three-part test now says so.
 - **“Wherefore” → “why”** where it asks why: 154 places (151 verses), chosen from the Hebrew or Greek underneath. Where it means “therefore” it stays.
-- **“Save” → “except”** where it means except: 66 places (“none is good, save one” → “except one”), plus “forty stripes save one” → “forty stripes less one” in 2 Corinthians 11:24. Chosen from the Hebrew or Greek underneath; where “save” means rescue it stays.
 - **“Without” → “outside”** where it is the opposite of “within”: 120 places (“For outside are dogs”). Chosen from the Hebrew or Greek underneath; where it means lacking it stays. The README now states the three-part test such a change has to pass.
 - **“Without” → “beyond”** in “things without our measure” (2 Corinthians 10:13, 15), a third sense of the word.
 - **“Man child” → “male child”** (and “men children” → “male children”): 12 places, plus “maid child” → “female child” in Leviticus 12:5. Exodus 34:23 keeps “men children” (unchanged.md).

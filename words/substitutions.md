@@ -1,8 +1,8 @@
 # Every word the modernized KJV changes
 
-The Topaz Bible's “Modern overlay” option changes **42,774** of the KJV's **931,489** words (about 4.6%). It uses 1,287 word rules and 505 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
+The Topaz Bible's “Modern overlay” option changes **42,707** of the KJV's **931,489** words (about 4.6%). It uses 1,287 word rules and 438 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
 
-Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.588.19.
+Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.588.20.
 
 ## At a glance
 
@@ -15,7 +15,7 @@ Counts are how many times each change happens in the KJV, Apocrypha included. Ge
 | Old past tenses (spake → spoke, bare → bore) | 82 | 1,305 |
 | Old spellings (shew → show) | 134 | 2,087 |
 | Here, there and where (hither → here, from thence → from there) | 7 | 474 |
-| Single-verse exceptions | 505 | 490 changed, the rest kept as written |
+| Single-verse exceptions | 438 | 423 changed, the rest kept as written |
 
 ## Pronouns (thou, thee, ye, thy, thine, mine)
 
@@ -1355,13 +1355,12 @@ The old “-eth” ending, the forerunner of today’s “-s”: “he believeth
 
 ## Single-verse exceptions
 
-A few words are decided verse by verse. In the New Testament, “yea” becomes “yes” only where the Greek underneath is ναί (“yes”), and “nay” becomes “no” only where it is οὐ or οὐχί (“no”). Everywhere else these words mean “indeed”, “even” or “rather” (as in 1 Corinthians 2:10, “yea, the deep things of God”) and stay. In the Old Testament both stay throughout, because Hebrew has no word for “yes”. “Wherefore” becomes “why” where it asks why (154 places, found from the Hebrew or Greek underneath: לָמָּה, מַדּוּעַ, τί); where it means “therefore” it stays. “Man child” and “men children” become “male child” and “male children” (12 places), and Leviticus 12:5’s “maid child” “female child”; Exodus 34:23 keeps “men children”, which there means grown men (see unchanged.md). “Save” and “saving” become “except” where they mean “except” (66 places, found from the Hebrew or Greek underneath: εἰ μή, πλήν, זוּלָה, בִּלְעֲדֵי, רַק and others), and “forty stripes save one” in 2 Corinthians 11:24 becomes “forty stripes less one”; where “save” means rescue it stays. “Without” becomes “outside” where it is the opposite of “within” (120 places, found from the Hebrew or Greek underneath: חוּץ, ἔξω and others); where it means lacking it stays. “Bare” stays “bare” where it means “naked”, and “thine” becomes “yours” in a few places where it stands alone.
+A few words are decided verse by verse. In the New Testament, “yea” becomes “yes” only where the Greek underneath is ναί (“yes”), and “nay” becomes “no” only where it is οὐ or οὐχί (“no”). Everywhere else these words mean “indeed”, “even” or “rather” (as in 1 Corinthians 2:10, “yea, the deep things of God”) and stay. In the Old Testament both stay throughout, because Hebrew has no word for “yes”. “Wherefore” becomes “why” where it asks why (154 places, found from the Hebrew or Greek underneath: לָמָּה, מַדּוּעַ, τί); where it means “therefore” it stays. “Man child” and “men children” become “male child” and “male children” (12 places), and Leviticus 12:5’s “maid child” “female child”; Exodus 34:23 keeps “men children”, which there means grown men (see unchanged.md). “Without” becomes “outside” where it is the opposite of “within” (120 places, found from the Hebrew or Greek underneath: חוּץ, ἔξω and others); where it means lacking it stays. “Bare” stays “bare” where it means “naked”, and “thine” becomes “yours” in a few places where it stands alone.
 
 | Verse | KJV | Shown as |
 |---|---|---|
 | Genesis 6:14 | without | outside |
 | Genesis 9:22 | without | outside |
-| Genesis 14:24 | save | except |
 | Genesis 17:10 | man | male |
 | Genesis 17:12 | man | male |
 | Genesis 17:14 | man | male |
@@ -1377,7 +1376,6 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Genesis 31:32 | thine | yours |
 | Genesis 32:29 | wherefore | why |
 | Genesis 39:6 | ought | aught |
-| Genesis 39:6 | save | except |
 | Genesis 40:7 | wherefore | why |
 | Genesis 43:6 | wherefore | why |
 | Genesis 44:4 | wherefore | why |
@@ -1394,14 +1392,12 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Exodus 5:15 | wherefore | why |
 | Exodus 5:19 | ought | aught |
 | Exodus 5:22 | wherefore | why |
-| Exodus 12:16 | save | except |
 | Exodus 12:46 | ought | aught |
 | Exodus 14:11 | wherefore | why |
 | Exodus 14:15 | wherefore | why |
 | Exodus 17:2 | wherefore | why |
 | Exodus 17:3 | wherefore | why |
 | Exodus 22:14 | ought | aught |
-| Exodus 22:20 | save | except |
 | Exodus 24:12 | tables | tablets |
 | Exodus 25:11 | without | outside |
 | Exodus 26:35 | without | outside |
@@ -1456,7 +1452,6 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Numbers 11:11 | wherefore | why |
 | Numbers 12:8 | wherefore | why |
 | Numbers 14:3 | wherefore | why |
-| Numbers 14:30 | save | except |
 | Numbers 14:41 | wherefore | why |
 | Numbers 15:24 | ought | aught |
 | Numbers 15:30 | ought | aught |
@@ -1469,16 +1464,13 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Numbers 21:5 | wherefore | why |
 | Numbers 22:32 | wherefore | why |
 | Numbers 22:37 | wherefore | why |
-| Numbers 26:65 | save | except |
 | Numbers 30:6 | ought | aught |
 | Numbers 31:13 | without | outside |
 | Numbers 31:19 | without | outside |
 | Numbers 32:7 | wherefore | why |
-| Numbers 32:12 | save | except |
 | Numbers 35:5 | without | outside |
 | Numbers 35:26 | without | outside |
 | Numbers 35:27 | without | outside |
-| Deuteronomy 1:36 | save | except |
 | Deuteronomy 4:2 | ought | aught |
 | Deuteronomy 4:13 | tables | tablets |
 | Deuteronomy 5:22 | tables | tablets |
@@ -1498,7 +1490,6 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Deuteronomy 10:5 | tables | tablets |
 | Deuteronomy 15:2 | ought | aught |
 | Deuteronomy 15:3 | thine | yours |
-| Deuteronomy 15:4 | save | except |
 | Deuteronomy 23:12 | without | outside |
 | Deuteronomy 25:5 | without | outside |
 | Deuteronomy 26:14 | ought | aught |
@@ -1510,11 +1501,7 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Joshua 7:7 | wherefore | why |
 | Joshua 7:10 | wherefore | why |
 | Joshua 9:22 | wherefore | why |
-| Joshua 11:13 | save | except |
-| Joshua 11:19 | save | except |
-| Joshua 14:4 | save | except |
 | Joshua 21:45 | ought | aught |
-| Judges 7:14 | save | except |
 | Judges 12:1 | wherefore | why |
 | Judges 12:3 | wherefore | why |
 | Ruth 1:17 | ought | aught |
@@ -1529,7 +1516,6 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | 1 Samuel 19:5 | wherefore | why |
 | 1 Samuel 20:27 | wherefore | why |
 | 1 Samuel 20:32 | wherefore | why |
-| 1 Samuel 21:9 | save | except |
 | 1 Samuel 21:14 | wherefore | why |
 | 1 Samuel 24:9 | wherefore | why |
 | 1 Samuel 25:7 | ought | aught |
@@ -1537,14 +1523,11 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | 1 Samuel 26:18 | wherefore | why |
 | 1 Samuel 28:9 | wherefore | why |
 | 1 Samuel 28:16 | wherefore | why |
-| 1 Samuel 30:17 | save | except |
 | 1 Samuel 30:22 | ought | aught |
-| 1 Samuel 30:22 | save | except |
 | 2 Samuel 2:22 | wherefore | why |
 | 2 Samuel 3:7 | wherefore | why |
 | 2 Samuel 3:35 | ought | aught |
 | 2 Samuel 11:20 | wherefore | why |
-| 2 Samuel 12:3 | save | except |
 | 2 Samuel 12:9 | wherefore | why |
 | 2 Samuel 12:23 | wherefore | why |
 | 2 Samuel 14:10 | ought | aught |
@@ -1559,46 +1542,30 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | 2 Samuel 19:25 | wherefore | why |
 | 2 Samuel 19:35 | wherefore | why |
 | 2 Samuel 19:42 | wherefore | why |
-| 2 Samuel 22:32 | save | except |
-| 2 Samuel 22:32 | save | except |
 | 2 Samuel 24:21 | wherefore | why |
 | 1 Kings 1:41 | wherefore | why |
-| 1 Kings 3:18 | save | except |
 | 1 Kings 6:6 | without | outside |
 | 1 Kings 6:29 | without | outside |
 | 1 Kings 6:30 | without | outside |
 | 1 Kings 7:9 | without | outside |
 | 1 Kings 8:8 | without | outside |
-| 1 Kings 8:9 | save | except |
 | 1 Kings 8:9 | tables | tablets |
-| 1 Kings 15:5 | save | except |
-| 1 Kings 22:31 | save | except |
-| 2 Kings 4:2 | save | except |
 | 2 Kings 4:23 | wherefore | why |
 | 2 Kings 5:8 | wherefore | why |
 | 2 Kings 9:11 | wherefore | why |
 | 2 Kings 10:24 | without | outside |
 | 2 Kings 11:15 | without | outside |
-| 2 Kings 15:4 | save | except |
 | 2 Kings 16:18 | without | outside |
 | 2 Kings 23:4 | without | outside |
 | 2 Kings 23:6 | without | outside |
-| 2 Kings 24:14 | save | except |
 | 1 Chronicles 21:24 | thine | yours |
-| 2 Chronicles 2:6 | save | except |
 | 2 Chronicles 5:9 | without | outside |
-| 2 Chronicles 5:10 | save | except |
 | 2 Chronicles 5:10 | tables | tablets |
-| 2 Chronicles 18:30 | save | except |
-| 2 Chronicles 21:17 | save | except |
-| 2 Chronicles 23:6 | save | except |
 | 2 Chronicles 24:8 | without | outside |
 | 2 Chronicles 32:3 | without | outside |
 | 2 Chronicles 32:5 | without | outside |
 | 2 Chronicles 33:14 | without | outside |
 | Ezra 10:13 | without | outside |
-| Nehemiah 2:12 | save | except |
-| Nehemiah 4:23 | saving | except |
 | Nehemiah 13:20 | without | outside |
 | Job 3:3 | man | male |
 | Job 3:20 | wherefore | why |
@@ -1609,8 +1576,6 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Job 18:3 | wherefore | why |
 | Job 21:7 | wherefore | why |
 | Psalm 10:13 | wherefore | why |
-| Psalm 18:31 | save | except |
-| Psalm 18:31 | save | except |
 | Psalm 31:11 | without | outside |
 | Psalm 44:24 | wherefore | why |
 | Psalm 49:5 | wherefore | why |
@@ -1626,7 +1591,6 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Proverbs 22:13 | without | outside |
 | Proverbs 24:27 | without | outside |
 | Ecclesiastes 5:6 | wherefore | why |
-| Ecclesiastes 5:11 | saving | except |
 | Song of Solomon 8:1 | without | outside |
 | Isaiah 5:4 | wherefore | why |
 | Isaiah 30:8 | table | tablet |
@@ -1684,13 +1648,10 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Ezekiel 43:21 | without | outside |
 | Ezekiel 46:2 | without | outside |
 | Ezekiel 47:2 | without | outside |
-| Daniel 6:7 | save | except |
-| Daniel 6:12 | save | except |
 | Daniel 10:20 | wherefore | why |
 | Hosea 7:1 | without | outside |
 | Joel 1:7 | bare | bare (unchanged) |
 | Joel 2:17 | wherefore | why |
-| Amos 9:8 | saving | except |
 | Habakkuk 1:13 | wherefore | why |
 | Habakkuk 2:2 | tables | tablets |
 | Malachi 2:14 | wherefore | why |
@@ -1708,7 +1669,6 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Tobit 3:9 | wherefore | why |
 | Tobit 4:2 | wherefore | why |
 | Judith 8:5 | ware | wore |
-| Judith 8:6 | save | except |
 | Judith 10:18 | without | outside |
 | Judith 11:3 | wherefore | why |
 | Judith 13:1 | without | outside |
@@ -1720,7 +1680,6 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Sirach 39:21 | wherefore | why |
 | Sirach 51:24 | wherefore | why |
 | Baruch 2:23 | without | outside |
-| Susanna 1:16 | save | except |
 | Bel and the Dragon 1:7 | without | outside |
 | 1 Maccabees 2:7 | wherefore | why |
 | 1 Maccabees 8:22 | tables | tablets |
@@ -1732,7 +1691,6 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | 2 Maccabees 1:16 | without | outside |
 | 2 Maccabees 12:40 | wherefore | why |
 | Matthew 5:23 | ought | aught |
-| Matthew 5:32 | saving | except |
 | Matthew 5:37 | yea | yes |
 | Matthew 5:37 | yea | yes |
 | Matthew 5:37 | nay | no |
@@ -1740,15 +1698,11 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Matthew 9:4 | wherefore | why |
 | Matthew 9:28 | yea | yes |
 | Matthew 11:9 | yea | yes |
-| Matthew 11:27 | save | except |
 | Matthew 12:46 | without | outside |
 | Matthew 12:47 | without | outside |
 | Matthew 13:29 | nay | no |
 | Matthew 13:51 | yea | yes |
-| Matthew 13:57 | save | except |
 | Matthew 14:31 | wherefore | why |
-| Matthew 17:8 | save | except |
-| Matthew 19:11 | save | except |
 | Matthew 21:3 | ought | aught |
 | Matthew 21:16 | yea | yes |
 | Matthew 26:50 | wherefore | why |
@@ -1757,24 +1711,17 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Mark 3:31 | without | outside |
 | Mark 3:32 | without | outside |
 | Mark 4:11 | without | outside |
-| Mark 5:37 | save | except |
-| Mark 6:5 | save | except |
-| Mark 6:8 | save | except |
 | Mark 7:12 | ought | aught |
 | Mark 7:15 | without | outside |
 | Mark 7:18 | without | outside |
 | Mark 8:23 | ought | aught |
-| Mark 9:8 | save | except |
 | Mark 11:4 | without | outside |
 | Mark 11:25 | ought | aught |
 | Luke 1:10 | without | outside |
 | Luke 1:63 | table | tablet |
-| Luke 4:26 | save | except |
-| Luke 4:27 | saving | except |
 | Luke 7:26 | yea | yes |
 | Luke 8:20 | without | outside |
 | Luke 8:27 | ware | wore |
-| Luke 8:51 | save | except |
 | Luke 11:40 | without | outside |
 | Luke 12:5 | yea | yes |
 | Luke 12:51 | nay | no |
@@ -1782,15 +1729,10 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Luke 13:5 | nay | no |
 | Luke 13:25 | without | outside |
 | Luke 16:30 | nay | no |
-| Luke 17:18 | save | except |
-| Luke 18:19 | save | except |
 | Luke 19:23 | wherefore | why |
-| John 6:22 | save | except |
-| John 6:46 | save | except |
 | John 7:12 | nay | no |
 | John 9:27 | wherefore | why |
 | John 11:27 | yea | yes |
-| John 13:10 | save | except |
 | John 17:10 | thine | yours |
 | John 17:10 | thine | yours |
 | John 18:16 | without | outside |
@@ -1804,8 +1746,6 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Acts 14:6 | ware | aware |
 | Acts 16:37 | nay | no |
 | Acts 19:32 | wherefore | why |
-| Acts 20:23 | save | except |
-| Acts 21:25 | save | except |
 | Acts 22:24 | wherefore | why |
 | Acts 22:27 | yea | yes |
 | Acts 22:30 | wherefore | why |
@@ -1813,8 +1753,6 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Acts 24:19 | ought | aught |
 | Romans 3:27 | nay | no |
 | Romans 9:32 | wherefore | why |
-| 1 Corinthians 2:2 | save | except |
-| 1 Corinthians 2:11 | save | except |
 | 1 Corinthians 5:12 | without | outside |
 | 1 Corinthians 5:13 | without | outside |
 | 1 Corinthians 6:18 | without | outside |
@@ -1835,11 +1773,8 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | 2 Corinthians 10:13 | without | beyond |
 | 2 Corinthians 10:15 | without | beyond |
 | 2 Corinthians 11:11 | wherefore | why |
-| 2 Corinthians 11:24 | save | less |
 | 2 Corinthians 11:28 | without | outside |
-| Galatians 1:19 | save | except |
 | Galatians 3:19 | wherefore | why |
-| Galatians 6:14 | save | except |
 | Colossians 4:5 | without | outside |
 | 1 Thessalonians 4:12 | without | outside |
 | 1 Timothy 3:7 | without | outside |
@@ -1855,11 +1790,9 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | James 5:12 | nay | no |
 | James 5:12 | nay | no |
 | 1 John 3:12 | wherefore | why |
-| Revelation 2:17 | saving | except |
 | Revelation 11:2 | without | outside |
 | Revelation 12:5 | man | male |
 | Revelation 12:13 | man | male |
-| Revelation 13:17 | save | except |
 | Revelation 14:13 | yea | yes |
 | Revelation 14:20 | without | outside |
 | Revelation 17:7 | wherefore | why |
@@ -1867,7 +1800,7 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 
 ## What is not changed
 
-- **Meaning words.** Obsolete or shifted words (“let” meaning hinder, “prevent” meaning go before, “conversation” meaning conduct) are left alone. Changing them would be translation, not modernizing.
+- **Meaning words.** Obsolete or shifted words (“let” meaning hinder, “prevent” meaning go before, “conversation” meaning conduct) are left alone. Changing them would be translation, not modernizing. A separate, optional layer replaces them: [false friends](../false-friends/README.md).
 - **Word order and grammar** beyond the verb endings.
 - **Names, italics (words the translators supplied), punctuation and verse divisions.**
 - **The underlying text.** Every change happens on screen as the page is drawn.

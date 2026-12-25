@@ -32,20 +32,24 @@ which word it is, with one narrow exception below.
 
 **The exception: a sense that has left the language.** A few words are still
 in use but no longer carry the sense the KJV gives them: "without" for
-*outside*, "save" for *except*, "wherefore" for *why*. One is replaced only
-when it passes all three parts of this test:
+*outside*, "wherefore" for *why*. One is replaced only when it passes all
+three parts of this test:
 
 1. **The old sense is gone** from everyday English, so a reader stumbles or
    misreads.
-2. **One modern word fits every time**, with the rest of the sentence
-   untouched.
+2. **One modern word fits every time**, one that nobody would argue with,
+   and the rest of the sentence stays untouched.
 3. **The Hebrew or Greek decides which places change**, not our judgment of
    the English. (Words with no link to the original yet, and the Apocrypha,
    are read by hand.)
 
 *Conversation*, meaning "way of life", fails the second part: it would need
 "conduct" in one verse, "citizenship" in another and "way" in a third.
-Choosing among them is translating, so it stays.
+Choosing among them is translating, so the KJVo leaves it.
+
+Readers who want those words replaced too can turn on a second, separate
+layer, [false friends](false-friends/): *suffer* → *allow*, *meat* → *food*,
+*save* → *except*. It is off to begin with, and every place it changes is listed.
 
 This continues work the KJV's own editors began. The editions of 1762 and 1769
 standardized its spelling and punctuation; that 1769 text is what people call
@@ -55,11 +59,12 @@ standardized its spelling and punctuation; that 1769 text is what people call
 
 | Layer | What it does | Size | Status |
 |---|---|---|---|
-| [Word forms](words/) | *thou* → *you*, *believeth* → *believes*, *spake* → *spoke*, *shew* → *show*, *divers* → *diverse*, *stumblingblock* → *stumbling block*, *can not* → *cannot* | 1,287 rules, 505 single-verse exceptions, 1,152 joined pairs; 42,774 words changed | **In the KJVo** |
+| [Word forms](words/) | *thou* → *you*, *believeth* → *believes*, *spake* → *spoke*, *shew* → *show*, *divers* → *diverse*, *stumblingblock* → *stumbling block*, *can not* → *cannot* | 1,287 rules, 438 single-verse exceptions, 1,152 joined pairs; 42,707 words changed | **In the KJVo** |
 | [Punctuation](punctuation/) | The KJV's marks given today's weights: colons and semicolons, run-on sentences, mid-sentence capitals, dashes | 17,047 edits; 4,955 verse starts; 1,111 sentence starts | **In the KJVo** |
 | [Quotation marks](quotes/) | " " and ' ' around speech, sayings and words used as words, carried over from the BSB and read against the NIV and ESV | 7,605 quotes | **In the KJVo**, still being reviewed |
 | [Names](names/) | Old Testament names in the New Testament take their Old Testament spelling (*Elias* → *Elijah*, *Esaias* → *Isaiah*); given names take capitals ("called the Valley of Achor") | 1,059 names; 69 capitals | **In the KJVo** |
 | [Paragraphs and poetry](breaks/) | The *Cambridge Paragraph Bible*'s (1873) paragraphs, poetry lines and stanzas | whole Bible | **In the Topaz KJV and KJVo** |
+| [False friends](false-friends/) | Words that now mislead give way to today's: *suffer* → *allow*, *corn* → *grain* | 711 words | **Optional, off to begin with** |
 | [Headings](headings/) | Section headings written for the KJV | | Planned |
 
 Each layer's folder explains how it was made and which calls were hard, and
@@ -84,6 +89,7 @@ Its paragraphs and poetry come from the *Cambridge Paragraph Bible*
   - `compose_profile.py` writes word rules, names, capitals and quotes into
     the app's overlay profile.
   - `build_lists.py` writes `words/`.
+  - `build_false_friends.py` checks and writes `false-friends/`.
   - `export_punctuation.py` copies the punctuation layer here.
 - [CHANGELOG.md](CHANGELOG.md) records every change, newest first, with the
   Topaz KJV package it was built against.

@@ -1,6 +1,6 @@
 # “Save” that means “except”
 
-Applied 2026-12-20 (EJ). The KJV has 263 “save”s and “saving”s, Apocrypha included. Most mean *rescue* and stay. These 67 mean *except*: dictionaries still list that sense but mark it formal or literary, and a reader today takes “For who is God, save the Lord?” as a call to rescue him. They become “except”. 2 Corinthians 11:24, “forty stripes save one”, becomes “forty stripes less one”, the one place where “except” would read oddly (EJ).
+Part of the KJVo from 2026-12-20 to 2026-12-25; now one of the optional [false friends](README.md).  The KJV has 263 “save”s and “saving”s, Apocrypha included. Most mean *rescue* and stay. These 67 mean *except*: dictionaries still list that sense but mark it formal or literary, and a reader today takes “For who is God, save the Lord?” as a call to rescue him. They become “except”. 2 Corinthians 11:24, “forty stripes save one”, becomes “forty stripes less one”, the one place where “except” would read oddly (EJ).
 
 How they were found: the Hebrew or Greek under each one. The two senses never share a source word: *rescue* is σῴζω, יָשַׁע, חָיָה, מָלַט; *except* is εἰ μή, πλήν, παρεκτός, זוּלָה, בִּלְעֲדֵי, רַק, אֶפֶס and the others below. The 41 “save”s not yet linked to a Hebrew word (and the Apocrypha, which has no links) were read one by one; each was plainly one sense or the other (“save Caleb” against “save alive”, “God save the king”). “Saving” follows the same split: “saving Naaman the Syrian” is *except*, “thy saving health” is *rescue*.
 

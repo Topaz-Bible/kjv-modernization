@@ -76,14 +76,14 @@ function modernize(tokens, place, profile) {
 
   Every other *yea* and *nay* keeps its sense of "indeed", "even" or "rather", and the Old Testament is left alone. Each of these changes is stored as an override, generated from the Greek.
 - **Wherefore.** "Wherefore" becomes "why" where the word underneath asks why: לָמָּה, מַדּוּעַ or עַל־מָה in Hebrew, τί, διὰ τί or ἱνατί in Greek. Where it means "therefore" it stays. 154 overrides ([review/wherefore-why.md](review/wherefore-why.md)).
-- **Save.** "Save" and "saving" become "except" where the word underneath means except (εἰ μή, πλήν, παρεκτός in Greek; זוּלָה, בִּלְעֲדֵי, רַק, אֶפֶס and others in Hebrew), and "less" in 2 Corinthians 11:24: 67 overrides. Unlinked words were read by hand ([review/save-except.md](review/save-except.md)).
+- **Save.** No longer in this layer: "save" meaning "except" moved to the optional [false friends](../false-friends/).
 - **Without.** "Without" becomes "outside" where the word underneath means outside (חוּץ, חִיצוֹן in Hebrew; ἔξω, ἔξωθεν, ἐκτός in Greek): 120 overrides. In 2 Corinthians 10:13 and 10:15 (ἄμετρα, "unmeasured") it becomes "beyond": 2 more. Unlinked words were read by hand ([review/without-outside.md](review/without-outside.md)).
 - **Man child.** "Man" / "men" before "child" / "children" becomes "male" in 12 verses, and "maid" in Leviticus 12:5 "female": 13 overrides. Exodus 34:23 is left out on purpose ([unchanged.md](../unchanged.md)).
 
 ## Scope
 
 - **Changed:** forms of words.
-- **Not changed:** words whose meaning has shifted ("let" = hinder, "prevent" = go before, "conversation" = conduct). Replacing those is translation, which this layer deliberately does not attempt.
+- **Not changed:** words whose meaning has shifted ("let" = hinder, "prevent" = go before, "conversation" = conduct). Replacing those is translation, which this layer deliberately does not attempt; the optional [false friends](../false-friends/) layer does.
 
 ## Do you need Greek or Hebrew to use this?
 

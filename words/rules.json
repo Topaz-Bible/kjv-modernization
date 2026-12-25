@@ -2,7 +2,7 @@
  "name": "Topaz Bible — KJV Modernized Word Forms",
  "licence": "CC0-1.0",
  "source_profile": "eng.bible.kjv.modernized",
- "package_version": "1.4-primary.20261110.588.19",
+ "package_version": "1.4-primary.20261110.588.20",
  "mode": "display_only",
  "matching": {
   "token_field": "t",
@@ -34,9 +34,9 @@
  },
  "stats": {
   "tokens_in_kjv": 931489,
-  "tokens_changed": 42774,
+  "tokens_changed": 42707,
   "rules": 1287,
-  "location_overrides": 505
+  "location_overrides": 438
  },
  "rules": [
   {
@@ -19618,1145 +19618,6 @@
    }
   },
   {
-   "id": "save-except-1co-2-2-11",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "1CO",
-    "chapter": 2,
-    "verse": 2,
-    "token": 11
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-1co-2-11-10",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "1CO",
-    "chapter": 2,
-    "verse": 11,
-    "token": 10
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-1ki-3-18-33",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "1KI",
-    "chapter": 3,
-    "verse": 18,
-    "token": 33
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-1ki-8-9-7",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "1KI",
-    "chapter": 8,
-    "verse": 9,
-    "token": 7
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-1ki-15-5-31",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "1KI",
-    "chapter": 15,
-    "verse": 5,
-    "token": 31
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-1ki-22-31-25",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "1KI",
-    "chapter": 22,
-    "verse": 31,
-    "token": 25
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-1sa-21-9-42",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "1SA",
-    "chapter": 21,
-    "verse": 9,
-    "token": 42
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-1sa-30-17-24",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "1SA",
-    "chapter": 30,
-    "verse": 17,
-    "token": 24
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-1sa-30-22-38",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "1SA",
-    "chapter": 30,
-    "verse": 22,
-    "token": 38
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-2ch-2-6-31",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "2CH",
-    "chapter": 2,
-    "verse": 6,
-    "token": 31
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-2ch-5-10-7",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "2CH",
-    "chapter": 5,
-    "verse": 10,
-    "token": 7
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-2ch-18-30-25",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "2CH",
-    "chapter": 18,
-    "verse": 30,
-    "token": 25
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-2ch-21-17-40",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "2CH",
-    "chapter": 21,
-    "verse": 17,
-    "token": 40
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-2ch-23-6-11",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "2CH",
-    "chapter": 23,
-    "verse": 6,
-    "token": 11
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-less-2co-11-24-10",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "2CO",
-    "chapter": 11,
-    "verse": 24,
-    "token": 10
-   },
-   "replace": {
-    "text": "less"
-   }
-  },
-  {
-   "id": "save-except-2ki-4-2-32",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "2KI",
-    "chapter": 4,
-    "verse": 2,
-    "token": 32
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-2ki-15-4-1",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "2KI",
-    "chapter": 15,
-    "verse": 4,
-    "token": 1
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-2ki-24-14-30",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "2KI",
-    "chapter": 24,
-    "verse": 14,
-    "token": 30
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-2sa-12-3-7",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "2SA",
-    "chapter": 12,
-    "verse": 3,
-    "token": 7
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-2sa-22-32-5",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "2SA",
-    "chapter": 22,
-    "verse": 32,
-    "token": 5
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-2sa-22-32-13",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "2SA",
-    "chapter": 22,
-    "verse": 32,
-    "token": 13
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-act-20-23-1",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "ACT",
-    "chapter": 20,
-    "verse": 23,
-    "token": 1
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-act-21-25-18",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "ACT",
-    "chapter": 21,
-    "verse": 25,
-    "token": 18
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-amo-9-8-25",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "saving"
-   },
-   "location": {
-    "book_id": "AMO",
-    "chapter": 9,
-    "verse": 8,
-    "token": 25
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-dan-6-7-45",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "DAN",
-    "chapter": 6,
-    "verse": 7,
-    "token": 45
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-dan-6-12-36",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "DAN",
-    "chapter": 6,
-    "verse": 12,
-    "token": 36
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-deu-1-36-1",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "DEU",
-    "chapter": 1,
-    "verse": 36,
-    "token": 1
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-deu-15-4-1",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "DEU",
-    "chapter": 15,
-    "verse": 4,
-    "token": 1
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-ecc-5-11-19",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "saving"
-   },
-   "location": {
-    "book_id": "ECC",
-    "chapter": 5,
-    "verse": 11,
-    "token": 19
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-exo-12-16-34",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "EXO",
-    "chapter": 12,
-    "verse": 16,
-    "token": 34
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-exo-22-20-7",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "EXO",
-    "chapter": 22,
-    "verse": 20,
-    "token": 7
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-gal-1-19-9",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "GAL",
-    "chapter": 1,
-    "verse": 19,
-    "token": 9
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-gal-6-14-8",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "GAL",
-    "chapter": 6,
-    "verse": 14,
-    "token": 8
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-gen-14-24-1",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "GEN",
-    "chapter": 14,
-    "verse": 24,
-    "token": 1
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-gen-39-6-18",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "GEN",
-    "chapter": 39,
-    "verse": 6,
-    "token": 18
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-jdg-7-14-11",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "JDG",
-    "chapter": 7,
-    "verse": 14,
-    "token": 11
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-jdt-8-6-10",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "JDT",
-    "chapter": 8,
-    "verse": 6,
-    "token": 10
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-jhn-6-22-24",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "JHN",
-    "chapter": 6,
-    "verse": 22,
-    "token": 24
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-jhn-6-46-9",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "JHN",
-    "chapter": 6,
-    "verse": 46,
-    "token": 9
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-jhn-13-10-11",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "JHN",
-    "chapter": 13,
-    "verse": 10,
-    "token": 11
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-jos-11-13-17",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "JOS",
-    "chapter": 11,
-    "verse": 13,
-    "token": 17
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-jos-11-19-14",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "JOS",
-    "chapter": 11,
-    "verse": 19,
-    "token": 14
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-jos-14-4-23",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "JOS",
-    "chapter": 14,
-    "verse": 4,
-    "token": 23
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-luk-4-26-9",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "LUK",
-    "chapter": 4,
-    "verse": 26,
-    "token": 9
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-luk-4-27-20",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "saving"
-   },
-   "location": {
-    "book_id": "LUK",
-    "chapter": 4,
-    "verse": 27,
-    "token": 20
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-luk-8-51-15",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "LUK",
-    "chapter": 8,
-    "verse": 51,
-    "token": 15
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-luk-17-18-12",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "LUK",
-    "chapter": 17,
-    "verse": 18,
-    "token": 12
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-luk-18-19-14",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "LUK",
-    "chapter": 18,
-    "verse": 19,
-    "token": 14
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-mat-5-32-13",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "saving"
-   },
-   "location": {
-    "book_id": "MAT",
-    "chapter": 5,
-    "verse": 32,
-    "token": 13
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-mat-11-27-25",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "MAT",
-    "chapter": 11,
-    "verse": 27,
-    "token": 25
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-mat-13-57-18",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "MAT",
-    "chapter": 13,
-    "verse": 57,
-    "token": 18
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-mat-17-8-13",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "MAT",
-    "chapter": 17,
-    "verse": 8,
-    "token": 13
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-mat-19-11-12",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "MAT",
-    "chapter": 19,
-    "verse": 11,
-    "token": 12
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-mrk-5-37-9",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "MRK",
-    "chapter": 5,
-    "verse": 37,
-    "token": 9
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-mrk-6-5-9",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "MRK",
-    "chapter": 6,
-    "verse": 5,
-    "token": 9
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-mrk-6-8-12",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "MRK",
-    "chapter": 6,
-    "verse": 8,
-    "token": 12
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-mrk-9-8-15",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "MRK",
-    "chapter": 9,
-    "verse": 8,
-    "token": 15
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-neh-2-12-38",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "NEH",
-    "chapter": 2,
-    "verse": 12,
-    "token": 38
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-neh-4-23-26",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "saving"
-   },
-   "location": {
-    "book_id": "NEH",
-    "chapter": 4,
-    "verse": 23,
-    "token": 26
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-num-14-30-18",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "NUM",
-    "chapter": 14,
-    "verse": 30,
-    "token": 18
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-num-26-65-24",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "NUM",
-    "chapter": 26,
-    "verse": 65,
-    "token": 24
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-num-32-12-1",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "NUM",
-    "chapter": 32,
-    "verse": 12,
-    "token": 1
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-psa-18-31-5",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "PSA",
-    "chapter": 18,
-    "verse": 31,
-    "token": 5
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-psa-18-31-13",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "PSA",
-    "chapter": 18,
-    "verse": 31,
-    "token": 13
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-rev-2-17-48",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "saving"
-   },
-   "location": {
-    "book_id": "REV",
-    "chapter": 2,
-    "verse": 17,
-    "token": 48
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-rev-13-17-9",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "REV",
-    "chapter": 13,
-    "verse": 17,
-    "token": 9
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
-   "id": "save-except-sus-1-16-7",
-   "enabled": true,
-   "category": "word",
-   "match": {
-    "text": "save"
-   },
-   "location": {
-    "book_id": "SUS",
-    "chapter": 1,
-    "verse": 16,
-    "token": 7
-   },
-   "replace": {
-    "text": "except"
-   }
-  },
-  {
    "id": "without-outside-gen-6-14-21",
    "enabled": true,
    "category": "word",
@@ -22896,9 +21757,7 @@
   "verb-triest-to-try": 3,
   "split-stumblingblock": 14,
   "verb-glorieth-to-glories": 4,
-  "save-except-1co-2-2-11": 1,
   "verb-knoweth-to-knows": 131,
-  "save-except-1co-2-11-10": 1,
   "verb-teacheth-to-teaches": 22,
   "verb-receiveth-to-receives": 37,
   "verb-judgeth-to-judges": 18,
@@ -23035,7 +21894,6 @@
   "verb-passest-to-pass": 5,
   "verb-walkest-to-walk": 9,
   "verb-saidst-to-said": 25,
-  "save-except-1ki-3-18-33": 1,
   "verb-springeth-to-springs": 4,
   "verb-sentest-to-sent": 5,
   "without-outside-1ki-6-6-23": 1,
@@ -23044,7 +21902,6 @@
   "without-outside-1ki-6-30-13": 1,
   "without-outside-1ki-7-9-19": 1,
   "without-outside-1ki-8-8-28": 1,
-  "save-except-1ki-8-9-7": 1,
   "tablet-h3871-1ki-8-9-10": 1,
   "verb-keepest-to-keep": 5,
   "verb-promisedst-to-promised": 3,
@@ -23062,7 +21919,6 @@
   "verb-feignest-to-feign": 2,
   "verb-pisseth-to-pisses": 6,
   "verb-dieth-to-dies": 30,
-  "save-except-1ki-15-5-31": 1,
   "verb-belongeth-to-belongs": 23,
   "verb-troubleth-to-troubles": 10,
   "verb-answereth-to-answers": 13,
@@ -23075,7 +21931,6 @@
   "verb-eatest-to-eat": 3,
   "verb-seest-to-see": 47,
   "verb-humbleth-to-humbles": 9,
-  "save-except-1ki-22-31-25": 1,
   "wherefore-why-1ma-2-7-6": 1,
   "verb-maintaineth-to-maintains": 1,
   "verb-delivereth-to-delivers": 16,
@@ -23143,7 +21998,6 @@
   "wherefore-why-1sa-20-32-11": 1,
   "verb-herdmen-to-herdsmen": 8,
   "verb-slewest-to-slew": 1,
-  "save-except-1sa-21-9-42": 1,
   "wherefore-why-1sa-21-14-14": 1,
   "spelling-sheweth-to-shows": 25,
   "split-threshingfloors": 2,
@@ -23169,9 +22023,7 @@
   "spelling-rereward-to-rearward": 6,
   "verb-belongest-to-belong": 1,
   "verb-canst-to-can": 68,
-  "save-except-1sa-30-17-24": 1,
   "override-ought-anything-1sa-30-22-30-to-aught": 1,
-  "save-except-1sa-30-22-38": 1,
   "verb-tarrieth-to-tarries": 3,
   "verb-trieth-to-tries": 6,
   "verb-cherisheth-to-cherishes": 2,
@@ -23185,20 +22037,15 @@
   "verb-continueth-to-continues": 5,
   "verb-quickeneth-to-quickens": 5,
   "split-highminded": 3,
-  "save-except-2ch-2-6-31": 1,
   "spelling-cieled-to-ceiled": 4,
   "spelling-vail-to-veil": 38,
   "without-outside-2ch-5-9-29": 1,
-  "save-except-2ch-5-10-7": 1,
   "tablet-h3871-2ch-5-10-10": 1,
   "verb-shewest-to-show": 8,
   "spelling-caterpillers-to-caterpillars": 4,
   "verb-exceedest-to-exceed": 1,
   "spelling-stablished-to-established": 5,
-  "save-except-2ch-18-30-25": 1,
   "verb-rulest-to-rule": 2,
-  "save-except-2ch-21-17-40": 1,
-  "save-except-2ch-23-6-11": 1,
   "without-outside-2ch-24-8-13": 1,
   "verb-trode-to-trod": 8,
   "verb-digged-to-dug": 38,
@@ -23243,7 +22090,6 @@
   "verb-preacheth-to-preaches": 3,
   "spelling-throughly-to-thoroughly": 12,
   "wherefore-why-2co-11-11-1": 1,
-  "save-less-2co-11-24-10": 1,
   "without-outside-2co-11-28-6": 1,
   "verb-gathereth-to-gathers": 22,
   "verb-hidest-to-hide": 7,
@@ -23325,7 +22171,6 @@
   "verb-spreadeth-to-spreads": 15,
   "verb-biddeth-to-bids": 1,
   "verb-sendest-to-send": 6,
-  "save-except-2ki-4-2-32": 1,
   "wherefore-why-2ki-4-23-4": 1,
   "wherefore-why-2ki-5-8-29": 1,
   "verb-leaneth-to-leans": 2,
@@ -23336,7 +22181,6 @@
   "without-outside-2ki-10-24-16": 1,
   "verb-letteth-to-lets": 4,
   "without-outside-2ki-11-15-23": 1,
-  "save-except-2ki-15-4-1": 1,
   "without-outside-2ki-16-18-18": 1,
   "verb-puttest-to-put": 7,
   "verb-rebellest-to-rebel": 2,
@@ -23344,7 +22188,6 @@
   "verb-wipeth-to-wipes": 2,
   "without-outside-2ki-23-4-55": 1,
   "without-outside-2ki-23-6-13": 1,
-  "save-except-2ki-24-14-30": 1,
   "without-outside-2ma-1-16-34": 1,
   "verb-deliverest-to-deliver": 5,
   "spelling-inclosing-to-enclosing": 1,
@@ -23380,7 +22223,6 @@
   "verb-livest-to-live": 7,
   "wherefore-why-2sa-11-20-15": 1,
   "verb-devoureth-to-devours": 14,
-  "save-except-2sa-12-3-7": 1,
   "wherefore-why-2sa-12-9-1": 1,
   "wherefore-why-2sa-12-23-6": 1,
   "split-brickkiln": 3,
@@ -23403,8 +22245,6 @@
   "wherefore-why-2sa-19-42-21": 1,
   "verb-favoureth-to-favours": 1,
   "verb-savest-to-save": 4,
-  "save-except-2sa-22-32-5": 1,
-  "save-except-2sa-22-32-13": 1,
   "verb-setteth-to-sets": 25,
   "verb-avengeth-to-avenges": 2,
   "verb-riseth-to-rises": 16,
@@ -23441,10 +22281,8 @@
   "spelling-publickly-to-publicly": 2,
   "verb-worshippeth-to-worships": 7,
   "wherefore-why-act-19-32-20": 1,
-  "save-except-act-20-23-1": 1,
   "verb-owneth-to-owns": 2,
   "verb-teachest-to-teach": 8,
-  "save-except-act-21-25-18": 1,
   "verb-tarriest-to-tarry": 1,
   "wherefore-why-act-22-24-25": 1,
   "yea-g3483-act-22-27-18": 1,
@@ -23468,7 +22306,6 @@
   "verb-burneth-to-burns": 22,
   "split-plumbline": 4,
   "verb-herdman-to-herdsman": 1,
-  "save-except-amo-9-8-25": 1,
   "verb-floweth-to-flows": 14,
   "without-outside-bar-2-23-14": 1,
   "verb-endurest-to-endure": 1,
@@ -23494,9 +22331,7 @@
   "spelling-plaister-to-plaster": 8,
   "verb-appointeth-to-appoints": 1,
   "verb-knewest-to-knew": 10,
-  "save-except-dan-6-7-45": 1,
   "verb-altereth-to-alters": 2,
-  "save-except-dan-6-12-36": 1,
   "verb-regardeth-to-regards": 16,
   "verb-establisheth-to-establishes": 5,
   "verb-servest-to-serve": 2,
@@ -23504,7 +22339,6 @@
   "wherefore-why-dan-10-20-6": 1,
   "verb-holpen-to-helped": 5,
   "verb-waiteth-to-waits": 12,
-  "save-except-deu-1-36-1": 1,
   "override-ought-anything-deu-4-2-16-to-aught": 1,
   "verb-stoodest-to-stood": 3,
   "tablet-h3871-deu-4-13-23": 1,
@@ -23551,7 +22385,6 @@
   "verb-lendeth-to-lends": 5,
   "override-ought-anything-deu-15-2-13-to-aught": 1,
   "override-thine-first-deu-15-3-to-yours": 1,
-  "save-except-deu-15-4-1": 1,
   "verb-wanteth-to-wants": 10,
   "spelling-aul-to-awl": 2,
   "verb-sacrificedst-to-sacrificed": 1,
@@ -23591,7 +22424,6 @@
   "verb-befalleth-to-befalls": 3,
   "verb-foldeth-to-folds": 1,
   "wherefore-why-ecc-5-6-22": 1,
-  "save-except-ecc-5-11-19": 1,
   "verb-begetteth-to-begets": 3,
   "verb-departeth-to-departs": 9,
   "verb-spendeth-to-spends": 3,
@@ -23637,7 +22469,6 @@
   "wherefore-why-exo-5-22-10": 1,
   "spelling-lothe-to-loathe": 5,
   "verb-exaltest-to-exalt": 1,
-  "save-except-exo-12-16-34": 1,
   "override-ought-anything-exo-12-46-13-to-aught": 1,
   "verb-openeth-to-opens": 23,
   "wherefore-why-exo-14-11-23": 1,
@@ -23653,7 +22484,6 @@
   "verb-curseth-to-curses": 13,
   "verb-challengeth-to-challenges": 1,
   "override-ought-anything-exo-22-14-6-to-aught": 1,
-  "save-except-exo-22-20-7": 1,
   "verb-blindeth-to-blinds": 1,
   "tablet-h3871-exo-24-12-22": 1,
   "without-outside-exo-25-11-11": 1,
@@ -23750,7 +22580,6 @@
   "spelling-marishes-to-marshes": 1,
   "verb-runneth-to-runs": 12,
   "without-outside-ezr-10-13-21": 1,
-  "save-except-gal-1-19-9": 1,
   "verb-compellest-to-compel": 1,
   "verb-hangeth-to-hangs": 3,
   "verb-disannulleth-to-disannuls": 1,
@@ -23759,12 +22588,10 @@
   "verb-gendereth-to-genders": 2,
   "verb-travailest-to-travail": 1,
   "verb-deceiveth-to-deceives": 6,
-  "save-except-gal-6-14-8": 1,
   "verb-tillest-to-till": 1,
   "without-outside-gen-6-14-21": 1,
   "spelling-asswaged-to-assuaged": 2,
   "without-outside-gen-9-22-18": 1,
-  "save-except-gen-14-24-1": 1,
   "male-child-gen-17-10-19": 1,
   "male-child-gen-17-12-14": 1,
   "male-child-gen-17-14-4": 1,
@@ -23793,7 +22620,6 @@
   "verb-fleddest-to-fled": 2,
   "spelling-stript-to-stripped": 1,
   "override-ought-anything-gen-39-6-15-to-aught": 1,
-  "save-except-gen-39-6-18": 1,
   "verb-wotteth-to-wots": 1,
   "wherefore-why-gen-40-7-18": 1,
   "split-fatfleshed": 2,
@@ -23939,7 +22765,6 @@
   "verb-abodest-to-abode": 1,
   "spelling-pransings-to-prancings": 2,
   "verb-lappeth-to-laps": 2,
-  "save-except-jdg-7-14-11": 1,
   "verb-cheereth-to-cheers": 2,
   "wherefore-why-jdg-12-1-16": 1,
   "verb-passedst-to-passed": 1,
@@ -23949,7 +22774,6 @@
   "verb-issueth-to-issues": 1,
   "verb-punisheth-to-punishes": 3,
   "override-ware-past-of-wear-jdt-8-5-21-to-wore": 1,
-  "save-except-jdt-8-6-10": 1,
   "split-waitingwoman": 2,
   "verb-breakest-to-break": 2,
   "verb-protecteth-to-protects": 1,
@@ -24018,8 +22842,6 @@
   "verb-steppeth-to-steps": 1,
   "verb-honoureth-to-honours": 14,
   "verb-accuseth-to-accuses": 1,
-  "save-except-jhn-6-22-24": 1,
-  "save-except-jhn-6-46-9": 1,
   "nay-g3756-jhn-7-12-21": 1,
   "verb-convinceth-to-convinces": 1,
   "wherefore-why-jhn-9-27-14": 1,
@@ -24031,7 +22853,6 @@
   "split-fellowdisciples": 1,
   "yea-g3483-jhn-11-27-5": 1,
   "verb-rejecteth-to-rejects": 1,
-  "save-except-jhn-13-10-11": 1,
   "verb-sufficeth-to-suffices": 1,
   "verb-purgeth-to-purges": 1,
   "verb-needest-to-need": 1,
@@ -24135,9 +22956,6 @@
   "wherefore-why-jos-7-7-8": 1,
   "wherefore-why-jos-7-10-10": 1,
   "wherefore-why-jos-9-22-12": 1,
-  "save-except-jos-11-13-17": 1,
-  "save-except-jos-11-19-14": 1,
-  "save-except-jos-14-4-23": 1,
   "override-ought-anything-jos-21-45-4-to-aught": 1,
   "verb-sigheth-to-sighs": 2,
   "verb-prevaileth-to-prevails": 1,
@@ -24187,8 +23005,6 @@
   "override-ought-anything-lev-27-31-9-to-aught": 1,
   "without-outside-luk-1-10-10": 1,
   "tablet-g4093-luk-1-63-7": 1,
-  "save-except-luk-4-26-9": 1,
-  "save-except-luk-4-27-20": 1,
   "verb-agreeth-to-agrees": 2,
   "spelling-hungred-to-hungered": 9,
   "verb-perceivest-to-perceive": 2,
@@ -24196,7 +23012,6 @@
   "verb-forgiveth-to-forgives": 3,
   "without-outside-luk-8-20-16": 1,
   "override-ware-past-of-wear-luk-8-27-24-to-wore": 1,
-  "save-except-luk-8-51-15": 1,
   "verb-foameth-to-foams": 2,
   "verb-spendest-to-spend": 1,
   "verb-knocketh-to-knocks": 4,
@@ -24220,10 +23035,8 @@
   "verb-presseth-to-presses": 3,
   "verb-receivedst-to-received": 1,
   "nay-g3780-luk-16-30-4": 1,
-  "save-except-luk-17-18-12": 1,
   "verb-lighteneth-to-lightens": 3,
   "verb-callest-to-call": 3,
-  "save-except-luk-18-19-14": 1,
   "verb-lackest-to-lack": 2,
   "verb-layedst-to-laid": 1,
   "wherefore-why-luk-19-23-1": 1,
@@ -24236,7 +23049,6 @@
   "spelling-lunatick-to-lunatic": 2,
   "verb-rememberest-to-remember": 2,
   "override-ought-anything-mat-5-23-17-to-aught": 1,
-  "save-except-mat-5-32-13": 1,
   "yea-g3483-mat-5-37-6": 1,
   "yea-g3483-mat-5-37-7": 1,
   "nay-g3756-mat-5-37-8": 1,
@@ -24247,19 +23059,15 @@
   "yea-g3483-mat-9-28-33": 1,
   "verb-loseth-to-loses": 2,
   "yea-g3483-mat-11-9-11": 1,
-  "save-except-mat-11-27-25": 1,
   "without-outside-mat-12-46-15": 1,
   "without-outside-mat-12-47-13": 1,
   "verb-dureth-to-dures": 1,
   "nay-g3756-mat-13-29-4": 1,
   "yea-g3483-mat-13-51-15": 1,
-  "save-except-mat-13-57-18": 1,
   "wherefore-why-mat-14-31-20": 1,
   "spelling-lowring-to-lowering": 1,
   "verb-savourest-to-savour": 2,
-  "save-except-mat-17-8-13": 1,
   "split-fellowservants": 4,
-  "save-except-mat-19-11-12": 1,
   "override-ought-anything-mat-21-3-6-to-aught": 1,
   "split-moneychangers": 2,
   "yea-g3483-mat-21-16-15": 1,
@@ -24278,14 +23086,10 @@
   "without-outside-mrk-3-32-18": 1,
   "without-outside-mrk-4-11-25": 1,
   "verb-troublest-to-trouble": 1,
-  "save-except-mrk-5-37-9": 1,
-  "save-except-mrk-6-5-9": 1,
-  "save-except-mrk-6-8-12": 1,
   "override-ought-anything-mrk-7-12-9-to-aught": 1,
   "without-outside-mrk-7-15-5": 1,
   "without-outside-mrk-7-18-20": 1,
   "override-ought-anything-mrk-8-23-37-to-aught": 1,
-  "save-except-mrk-9-8-15": 1,
   "verb-restoreth-to-restores": 2,
   "verb-pineth-to-pines": 1,
   "without-outside-mrk-11-4-14": 1,
@@ -24296,8 +23100,6 @@
   "split-feedingplace": 1,
   "spelling-pransing-to-prancing": 1,
   "split-wellfavoured": 1,
-  "save-except-neh-2-12-38": 1,
-  "save-except-neh-4-23-26": 1,
   "verb-preservest-to-preserve": 2,
   "verb-foundest-to-found": 1,
   "verb-threwest-to-threw": 1,
@@ -24319,7 +23121,6 @@
   "verb-enviest-to-envy": 1,
   "wherefore-why-num-12-8-25": 1,
   "wherefore-why-num-14-3-2": 1,
-  "save-except-num-14-30-18": 1,
   "wherefore-why-num-14-41-4": 1,
   "verb-preparest-to-prepare": 3,
   "override-ought-anything-num-15-24-6-to-aught": 1,
@@ -24337,12 +23138,10 @@
   "verb-cursest-to-curse": 1,
   "wherefore-why-num-22-32-10": 1,
   "wherefore-why-num-22-37-16": 1,
-  "save-except-num-26-65-24": 1,
   "override-ought-anything-num-30-6-14-to-aught": 1,
   "without-outside-num-31-13-19": 1,
   "without-outside-num-31-19-5": 1,
   "wherefore-why-num-32-7-2": 1,
-  "save-except-num-32-12-1": 1,
   "without-outside-num-35-5-6": 1,
   "verb-inheriteth-to-inherits": 1,
   "without-outside-num-35-26-10": 1,
@@ -24411,8 +23210,6 @@
   "verb-extendeth-to-extends": 1,
   "verb-maintainest-to-maintain": 1,
   "verb-fillest-to-fill": 1,
-  "save-except-psa-18-31-5": 1,
-  "save-except-psa-18-31-13": 1,
   "spelling-handywork-to-handiwork": 1,
   "verb-preventest-to-prevent": 1,
   "verb-inhabitest-to-inhabit": 1,
@@ -24480,13 +23277,11 @@
   "verb-compassest-to-compass": 1,
   "verb-satisfiest-to-satisfy": 1,
   "verb-relieveth-to-relieves": 1,
-  "save-except-rev-2-17-48": 1,
   "without-outside-rev-11-2-6": 1,
   "verb-ascendeth-to-ascends": 2,
   "male-child-rev-12-5-6": 1,
   "male-child-rev-12-13-21": 1,
   "verb-exerciseth-to-exercises": 1,
-  "save-except-rev-13-17-9": 1,
   "yea-g3483-rev-14-13-23": 1,
   "without-outside-rev-14-20-6": 1,
   "wherefore-why-rev-17-7-7": 1,
@@ -24589,7 +23384,6 @@
   "wherefore-why-sir-51-24-1": 1,
   "without-outside-sng-8-1-20": 1,
   "spelling-inclose-to-enclose": 1,
-  "save-except-sus-1-16-7": 1,
   "spelling-mastick-to-mastic": 1,
   "spelling-heretick-to-heretic": 1,
   "spelling-intreating-to-entreating": 1,

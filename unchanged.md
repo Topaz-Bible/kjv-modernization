@@ -9,12 +9,13 @@ it means. When a change would need us to choose a meaning, the KJV's word stays.
 
 The one exception is a word whose old sense has left the language, and it must pass a three-part test: the
 sense is gone, one modern word fits every time, and the Hebrew or Greek decides which places change
-([README](README.md#the-one-rule-form-not-translation)). "Without" (*outside*), "save" (*except*) and "wherefore" (*why*) pass. The words
+([README](README.md#the-one-rule-form-not-translation)). "Without" (*outside*) and "wherefore" (*why*) pass. The words
 below don't.
 
 ## Words
 
-**Words whose meaning has shifted.** Swapping in today's word would mean choosing a translation.
+**Words whose meaning has shifted.** Swapping in today's word would mean choosing a translation, so the KJVo
+keeps them. Readers can turn on a separate layer that does replace them: [false friends](false-friends/).
 
 | KJV word | It meant | Example |
 |---|---|---|
@@ -27,6 +28,8 @@ below don't.
 | meat | food | "to you it shall be for meat" (Genesis 1:29) |
 | corn | grain | "plenty of corn and wine" (Genesis 27:28) |
 | carriage | baggage | "the carriage before them" (Judges 18:21) |
+| virtue | power | "virtue had gone out of him" (Mark 5:30) |
+| save | except | "none is good, save one, that is, God" (Luke 18:19). "But" and "only" fit some places as well |
 
 **Old words that are their own words, not old forms of ours.** There's no one modern word to put in their place.
 
