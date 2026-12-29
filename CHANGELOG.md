@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **45 more words in the optional layer** ([false-friends/](false-friends/)): 953 more places, now 1,664 in all. Words few readers know (*wist* → *knew*, *kine* → *cows*, *raiment* → *clothing*, *peradventure* → *perhaps*) and words that now mislead (*prove* → *test*, *coast* → *border*, *usury* → *interest*, *careful* → *anxious*). Every place was read in its verse; the ones left alone are listed with the reason. KJV package 588.25.
+- **“Divers” → “various”** in the KJVo, no longer “diverse” (34 places). Seven keep “diverse”, where things are unlike each other, and four become “some”, where it means some people.
 - **False friends, a new optional layer** ([false-friends/](false-friends/)): 711 places where a KJV word whose meaning has changed gives way to today's word, chosen place by place (*suffer* → *allow*, *permit*, *endure*; *meat* → *food*, *table*, *grain*). Eleven words. Off unless the reader turns it on; the KJVo itself still changes form only. KJV package 588.20.
 - **“Save” → “except” leaves the KJVo** for that layer (67 places). “But” or “only” fits some of them as well, so it isn't a word nobody would argue with. The README's three-part test now says so.
 - **“Wherefore” → “why”** where it asks why: 154 places (151 verses), chosen from the Hebrew or Greek underneath. Where it means “therefore” it stays.

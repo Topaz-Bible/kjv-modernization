@@ -1,8 +1,8 @@
 # Every word the modernized KJV changes
 
-The Topaz Bible's “Modern overlay” option changes **42,707** of the KJV's **931,489** words (about 4.6%). It uses 1,287 word rules and 438 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
+The Topaz Bible's “Modern overlay” option changes **42,707** of the KJV's **931,489** words (about 4.6%). It uses 1,287 word rules and 449 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
 
-Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.588.20.
+Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.588.25.
 
 ## At a glance
 
@@ -13,9 +13,9 @@ Counts are how many times each change happens in the KJV, Apocrypha included. Ge
 | Third-person “-eth” verbs (believeth → believes) | 687 | 5,759 |
 | Second-person “-est” verbs (thou knowest → you know) | 352 | 1,483 |
 | Old past tenses (spake → spoke, bare → bore) | 82 | 1,305 |
-| Old spellings (shew → show) | 134 | 2,087 |
+| Old spellings (shew → show) | 134 | 2,076 |
 | Here, there and where (hither → here, from thence → from there) | 7 | 474 |
-| Single-verse exceptions | 438 | 423 changed, the rest kept as written |
+| Single-verse exceptions | 449 | 434 changed, the rest kept as written |
 
 ## Pronouns (thou, thee, ye, thy, thine, mine)
 
@@ -154,9 +154,9 @@ Same word, modern spelling.
 | an | a | before one of 95 listed words | 767 |
 | shew | show |  | 305 |
 | shewed | showed |  | 180 |
-| divers | diverse |  | 45 |
 | vail | veil |  | 38 |
 | carcase | carcass |  | 35 |
+| divers | various |  | 34 |
 | brasen | brazen |  | 29 |
 | alway | always |  | 27 |
 | fulness | fullness |  | 27 |
@@ -1490,8 +1490,12 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Deuteronomy 10:5 | tables | tablets |
 | Deuteronomy 15:2 | ought | aught |
 | Deuteronomy 15:3 | thine | yours |
+| Deuteronomy 22:9 | divers | diverse |
+| Deuteronomy 22:11 | divers | diverse |
 | Deuteronomy 23:12 | without | outside |
 | Deuteronomy 25:5 | without | outside |
+| Deuteronomy 25:13 | divers | diverse |
+| Deuteronomy 25:14 | divers | diverse |
 | Deuteronomy 26:14 | ought | aught |
 | Deuteronomy 26:14 | ought | aught |
 | Deuteronomy 29:24 | wherefore | why |
@@ -1561,7 +1565,9 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | 1 Chronicles 21:24 | thine | yours |
 | 2 Chronicles 5:9 | without | outside |
 | 2 Chronicles 5:10 | tables | tablets |
+| 2 Chronicles 21:4 | divers | some |
 | 2 Chronicles 24:8 | without | outside |
+| 2 Chronicles 30:11 | divers | some |
 | 2 Chronicles 32:3 | without | outside |
 | 2 Chronicles 32:5 | without | outside |
 | 2 Chronicles 33:14 | without | outside |
@@ -1588,6 +1594,9 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Proverbs 7:3 | table | tablet |
 | Proverbs 7:12 | without | outside |
 | Proverbs 17:16 | wherefore | why |
+| Proverbs 20:10 | divers | diverse |
+| Proverbs 20:10 | divers | diverse |
+| Proverbs 20:23 | divers | diverse |
 | Proverbs 22:13 | without | outside |
 | Proverbs 24:27 | without | outside |
 | Ecclesiastes 5:6 | wherefore | why |
@@ -1714,6 +1723,7 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Mark 7:12 | ought | aught |
 | Mark 7:15 | without | outside |
 | Mark 7:18 | without | outside |
+| Mark 8:3 | divers | some |
 | Mark 8:23 | ought | aught |
 | Mark 11:4 | without | outside |
 | Mark 11:25 | ought | aught |
@@ -1745,6 +1755,7 @@ A few words are decided verse by verse. In the New Testament, “yea” becomes 
 | Acts 10:21 | wherefore | why |
 | Acts 14:6 | ware | aware |
 | Acts 16:37 | nay | no |
+| Acts 19:9 | divers | some |
 | Acts 19:32 | wherefore | why |
 | Acts 22:24 | wherefore | why |
 | Acts 22:27 | yea | yes |

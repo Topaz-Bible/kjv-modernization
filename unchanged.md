@@ -32,6 +32,7 @@ keeps them. Readers can turn on a separate layer that does replace them: [false 
 | save | except | "none is good, save one, that is, God" (Luke 18:19). "But" and "only" fit some places as well |
 
 **Old words that are their own words, not old forms of ours.** There's no one modern word to put in their place.
+The optional [false friends](false-friends/) layer replaces *wist*, *wot*, *bewray*, *peradventure*, *haply*, *kine* and *wroth*.
 
 | KJV word | What it is | Why not swap it | Example |
 |---|---|---|---|

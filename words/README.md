@@ -10,7 +10,7 @@ The King James text itself is never edited. These rules are a display layer: the
 |---:|---|
 | **42,707** | words changed, out of 931,489 in the KJV (4.6%) |
 | **1,287** | word rules |
-| **438** | single-verse exceptions |
+| **449** | single-verse exceptions |
 
 ## What's here
 
@@ -71,6 +71,7 @@ which the BSB writes apart, then read by hand. Left as they are: words still wri
 - **Wherefore.** It becomes "why" only where it asks why: "wherefore didst thou doubt?" (Matthew 14:31), "shew me wherefore thou contendest with me" (Job 10:2). 154 places, chosen by the Hebrew or Greek underneath (לָמָּה, מַדּוּעַ, τί). Where it means "therefore" it stays. The list and how it was made: [review/wherefore-why.md](review/wherefore-why.md).
 - **Man child.** "A man child" becomes "a male child" and "the men children" "the male children" (12 places: Gen 17:10, 12, 14; Exod 1:17, 18; Lev 12:2; 1 Sam 1:11; Job 3:3; Isa 66:7; Jer 20:15; Rev 12:5, 13), the KJV's own phrase in Joshua 17:2. Today "man-child" means a grown man who acts like a child. Its pair in Leviticus 12:5, "a maid child", becomes "a female child". Exodus 34:23 keeps "men children" ([unchanged.md](../unchanged.md)).
 - **Save.** Meaning "except", it moved to the optional [false friends](../false-friends/) layer on 2026-12-25.
+- **Divers.** It becomes "various": "various temptations" (James 1:2). Until 2026-12-29 it became "diverse", which is the same old word but today says *unlike each other*. It stays "diverse" where that is the meaning: weights, measures, seeds and cloth (7 places). Where it means *some people* it becomes "some" (2 Chronicles 21:4, 30:11; Mark 8:3; Acts 19:9).
 - **Without.** It becomes "outside" where it is the opposite of "within": "For without are dogs" (Revelation 22:15), "suffered without the gate" (Hebrews 13:12). 120 places, chosen by the Hebrew or Greek underneath (חוּץ, ἔξω). In "things without our measure" (2 Corinthians 10:13, 15) it becomes "beyond". Where it means *lacking* it stays. The list: [review/without-outside.md](review/without-outside.md).
 - **Tables.** "Tables" becomes "tablets" where they are written on: the tables of stone, "the table of
   thine heart" (Proverbs 3:3), Zacharias's "writing table" (Luke 1:63), "tables of brass" (1 Maccabees).

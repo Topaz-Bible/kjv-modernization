@@ -1176,7 +1176,7 @@ direction-thence-after-from-to-there,rule,direction,direction,thence,there,after
 direction-whence-after-from-to-where,rule,direction,direction,whence,where,after “from”,"{""previous_text_in"": [""from""]}",,37,1174
 direction-hence-after-from-to-here,rule,direction,direction,hence,here,after “from”,"{""previous_text_in"": [""from""]}",,7,1175
 direction-whithersoever-to-wherever,rule,direction,direction,whithersoever,wherever,,,,31,1176
-spelling-divers-to-diverse,rule,spelling,spelling,divers,diverse,,,,45,1177
+word-divers-to-various,rule,spelling,spelling,divers,various,,,,34,1177
 spelling-ensample-to-example,rule,spelling,spelling,ensample,example,,,,3,1178
 spelling-ensamples-to-examples,rule,spelling,spelling,ensamples,examples,,,,3,1179
 spelling-aul-to-awl,rule,spelling,spelling,aul,awl,,,,2,1180
@@ -1724,3 +1724,14 @@ without-outside-rev-14-20-6,override,word,override,without,outside,,,REV 14:20 #
 without-outside-rev-22-15-2,override,word,override,without,outside,,,REV 22:15 #2,1,
 without-beyond-2co-10-13-8,override,word,override,without,beyond,,,2CO 10:13 #8,1,
 without-beyond-2co-10-15-5,override,word,override,without,beyond,,,2CO 10:15 #5,1,
+divers-some-2ch-21-4-25,override,spelling,override,divers,some,,,2CH 21:4 #25,1,
+divers-some-2ch-30-11-2,override,spelling,override,divers,some,,,2CH 30:11 #2,1,
+divers-some-act-19-9-3,override,spelling,override,divers,some,,,ACT 19:9 #3,1,
+divers-diverse-deu-22-9-8,override,spelling,override,divers,diverse,,,DEU 22:9 #8,1,
+divers-diverse-deu-22-11-8,override,spelling,override,divers,diverse,,,DEU 22:11 #8,1,
+divers-diverse-deu-25-13-8,override,spelling,override,divers,diverse,,,DEU 25:13 #8,1,
+divers-diverse-deu-25-14-8,override,spelling,override,divers,diverse,,,DEU 25:14 #8,1,
+divers-some-mrk-8-3-19,override,spelling,override,divers,some,,,MRK 8:3 #19,1,
+divers-diverse-pro-20-10-1,override,spelling,override,divers,diverse,,,PRO 20:10 #1,1,
+divers-diverse-pro-20-10-4,override,spelling,override,divers,diverse,,,PRO 20:10 #4,1,
+divers-diverse-pro-20-23-1,override,spelling,override,divers,diverse,,,PRO 20:23 #1,1,

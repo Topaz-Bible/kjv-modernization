@@ -2,7 +2,7 @@
  "name": "Topaz Bible — KJV Modernized Word Forms",
  "licence": "CC0-1.0",
  "source_profile": "eng.bible.kjv.modernized",
- "package_version": "1.4-primary.20261110.588.20",
+ "package_version": "1.4-primary.20261110.588.25",
  "mode": "display_only",
  "matching": {
   "token_field": "t",
@@ -36,7 +36,7 @@
   "tokens_in_kjv": 931489,
   "tokens_changed": 42707,
   "rules": 1287,
-  "location_overrides": 438
+  "location_overrides": 449
  },
  "rules": [
   {
@@ -13240,14 +13240,14 @@
    }
   },
   {
-   "id": "spelling-divers-to-diverse",
+   "id": "word-divers-to-various",
    "enabled": true,
    "category": "spelling",
    "match": {
     "text": "divers"
    },
    "replace": {
-    "text": "diverse"
+    "text": "various"
    }
   },
   {
@@ -21690,6 +21690,193 @@
    "replace": {
     "text": "beyond"
    }
+  },
+  {
+   "id": "divers-some-2ch-21-4-25",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "divers"
+   },
+   "location": {
+    "book_id": "2CH",
+    "chapter": 21,
+    "verse": 4,
+    "token": 25
+   },
+   "replace": {
+    "text": "some"
+   }
+  },
+  {
+   "id": "divers-some-2ch-30-11-2",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "divers"
+   },
+   "location": {
+    "book_id": "2CH",
+    "chapter": 30,
+    "verse": 11,
+    "token": 2
+   },
+   "replace": {
+    "text": "some"
+   }
+  },
+  {
+   "id": "divers-some-act-19-9-3",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "divers"
+   },
+   "location": {
+    "book_id": "ACT",
+    "chapter": 19,
+    "verse": 9,
+    "token": 3
+   },
+   "replace": {
+    "text": "some"
+   }
+  },
+  {
+   "id": "divers-diverse-deu-22-9-8",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "divers"
+   },
+   "location": {
+    "book_id": "DEU",
+    "chapter": 22,
+    "verse": 9,
+    "token": 8
+   },
+   "replace": {
+    "text": "diverse"
+   }
+  },
+  {
+   "id": "divers-diverse-deu-22-11-8",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "divers"
+   },
+   "location": {
+    "book_id": "DEU",
+    "chapter": 22,
+    "verse": 11,
+    "token": 8
+   },
+   "replace": {
+    "text": "diverse"
+   }
+  },
+  {
+   "id": "divers-diverse-deu-25-13-8",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "divers"
+   },
+   "location": {
+    "book_id": "DEU",
+    "chapter": 25,
+    "verse": 13,
+    "token": 8
+   },
+   "replace": {
+    "text": "diverse"
+   }
+  },
+  {
+   "id": "divers-diverse-deu-25-14-8",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "divers"
+   },
+   "location": {
+    "book_id": "DEU",
+    "chapter": 25,
+    "verse": 14,
+    "token": 8
+   },
+   "replace": {
+    "text": "diverse"
+   }
+  },
+  {
+   "id": "divers-some-mrk-8-3-19",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "divers"
+   },
+   "location": {
+    "book_id": "MRK",
+    "chapter": 8,
+    "verse": 3,
+    "token": 19
+   },
+   "replace": {
+    "text": "some"
+   }
+  },
+  {
+   "id": "divers-diverse-pro-20-10-1",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "divers"
+   },
+   "location": {
+    "book_id": "PRO",
+    "chapter": 20,
+    "verse": 10,
+    "token": 1
+   },
+   "replace": {
+    "text": "diverse"
+   }
+  },
+  {
+   "id": "divers-diverse-pro-20-10-4",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "divers"
+   },
+   "location": {
+    "book_id": "PRO",
+    "chapter": 20,
+    "verse": 10,
+    "token": 4
+   },
+   "replace": {
+    "text": "diverse"
+   }
+  },
+  {
+   "id": "divers-diverse-pro-20-23-1",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "divers"
+   },
+   "location": {
+    "book_id": "PRO",
+    "chapter": 20,
+    "verse": 23,
+    "token": 1
+   },
+   "replace": {
+    "text": "diverse"
+   }
   }
  ],
  "occurrences": {
@@ -21750,7 +21937,7 @@
   "verb-understandeth-to-understands": 12,
   "spelling-basons-to-basins": 18,
   "spelling-bason-to-basin": 5,
-  "spelling-divers-to-diverse": 45,
+  "word-divers-to-various": 34,
   "spelling-withal-at-phrase-end-to-with": 22,
   "possessive-thine-after-punctuation-to-yours": 39,
   "verb-reignest-to-reign": 1,
@@ -22046,10 +22233,12 @@
   "verb-exceedest-to-exceed": 1,
   "spelling-stablished-to-established": 5,
   "verb-rulest-to-rule": 2,
+  "divers-some-2ch-21-4-25": 1,
   "without-outside-2ch-24-8-13": 1,
   "verb-trode-to-trod": 8,
   "verb-digged-to-dug": 38,
   "verb-reacheth-to-reaches": 16,
+  "divers-some-2ch-30-11-2": 1,
   "verb-prepareth-to-prepares": 5,
   "verb-entereth-to-enters": 21,
   "without-outside-2ch-32-3-20": 1,
@@ -22279,6 +22468,7 @@
   "nay-g3756-act-16-37-28": 1,
   "spelling-stoicks-to-stoics": 1,
   "spelling-publickly-to-publicly": 2,
+  "divers-some-act-19-9-3": 1,
   "verb-worshippeth-to-worships": 7,
   "wherefore-why-act-19-32-20": 1,
   "verb-owneth-to-owns": 2,
@@ -22393,6 +22583,8 @@
   "verb-lighteth-to-lights": 3,
   "verb-breatheth-to-breathes": 1,
   "verb-buildest-to-build": 5,
+  "divers-diverse-deu-22-9-8": 1,
+  "divers-diverse-deu-22-11-8": 1,
   "verb-coverest-to-cover": 2,
   "verb-slayeth-to-slays": 7,
   "verb-chanceth-to-chances": 1,
@@ -22403,6 +22595,8 @@
   "verb-gatherest-to-gather": 1,
   "without-outside-deu-25-5-22": 1,
   "verb-refuseth-to-refuses": 9,
+  "divers-diverse-deu-25-13-8": 1,
+  "divers-diverse-deu-25-14-8": 1,
   "verb-possessest-to-possess": 1,
   "override-ought-anything-deu-26-14-14-to-aught": 1,
   "override-ought-anything-deu-26-14-22-to-aught": 1,
@@ -23089,6 +23283,7 @@
   "override-ought-anything-mrk-7-12-9-to-aught": 1,
   "without-outside-mrk-7-15-5": 1,
   "without-outside-mrk-7-18-20": 1,
+  "divers-some-mrk-8-3-19": 1,
   "override-ought-anything-mrk-8-23-37-to-aught": 1,
   "verb-restoreth-to-restores": 2,
   "verb-pineth-to-pines": 1,
@@ -23186,6 +23381,9 @@
   "verb-fretteth-to-frets": 1,
   "verb-deferreth-to-defers": 1,
   "verb-chaseth-to-chases": 1,
+  "divers-diverse-pro-20-10-1": 1,
+  "divers-diverse-pro-20-10-4": 1,
+  "divers-diverse-pro-20-23-1": 1,
   "verb-scaleth-to-scales": 1,
   "verb-hardeneth-to-hardens": 4,
   "verb-foreseeth-to-foresees": 3,

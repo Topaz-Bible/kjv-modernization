@@ -46,7 +46,7 @@
     },
     {
       "id": "false-friends",
-      "title": "False friends: words that now mislead, replaced",
+      "title": "False friends and forgotten words, replaced",
       "folder": "false-friends",
       "data": "false-friends/replacements.csv",
       "list": "false-friends/every-place.md",

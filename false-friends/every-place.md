@@ -1,6 +1,6 @@
 # Every replaced word
 
-711 places, from KJV package 1.4-primary.20261110.588.20. The King James words, with the replaced one in bold.
+1664 places, from KJV package 1.4-primary.20261110.588.25. The King James words, with the replaced one in bold.
 
 ## Meat (331)
 
@@ -338,6 +338,122 @@
 | Hebrews 12:16 | … as Esau, who for one morsel of **meat** sold his birthright. | food |
 | Hebrews 13:9 | … heart be established with grace; not with **meats**, which have not profited them that … | foods |
 
+## Coast (111)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Exodus 10:4 | … will I bring the locusts into thy **coast**: | border |
+| Exodus 10:14 | … of Egypt, and rested in all the **coasts** of Egypt: very grievous were they; … | borders |
+| Exodus 10:19 | … remained not one locust in all the **coasts** of Egypt. | borders |
+| Numbers 13:29 | … dwell by the sea, and by the **coast** of Jordan. | bank |
+| Numbers 20:23 | … and Aaron in mount Hor, by the **coast** of the land of Edom, saying, | border |
+| Numbers 21:13 | … the wilderness that cometh out of the **coasts** of the Amorites: for Arnon is … | borders |
+| Numbers 22:36 | … of Arnon, which is in the utmost **coast**. | boundary |
+| Numbers 32:33 | … land, with the cities thereof in the **coasts**, even the cities of the country … | borders |
+| Numbers 34:2 | … even the land of Canaan with the **coasts** thereof:) | borders |
+| Numbers 34:3 | … the wilderness of Zin along by the **coast** of Edom, and your south border … | border |
+| Numbers 34:11 | And the **coast** shall go down from Shepham to … | border |
+| Numbers 34:12 | … this shall be your land with the **coasts** thereof round about. | borders |
+| Deuteronomy 2:4 | … saying, Ye are to pass through the **coast** of your brethren the children of … | territory |
+| Deuteronomy 2:18 | … art to pass over through Ar, the **coast** of Moab, this day: | border |
+| Deuteronomy 3:14 | … all the country of Argob unto the **coasts** of Geshuri and Maachathi; and called … | borders |
+| Deuteronomy 3:17 | The plain also, and Jordan, and the **coast** thereof, from Chinnereth even unto the … | border |
+| Deuteronomy 11:24 | … even unto the uttermost sea shall your **coast** be. | border |
+| Deuteronomy 16:4 | … bread seen with thee in all thy **coast** seven days; neither shall there any … | territory |
+| Deuteronomy 19:3 | … prepare thee a way, and divide the **coasts** of thy land, which the LORD … | territories |
+| Deuteronomy 19:8 | … if the LORD thy God enlarge thy **coast**, as he hath sworn unto thy … | border |
+| Deuteronomy 28:40 | … shalt have olive trees throughout all thy **coasts**, but thou shalt not anoint thyself … | borders |
+| Joshua 1:4 | … down of the sun, shall be your **coast**. | border |
+| Joshua 12:4 | And the **coast** of Og king of Bashan, which … | territory |
+| Joshua 12:23 | The king of Dor in the **coast** of Dor, one; the king of … | region |
+| Joshua 13:16 | And their **coast** was from Aroer, that is on … | border |
+| Joshua 13:25 | And their **coast** was Jazer, and all the cities … | border |
+| Joshua 13:30 | And their **coast** was from Mahanaim, all Bashan, all … | border |
+| Joshua 15:1 | … was the uttermost part of the south **coast**. | border |
+| Joshua 15:4 | … Egypt; and the goings out of that **coast** were at the sea: this shall … | border |
+| Joshua 15:4 | … the sea: this shall be your south **coast**. | border |
+| Joshua 15:12 | … and the coast thereof. This is the **coast** of the children of Judah round … | border |
+| Joshua 15:21 | … of the children of Judah toward the **coast** of Edom southward were Kabzeel, and … | border |
+| Joshua 16:3 | And goeth down westward to the **coast** of Japhleti, unto the coast of … | border |
+| Joshua 16:3 | … to the coast of Japhleti, unto the **coast** of Beth-horon the nether, and to … | border |
+| Joshua 17:7 | And the **coast** of Manasseh was from Asher to … | border |
+| Joshua 17:9 | And the **coast** descended unto the river Kanah, southward … | border |
+| Joshua 17:9 | … are among the cities of Manasseh: the **coast** of Manasseh also was on the … | border |
+| Joshua 18:5 | … seven parts: Judah shall abide in their **coast** on the south, and the house … | territory |
+| Joshua 18:5 | … house of Joseph shall abide in their **coasts** on the north. | territories |
+| Joshua 18:11 | … up according to their families: and the **coast** of their lot came forth between … | border |
+| Joshua 18:19 | … end of Jordan: this was the south **coast**. | border |
+| Joshua 18:20 | … of the children of Benjamin, by the **coasts** thereof round about, according to their … | borders |
+| Joshua 19:22 | And the **coast** reacheth to Tabor, and Shahazimah, and … | border |
+| Joshua 19:29 | And then the **coast** turneth to Ramah, and to the … | border |
+| Joshua 19:29 | … to the strong city Tyre; and the **coast** turneth to Hosah; and the outgoings … | border |
+| Joshua 19:29 | … thereof are at the sea from the **coast** to Achzib: | region |
+| Joshua 19:33 | And their **coast** was from Heleph, from Allon to … | border |
+| Joshua 19:34 | And then the **coast** turneth westward to Aznoth-tabor, and goeth … | border |
+| Joshua 19:41 | And the **coast** of their inheritance was Zorah, and … | border |
+| Joshua 19:47 | And the **coast** of the children of Dan went … | territory |
+| Joshua 19:49 | … dividing the land for inheritance by their **coasts**, the children of Israel gave an … | borders |
+| Judges 1:18 | Also Judah took Gaza with the **coast** thereof, and Askelon with the coast … | territory |
+| Judges 1:18 | … the coast thereof, and Askelon with the **coast** thereof, and Ekron with the coast … | territory |
+| Judges 1:18 | … the coast thereof, and Ekron with the **coast** thereof. | territory |
+| Judges 1:36 | And the **coast** of the Amorites was from the … | border |
+| Judges 11:20 | … trusted not Israel to pass through his **coast**: but Sihon gathered all his people … | territory |
+| Judges 11:22 | And they possessed all the **coasts** of the Amorites, from Arnon even … | territories |
+| Judges 11:26 | … the cities that be along by the **coasts** of Arnon, three hundred years? why … | banks |
+| Judges 18:2 | … of their family five men from their **coasts**, men of valour, from Zorah, and … | borders |
+| Judges 19:29 | … pieces, and sent her into all the **coasts** of Israel. | borders |
+| 1 Samuel 5:6 | … them with emerods, even Ashdod and the **coasts** thereof. | borders |
+| 1 Samuel 6:9 | … up by the way of his own **coast** to Beth-shemesh, then he hath done … | border |
+| 1 Samuel 7:13 | … and they came no more into the **coast** of Israel: and the hand of … | territory |
+| 1 Samuel 7:14 | … from Ekron even unto Gath; and the **coasts** thereof did Israel deliver out of … | borders |
+| 1 Samuel 11:3 | … we may send messengers unto all the **coasts** of Israel: and then, if there … | borders |
+| 1 Samuel 11:7 | … pieces, and sent them throughout all the **coasts** of Israel by the hands of … | borders |
+| 1 Samuel 27:1 | … to seek me any more in any **coast** of Israel: so shall I escape … | territory |
+| 1 Samuel 30:14 | … south of the Cherethites, and upon the **coast** which belongeth to Judah, and upon … | territory |
+| 2 Samuel 21:5 | … destroyed from remaining in any of the **coasts** of Israel, | borders |
+| 1 Kings 1:3 | … for a fair damsel throughout all the **coasts** of Israel, and found Abishag a … | borders |
+| 2 Kings 10:32 | … and Hazael smote them in all the **coasts** of Israel; | borders |
+| 2 Kings 14:25 | He restored the **coast** of Israel from the entering of … | border |
+| 2 Kings 15:16 | … and all that were therein, and the **coasts** thereof from Tirzah: because they opened … | borders |
+| 1 Chronicles 4:10 | … wouldest bless me indeed, and enlarge my **coast**, and that thine hand might be … | border |
+| 1 Chronicles 6:54 | … dwelling places throughout their castles in their **coasts**, of the sons of Aaron, of … | borders |
+| 1 Chronicles 6:66 | … sons of Kohath had cities of their **coasts** out of the tribe of Ephraim. | borders |
+| 1 Chronicles 21:12 | … of the LORD destroying throughout all the **coasts** of Israel. Now therefore advise thyself … | borders |
+| 2 Chronicles 11:13 | … resorted to him out of all their **coasts**. | borders |
+| Psalm 105:31 | … of flies, and lice in all their **coasts**. | borders |
+| Psalm 105:33 | … trees; and brake the trees of their **coasts**. | borders |
+| Jeremiah 25:32 | … whirlwind shall be raised up from the **coasts** of the earth. | ends |
+| Jeremiah 31:8 | … north country, and gather them from the **coasts** of the earth, and with them … | ends |
+| Jeremiah 50:41 | … kings shall be raised up from the **coasts** of the earth. | ends |
+| Ezekiel 33:2 | … the land take a man of their **coasts**, and set him for their watchman: | borders |
+| Ezekiel 47:16 | … of Hamath; Hazar-hatticon, which is by the **coast** of Hauran. | border |
+| Ezekiel 48:1 | … tribes. From the north end to the **coast** of the way of Hethlon, as … | border |
+| Ezekiel 48:1 | … the border of Damascus northward, to the **coast** of Hamath; for these are his … | region |
+| Joel 3:4 | … O Tyre, and Zidon, and all the **coasts** of Palestine? will ye render me … | regions |
+| Judith 1:12 | … would surely be avenged upon all those **coasts** of Cilicia, and Damascus, and Syria, … | regions |
+| Judith 2:10 | … and take beforehand for me all their **coasts**: and if they will yield themselves … | borders |
+| Judith 4:4 | Therefore they sent into all the **coasts** of Samaria, and the villages and … | borders |
+| Judith 14:4 | So ye, and all that inhabit the **coast** of Israel, shall pursue them, and … | territory |
+| Judith 15:4 | … Chobai, and Cola and to all the **coasts** of Israel, such as should tell … | borders |
+| Additions to Esther 13:2 | … and open for passage to the utmost **coasts**, to renew peace, which is desired … | borders |
+| 1 Maccabees 2:46 | … what children soever they found within the **coast** of Israel uncircumcised, those they circumcised … | territory |
+| 1 Maccabees 7:24 | He went out into all the **coasts** of Judea round about, and took … | borders |
+| 1 Maccabees 9:23 | … put forth their heads in all the **coasts** of Israel, and there arose up … | borders |
+| Matthew 2:16 | … were in Bethlehem, and in all the **coasts** thereof, from two years old and … | borders |
+| Matthew 8:34 | … that he would depart out of their **coasts**. | borders |
+| Matthew 15:21 | … Jesus went thence, and departed into the **coasts** of Tyre and Sidon. | regions |
+| Matthew 15:22 | … of Canaan came out of the same **coasts**, and cried unto him, saying, Have … | regions |
+| Matthew 15:39 | … and took ship, and came into the **coasts** of Magdala. | regions |
+| Matthew 16:13 | When Jesus came into the **coasts** of Cesarea Philippi, he asked his … | regions |
+| Matthew 19:1 | … departed from Galilee, and came into the **coasts** of Judea beyond Jordan; | regions |
+| Mark 5:17 | … pray him to depart out of their **coasts**. | borders |
+| Mark 7:31 | And again, departing from the **coasts** of Tyre and Sidon, he came … | regions |
+| Mark 7:31 | … of Galilee, through the midst of the **coasts** of Decapolis. | regions |
+| Mark 10:1 | … arose from thence, and cometh into the **coasts** of Judea by the farther side … | regions |
+| Acts 13:50 | … Barnabas, and expelled them out of their **coasts**. | borders |
+| Acts 19:1 | … Corinth, Paul having passed through the upper **coasts** came to Ephesus: and finding certain … | regions |
+| Acts 26:20 | … and at Jerusalem, and throughout all the **coasts** of Judea, and then to the … | regions |
+
 ## Corn (107)
 
 | Place | King James | Shown as |
@@ -554,6 +670,86 @@
 | Revelation 2:20 | … a few things against thee, because thou **sufferest** that woman Jezebel, which calleth herself … | allow |
 | Revelation 11:9 | … days and an half, and shall not **suffer** their dead bodies to be put … | allow |
 
+## Sepulchre (75)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 23:6 | … among us: in the choice of our **sepulchres** bury thy dead; none of us … | tombs |
+| Genesis 23:6 | … of us shall withhold from thee his **sepulchre**, but that thou mayest bury thy … | tomb |
+| Deuteronomy 34:6 | … Beth-peor: but no man knoweth of his **sepulchre** unto this day. | tomb |
+| Judges 8:32 | … old age, and was buried in the **sepulchre** of Joash his father, in Ophrah … | tomb |
+| 1 Samuel 10:2 | … thou shalt find two men by Rachel’s **sepulchre** in the border of Benjamin at … | tomb |
+| 2 Samuel 2:32 | … up Asahel, and buried him in the **sepulchre** of his father, which was in … | tomb |
+| 2 Samuel 4:12 | … of Ish-bosheth, and buried it in the **sepulchre** of Abner in Hebron. | tomb |
+| 2 Samuel 17:23 | … and died, and was buried in the **sepulchre** of his father. | tomb |
+| 2 Samuel 21:14 | … country of Benjamin in Zelah, in the **sepulchre** of Kish his father: and they … | tomb |
+| 1 Kings 13:22 | … thy carcase shall not come unto the **sepulchre** of thy fathers. | tomb |
+| 1 Kings 13:31 | … am dead, then bury me in the **sepulchre** wherein the man of God is … | tomb |
+| 2 Kings 9:28 | … to Jerusalem, and buried him in his **sepulchre** with his fathers in the city … | tomb |
+| 2 Kings 13:21 | … and they cast the man into the **sepulchre** of Elisha: and when the man … | tomb |
+| 2 Kings 21:26 | And he was buried in his **sepulchre** in the garden of Uzza: and … | tomb |
+| 2 Kings 23:16 | … as Josiah turned himself, he spied the **sepulchres** that were there in the mount, … | tombs |
+| 2 Kings 23:16 | … and took the bones out of the **sepulchres**, and burned them upon the altar, … | tombs |
+| 2 Kings 23:17 | … the city told him, It is the **sepulchre** of the man of God, which … | tomb |
+| 2 Kings 23:30 | … Jerusalem, and buried him in his own **sepulchre**. And the people of the land … | tomb |
+| 2 Chronicles 16:14 | And they buried him in his own **sepulchres**, which he had made for himself … | tombs |
+| 2 Chronicles 21:20 | … city of David, but not in the **sepulchres** of the kings. | tombs |
+| 2 Chronicles 24:25 | … but they buried him not in the **sepulchres** of the kings. | tombs |
+| 2 Chronicles 28:27 | … but they brought him not into the **sepulchres** of the kings of Israel: and … | tombs |
+| 2 Chronicles 32:33 | … buried him in the chiefest of the **sepulchres** of the sons of David: and … | tombs |
+| 2 Chronicles 35:24 | … and was buried in one of the **sepulchres** of his fathers. And all Judah … | tombs |
+| Nehemiah 2:3 | … the city, the place of my fathers’ **sepulchres**, lieth waste, and the gates thereof … | tombs |
+| Nehemiah 2:5 | … Judah, unto the city of my fathers’ **sepulchres**, that I may build it. | tombs |
+| Nehemiah 3:16 | … Beth-zur, unto the place over against the **sepulchres** of David, and to the pool … | tombs |
+| Psalm 5:9 | … very wickedness; their throat is an open **sepulchre**; they flatter with their tongue. | tomb |
+| Isaiah 22:16 | … that thou hast hewed thee out a **sepulchre** here, as he that heweth him … | tomb |
+| Isaiah 22:16 | … as he that heweth him out a **sepulchre** on high, and that graveth an … | tomb |
+| Jeremiah 5:16 | Their quiver is as an open **sepulchre**, they are all mighty men. | tomb |
+| 1 Esdras 1:31 | … died, and was buried in his father’s **sepulchre**. | tomb |
+| 1 Maccabees 2:70 | … and his sons buried him in the **sepulchres** of his fathers at Modin, and … | tombs |
+| 1 Maccabees 9:19 | … their brother, and buried him in the **sepulchre** of his fathers in Modin. | tomb |
+| 1 Maccabees 13:27 | Simon also built a monument upon the **sepulchre** of his father and his brethren, … | tomb |
+| 1 Maccabees 13:30 | This is the **sepulchre** which he made at Modin, and … | tomb |
+| 2 Maccabees 5:10 | … nor any solemn funerals at all, nor **sepulchre** with his fathers. | tomb |
+| Matthew 23:27 | … hypocrites! for ye are like unto whited **sepulchres**, which indeed appear beautiful outward, but … | tombs |
+| Matthew 27:60 | … great stone to the door of the **sepulchre**, and departed. | tomb |
+| Matthew 27:61 | … the other Mary, sitting over against the **sepulchre**. | tomb |
+| Matthew 27:64 | Command therefore that the **sepulchre** be made sure until the third … | tomb |
+| Matthew 27:66 | So they went, and made the **sepulchre** sure, sealing the stone, and setting … | tomb |
+| Matthew 28:1 | … and the other Mary to see the **sepulchre**. | tomb |
+| Matthew 28:8 | And they departed quickly from the **sepulchre** with fear and great joy; and … | tomb |
+| Mark 15:46 | … the linen, and laid him in a **sepulchre** which was hewn out of a … | tomb |
+| Mark 15:46 | … a stone unto the door of the **sepulchre**. | tomb |
+| Mark 16:2 | … of the week, they came unto the **sepulchre** at the rising of the sun. | tomb |
+| Mark 16:3 | … the stone from the door of the **sepulchre**? | tomb |
+| Mark 16:5 | And entering into the **sepulchre**, they saw a young man sitting … | tomb |
+| Mark 16:8 | … went out quickly, and fled from the **sepulchre**; for they trembled and were amazed: … | tomb |
+| Luke 11:47 | Woe unto you! for ye build the **sepulchres** of the prophets, and your fathers … | tombs |
+| Luke 11:48 | … indeed killed them, and ye build their **sepulchres**. | tombs |
+| Luke 23:53 | … in linen, and laid it in a **sepulchre** that was hewn in stone, wherein … | tomb |
+| Luke 23:55 | … from Galilee, followed after, and beheld the **sepulchre**, and how his body was laid. | tomb |
+| Luke 24:1 | … in the morning, they came unto the **sepulchre**, bringing the spices which they had … | tomb |
+| Luke 24:2 | … found the stone rolled away from the **sepulchre**. | tomb |
+| Luke 24:9 | And returned from the **sepulchre**, and told all these things unto … | tomb |
+| Luke 24:12 | Then arose Peter, and ran unto the **sepulchre**; and stooping down, he beheld the … | tomb |
+| Luke 24:22 | … us astonished, which were early at the **sepulchre**; | tomb |
+| Luke 24:24 | … which were with us went to the **sepulchre**, and found it even so as … | tomb |
+| John 19:41 | … garden; and in the garden a new **sepulchre**, wherein was never man yet laid. | tomb |
+| John 19:42 | … of the Jews’ preparation day; for the **sepulchre** was nigh at hand. | tomb |
+| John 20:1 | … when it was yet dark, unto the **sepulchre**, and seeth the stone taken away … | tomb |
+| John 20:1 | … seeth the stone taken away from the **sepulchre**. | tomb |
+| John 20:2 | … taken away the Lord out of the **sepulchre**, and we know not where they … | tomb |
+| John 20:3 | … that other disciple, and came to the **sepulchre**. | tomb |
+| John 20:4 | … outrun Peter, and came first to the **sepulchre**. | tomb |
+| John 20:6 | … Peter following him, and went into the **sepulchre**, and seeth the linen clothes lie, | tomb |
+| John 20:8 | … other disciple, which came first to the **sepulchre**, and he saw, and believed. | tomb |
+| John 20:11 | But Mary stood without at the **sepulchre** weeping: and as she wept, she … | tomb |
+| John 20:11 | … she stooped down, and looked into the **sepulchre**, | tomb |
+| Acts 2:29 | … is both dead and buried, and his **sepulchre** is with us unto this day. | tomb |
+| Acts 7:16 | … over into Sychem, and laid in the **sepulchre** that Abraham bought for a sum … | tomb |
+| Acts 13:29 | … the tree, and laid him in a **sepulchre**. | tomb |
+| Romans 3:13 | Their throat is an open **sepulchre**; with their tongues they have used … | tomb |
+
 ## Save (67)
 
 | Place | King James | Shown as |
@@ -626,6 +822,439 @@
 | Revelation 2:17 | … new name written, which no man knoweth **saving** he that receiveth it. | except |
 | Revelation 13:17 | … that no man might buy or sell, **save** he that had the mark, or … | except |
 
+## Raiment (60)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 24:53 | … of silver, and jewels of gold, and **raiment**, and gave them to Rebekah: he … | clothing |
+| Genesis 27:15 | And Rebekah took goodly **raiment** of her eldest son Esau, which … | clothing |
+| Genesis 27:27 | … and he smelled the smell of his **raiment**, and blessed him, and said, See, … | clothing |
+| Genesis 28:20 | … will give me bread to eat, and **raiment** to put on, | clothing |
+| Genesis 41:14 | … and he shaved himself, and changed his **raiment**, and came in unto Pharaoh. | clothing |
+| Genesis 45:22 | … them he gave each man changes of **raiment**; but to Benjamin he gave three … | clothing |
+| Genesis 45:22 | … pieces of silver, and five changes of **raiment**. | clothing |
+| Exodus 3:22 | … of silver, and jewels of gold, and **raiment**: and ye shall put them upon … | clothing |
+| Exodus 12:35 | … of silver, and jewels of gold, and **raiment**: | clothing |
+| Exodus 21:10 | … take him another wife; her food, her **raiment**, and her duty of marriage, shall … | clothing |
+| Exodus 22:9 | … for ox, for ass, for sheep, for **raiment**, or for any manner of lost … | clothing |
+| Exodus 22:26 | If thou at all take thy neighbour’s **raiment** to pledge, thou shalt deliver it … | clothing |
+| Exodus 22:27 | … is his covering only, it is his **raiment** for his skin: wherein shall he … | clothing |
+| Leviticus 11:32 | … it be any vessel of wood, or **raiment**, or skin, or sack, whatsoever vessel … | clothing |
+| Numbers 31:20 | And purify all your **raiment**, and all that is made of … | clothing |
+| Deuteronomy 8:4 | Thy **raiment** waxed not old upon thee, neither … | clothing |
+| Deuteronomy 10:18 | … the stranger, in giving him food and **raiment**. | clothing |
+| Deuteronomy 21:13 | And she shall put the **raiment** of her captivity from off her, … | clothing |
+| Deuteronomy 22:3 | … and so shalt thou do with his **raiment**; and with all lost thing of … | clothing |
+| Deuteronomy 24:13 | … that he may sleep in his own **raiment**, and bless thee: and it shall … | clothing |
+| Deuteronomy 24:17 | … of the fatherless; nor take a widow’s **raiment** to pledge: | clothing |
+| Joshua 22:8 | … and with iron, and with very much **raiment**: divide the spoil of your enemies … | clothing |
+| Judges 3:16 | … and he did gird it under his **raiment** upon his right thigh. | clothing |
+| Judges 8:26 | … gold; beside ornaments, and collars, and purple **raiment** that was on the kings of … | clothing |
+| Ruth 3:3 | … therefore, and anoint thee, and put thy **raiment** upon thee, and get thee down … | clothing |
+| 1 Samuel 28:8 | … Saul disguised himself, and put on other **raiment**, and he went, and two men … | clothing |
+| 2 Kings 5:5 | … pieces of gold, and ten changes of **raiment**. | clothing |
+| 2 Kings 7:8 | … and carried thence silver, and gold, and **raiment**, and went and hid it; and … | clothing |
+| 2 Chronicles 9:24 | … of silver, and vessels of gold, and **raiment**, harness, and spices, horses, and mules, … | clothing |
+| Esther 4:4 | … the queen exceedingly grieved; and she sent **raiment** to clothe Mordecai, and to take … | garments |
+| Job 27:16 | … up silver as the dust, and prepare **raiment** as the clay; | clothing |
+| Psalm 45:14 | … shall be brought unto the king in **raiment** of needlework: the virgins her companions … | clothing |
+| Isaiah 14:19 | … like an abominable branch, and as the **raiment** of those that are slain, thrust … | clothing |
+| Isaiah 63:3 | … garments, and I will stain all my **raiment**. | clothing |
+| Ezekiel 16:13 | … decked with gold and silver; and thy **raiment** was of fine linen, and silk, … | clothing |
+| Zechariah 3:4 | … I will clothe thee with change of **raiment**. | garments |
+| Sirach 11:4 | Boast not of thy clothing and **raiment**, and exalt not thyself in the … | garments |
+| Baruch 6:12 | … moth, though they be covered with purple **raiment**. | clothing |
+| 1 Maccabees 11:24 | And took silver and gold, and **raiment**, and divers presents besides, and went … | clothing |
+| Matthew 3:4 | And the same John had his **raiment** of camel’s hair, and a leathern … | clothing |
+| Matthew 6:25 | … more than meat, and the body than **raiment**? | clothing |
+| Matthew 6:28 | And why take ye thought for **raiment**? Consider the lilies of the field, … | clothing |
+| Matthew 11:8 | … to see? A man clothed in soft **raiment**? behold, they that wear soft clothing … | garments |
+| Matthew 17:2 | … did shine as the sun, and his **raiment** was white as the light. | clothing |
+| Matthew 27:31 | … off from him, and put his own **raiment** on him, and led him away … | clothing |
+| Matthew 28:3 | His countenance was like lightning, and his **raiment** white as snow: | clothing |
+| Mark 9:3 | And his **raiment** became shining, exceeding white as snow; … | clothing |
+| Luke 7:25 | … to see? A man clothed in soft **raiment**? Behold, they which are gorgeously apparelled, … | garments |
+| Luke 9:29 | … of his countenance was altered, and his **raiment** was white and glistering. | clothing |
+| Luke 10:30 | … among thieves, which stripped him of his **raiment**, and wounded him, and departed, leaving … | clothing |
+| Luke 12:23 | … meat, and the body is more than **raiment**. | clothing |
+| Luke 23:34 | … what they do. And they parted his **raiment**, and cast lots. | clothing |
+| John 19:24 | … be fulfilled, which saith, They parted my **raiment** among them, and for my vesture … | clothing |
+| Acts 18:6 | … opposed themselves, and blasphemed, he shook his **raiment**, and said unto them, Your blood … | clothing |
+| Acts 22:20 | … consenting unto his death, and kept the **raiment** of them that slew him. | clothing |
+| 1 Timothy 6:8 | And having food and **raiment** let us be therewith content. | clothing |
+| James 2:2 | … in also a poor man in vile **raiment**; | clothing |
+| Revelation 3:5 | … the same shall be clothed in white **raiment**; and I will not blot out … | garments |
+| Revelation 3:18 | … that thou mayest be rich; and white **raiment**, that thou mayest be clothed, and … | garments |
+| Revelation 4:4 | … and twenty elders sitting, clothed in white **raiment**; and they had on their heads … | garments |
+
+## Wroth (54)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 4:5 | … had not respect. And Cain was very **wroth**, and his countenance fell. | angry |
+| Genesis 4:6 | … LORD said unto Cain, Why art thou **wroth**? and why is thy countenance fallen? | angry |
+| Genesis 31:36 | And Jacob was **wroth**, and chode with Laban: and Jacob … | angry |
+| Genesis 34:7 | … men were grieved, and they were very **wroth**, because he had wrought folly in … | angry |
+| Genesis 40:2 | And Pharaoh was **wroth** against two of his officers, against … | angry |
+| Genesis 41:10 | Pharaoh was **wroth** with his servants, and put me … | angry |
+| Exodus 16:20 | … bred worms, and stank: and Moses was **wroth** with them. | angry |
+| Numbers 16:15 | And Moses was very **wroth**, and said unto the LORD, Respect … | angry |
+| Numbers 16:22 | … one man sin, and wilt thou be **wroth** with all the congregation? | angry |
+| Numbers 31:14 | And Moses was **wroth** with the officers of the host, … | angry |
+| Deuteronomy 1:34 | … the voice of your words, and was **wroth**, and sware, saying, | angry |
+| Deuteronomy 3:26 | But the LORD was **wroth** with me for your sakes, and … | angry |
+| Deuteronomy 9:19 | … and hot displeasure, wherewith the LORD was **wroth** against you to destroy you. But … | angry |
+| Joshua 22:18 | … LORD, that to morrow he will be **wroth** with the whole congregation of Israel. | angry |
+| 1 Samuel 18:8 | And Saul was very **wroth**, and the saying displeased him; and … | angry |
+| 1 Samuel 20:7 | … have peace: but if he be very **wroth**, then be sure that evil is … | angry |
+| 1 Samuel 29:4 | And the princes of the Philistines were **wroth** with him; and the princes of … | angry |
+| 2 Samuel 3:8 | Then was Abner very **wroth** for the words of Ish-bosheth, and … | angry |
+| 2 Samuel 13:21 | … of all these things, he was very **wroth**. | angry |
+| 2 Samuel 22:8 | … heaven moved and shook, because he was **wroth**. | angry |
+| 2 Kings 5:11 | But Naaman was **wroth**, and went away, and said, Behold, … | angry |
+| 2 Kings 13:19 | And the man of God was **wroth** with him, and said, Thou shouldest … | angry |
+| 2 Chronicles 16:10 | Then Asa was **wroth** with the seer, and put him … | angry |
+| 2 Chronicles 26:19 | Then Uzziah was **wroth**, and had a censer in his … | angry |
+| 2 Chronicles 26:19 | … to burn incense: and while he was **wroth** with the priests, the leprosy even … | angry |
+| 2 Chronicles 28:9 | … the LORD God of your fathers was **wroth** with Judah, he hath delivered them … | angry |
+| Nehemiah 4:1 | … that we builded the wall, he was **wroth**, and took great indignation, and mocked … | angry |
+| Nehemiah 4:7 | … to be stopped, then they were very **wroth**, | angry |
+| Esther 1:12 | … his chamberlains: therefore was the king very **wroth**, and his anger burned in him. | angry |
+| Esther 2:21 | … of those which kept the door, were **wroth**, and sought to lay hand on … | angry |
+| Psalm 18:7 | … moved and were shaken, because he was **wroth**. | angry |
+| Psalm 78:21 | Therefore the LORD heard this, and was **wroth**: so a fire was kindled against … | angry |
+| Psalm 78:59 | When God heard this, he was **wroth**, and greatly abhorred Israel: | angry |
+| Psalm 78:62 | … over also unto the sword; and was **wroth** with his inheritance. | angry |
+| Psalm 89:38 | … cast off and abhorred, thou hast been **wroth** with thine anointed. | angry |
+| Isaiah 28:21 | … as in mount Perazim, he shall be **wroth** as in the valley of Gibeon, … | angry |
+| Isaiah 47:6 | I was **wroth** with my people, I have polluted … | angry |
+| Isaiah 54:9 | … I sworn that I would not be **wroth** with thee, nor rebuke thee. | angry |
+| Isaiah 57:16 | … for ever, neither will I be always **wroth**: for the spirit should fail before … | angry |
+| Isaiah 57:17 | … the iniquity of his covetousness was I **wroth**, and smote him: I hid me, … | angry |
+| Isaiah 57:17 | … smote him: I hid me, and was **wroth**, and he went on frowardly in … | angry |
+| Isaiah 64:5 | … thee in thy ways: behold, thou art **wroth**; for we have sinned: in those … | angry |
+| Isaiah 64:9 | Be not **wroth** very sore, O LORD, neither remember … | angry |
+| Jeremiah 37:15 | Wherefore the princes were **wroth** with Jeremiah, and smote him, and … | angry |
+| Lamentations 5:22 | … hast utterly rejected us; thou art very **wroth** against us. | angry |
+| 1 Esdras 1:52 | So far forth, that he, being **wroth** with his people for their great … | angry |
+| 2 Esdras 8:45 | Be not **wroth** with us but spare thy people, … | angry |
+| Bel and the Dragon 1:8 | So the king was **wroth**, and called for his priests, and … | angry |
+| 1 Maccabees 9:69 | Wherefore he was very **wroth** at the wicked men that gave … | angry |
+| 1 Maccabees 15:36 | … had seen: whereupon the king was exceeding **wroth**. | angry |
+| Matthew 2:16 | … mocked of the wise men, was exceeding **wroth**, and sent forth, and slew all … | angry |
+| Matthew 18:34 | And his lord was **wroth**, and delivered him to the tormentors, … | angry |
+| Matthew 22:7 | … when the king heard thereof, he was **wroth**: and he sent forth his armies, … | angry |
+| Revelation 12:17 | And the dragon was **wroth** with the woman, and went to … | angry |
+
+## Meet (45)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 2:18 | … alone; I will make him an help **meet** for him. | fit |
+| Genesis 2:20 | … Adam there was not found an help **meet** for him. | fit |
+| Exodus 8:26 | And Moses said, It is not **meet** so to do; for we shall … | right |
+| Deuteronomy 3:18 | … the children of Israel, all that are **meet** for the war. | fit |
+| Judges 5:30 | … divers colours of needlework on both sides, **meet** for the necks of them that … | fit |
+| 2 Kings 10:3 | Look even out the best and **meetest** of your master’s sons, and set … | fittest |
+| Ezra 4:14 | … the king’s palace, and it was not **meet** for us to see the king’s … | fitting |
+| Esther 2:9 | … to her, and seven maidens, which were **meet** to be given her, out of … | fitting |
+| Job 34:31 | Surely it is **meet** to be said unto God, I … | fitting |
+| Proverbs 11:24 | … there is that withholdeth more than is **meet**, but it tendeth to poverty. | fitting |
+| Jeremiah 26:14 | … do with me as seemeth good and **meet** unto you. | right |
+| Jeremiah 27:5 | … have given it unto whom it seemed **meet** unto me. | right |
+| Ezekiel 15:4 | … midst of it is burned. Is it **meet** for any work? | fit |
+| Ezekiel 15:5 | Behold, when it was whole, it was **meet** for no work: how much less … | fit |
+| Ezekiel 15:5 | … work: how much less shall it be **meet** yet for any work, when the … | fit |
+| 1 Esdras 2:20 | … are now in hand, we think it **meet** not to neglect such a matter, | right |
+| 1 Esdras 5:51 | … law, and offered sacrifices daily, as was **meet**: | fitting |
+| 2 Esdras 4:44 | … it be possible, and if I be **meet** therefore, | fit |
+| 2 Esdras 12:36 | Thou only hast been **meet** to know this secret of the … | fit |
+| Tobit 1:8 | … gave unto them to whom it was **meet**, as Debora my father’s mother had … | fitting |
+| Tobit 7:10 | For it is **meet** that thou shouldest marry my daughter: … | fitting |
+| Wisdom 4:5 | … fruit unprofitable, not ripe to eat, yea, **meet** for nothing. | fit |
+| Wisdom 7:15 | … I would, and to conceive as is **meet** for the things that are given … | fitting |
+| Wisdom 13:11 | … after he hath sawn down a tree **meet** for the purpose, and taken off … | fit |
+| Sirach 10:23 | It is not **meet** to despise the poor man that … | right |
+| Sirach 44:4 | … counsels, and by their knowledge of learning **meet** for the people, wise and eloquent … | fit |
+| 1 Maccabees 10:19 | … art a man of great power, and **meet** to be our friend. | fit |
+| 1 Maccabees 13:40 | And look who are **meet** among you to be in our … | fit |
+| 2 Maccabees 8:33 | … house; and so he received a reward **meet** for his wickedness. | fitting |
+| 2 Maccabees 9:12 | … smell, he said these words, It is **meet** to be subject unto God, and … | fitting |
+| 2 Maccabees 11:18 | Therefore what things soever were **meet** to be reported to the king, … | fitting |
+| Matthew 3:8 | Bring forth therefore fruits **meet** for repentance: | fitting |
+| Matthew 15:26 | … he answered and said, It is not **meet** to take the children’s bread, and … | fitting |
+| Mark 7:27 | … first be filled: for it is not **meet** to take the children’s bread, and … | fitting |
+| Luke 15:32 | It was **meet** that we should make merry, and … | fitting |
+| Acts 26:20 | … and turn to God, and do works **meet** for repentance. | fitting |
+| Romans 1:27 | … that recompence of their error which was **meet**. | fitting |
+| 1 Corinthians 15:9 | … least of the apostles, that am not **meet** to be called an apostle, because … | fit |
+| 1 Corinthians 16:4 | And if it be **meet** that I go also, they shall … | fitting |
+| Philippians 1:7 | Even as it is **meet** for me to think this of … | right |
+| Colossians 1:12 | … unto the Father, which hath made us **meet** to be partakers of the inheritance … | fit |
+| 2 Thessalonians 1:3 | … always for you, brethren, as it is **meet**, because that your faith groweth exceedingly, … | fitting |
+| 2 Timothy 2:21 | … be a vessel unto honour, sanctified, and **meet** for the master’s use, and prepared … | fit |
+| Hebrews 6:7 | … oft upon it, and bringeth forth herbs **meet** for them by whom it is … | fit |
+| 2 Peter 1:13 | Yea, I think it **meet**, as long as I am in … | right |
+
+## Prove (42)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 42:15 | Hereby ye shall be **proved**: By the life of Pharaoh ye … | tested |
+| Genesis 42:16 | … in prison, that your words may be **proved**, whether there be any truth in … | tested |
+| Exodus 15:25 | … statute and an ordinance, and there he **proved** them, | tested |
+| Exodus 16:4 | … certain rate every day, that I may **prove** them, whether they will walk in … | test |
+| Exodus 20:20 | … Fear not: for God is come to **prove** you, and that his fear may … | test |
+| Deuteronomy 8:2 | … the wilderness, to humble thee, and to **prove** thee, to know what was in … | test |
+| Deuteronomy 8:16 | … might humble thee, and that he might **prove** thee, to do thee good at … | test |
+| Deuteronomy 13:3 | … of dreams: for the LORD your God **proveth** you, to know whether ye love … | tests |
+| Deuteronomy 33:8 | … with thy holy one, whom thou didst **prove** at Massah, and with whom thou … | test |
+| Judges 2:22 | That through them I may **prove** Israel, whether they will keep the … | test |
+| Judges 3:1 | … the nations which the LORD left, to **prove** Israel by them, even as many … | test |
+| Judges 3:4 | And they were to **prove** Israel by them, to know whether … | test |
+| Judges 6:39 | … will speak but this once: let me **prove**, I pray thee, but this once … | test |
+| 1 Samuel 17:39 | … assayed to go; for he had not **proved** it. And David said unto Saul, … | tested |
+| 1 Samuel 17:39 | … go with these; for I have not **proved** them. And David put them off … | tested |
+| 1 Kings 10:1 | … name of the LORD, she came to **prove** him with hard questions. | test |
+| 2 Chronicles 9:1 | … the fame of Solomon, she came to **prove** Solomon with hard questions at Jerusalem, … | test |
+| Psalm 17:3 | Thou hast **proved** mine heart; thou hast visited me … | tested |
+| Psalm 26:2 | Examine me, O LORD, and **prove** me; try my reins and my … | test |
+| Psalm 66:10 | For thou, O God, hast **proved** us: thou hast tried us, as … | tested |
+| Psalm 81:7 | … in the secret place of thunder: I **proved** thee at the waters of Meribah. … | tested |
+| Psalm 95:9 | When your fathers tempted me, **proved** me, and saw my work. | tested |
+| Ecclesiastes 2:1 | … mine heart, Go to now, I will **prove** thee with mirth, therefore enjoy pleasure: … | test |
+| Ecclesiastes 7:23 | All this have I **proved** by wisdom: I said, I will … | tested |
+| Daniel 1:12 | **Prove** thy servants, I beseech thee, ten … | Test |
+| Daniel 1:14 | … consented to them in this matter, and **proved** them ten days. | tested |
+| Malachi 3:10 | … may be meat in mine house, and **prove** me now herewith, saith the LORD … | test |
+| Wisdom 2:19 | … that we may know his meekness, and **prove** his patience. | test |
+| Wisdom 3:5 | … they shall be greatly rewarded: for God **proved** them, and found them worthy for … | tested |
+| Sirach 6:7 | If thou wouldest get a friend, **prove** him first and be not hasty … | test |
+| Sirach 27:5 | The furnace **proveth** the potter’s vessels; so the trial … | tests |
+| Sirach 31:26 | The furnace **proveth** the edge by dipping: so doth … | tests |
+| Sirach 37:27 | My son, **prove** thy soul in thy life, and … | test |
+| Sirach 44:20 | … in his flesh; and when he was **proved**, he was found faithful. | tested |
+| Luke 14:19 | … yoke of oxen, and I go to **prove** them: I pray thee have me … | test |
+| John 6:6 | And this he said to **prove** him: for he himself knew what … | test |
+| 2 Corinthians 8:8 | … of the forwardness of others, and to **prove** the sincerity of your love. | test |
+| 2 Corinthians 13:5 | … yourselves, whether ye be in the faith; **prove** your own selves. Know ye not … | test |
+| Galatians 6:4 | But let every man **prove** his own work, and then shall … | test |
+| 1 Thessalonians 5:21 | **Prove** all things; hold fast that which … | Test |
+| 1 Timothy 3:10 | And let these also first be **proved**; then let them use the office … | tested |
+| Hebrews 3:9 | When your fathers tempted me, **proved** me, and saw my works forty … | tested |
+
+## Peradventure (41)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 18:24 | **Peradventure** there be fifty righteous within the … | Perhaps |
+| Genesis 18:28 | **Peradventure** there shall lack five of the … | Perhaps |
+| Genesis 18:29 | … spake unto him yet again, and said, **Peradventure** there shall be forty found there. … | Perhaps |
+| Genesis 18:30 | … Lord be angry, and I will speak: **Peradventure** there shall thirty be found there. … | Perhaps |
+| Genesis 18:31 | … upon me to speak unto the Lord: **Peradventure** there shall be twenty found there. … | Perhaps |
+| Genesis 18:32 | … I will speak yet but this once: **Peradventure** ten shall be found there. And … | Perhaps |
+| Genesis 24:5 | And the servant said unto him, **Peradventure** the woman will not be willing … | Perhaps |
+| Genesis 24:39 | And I said unto my master, **Peradventure** the woman will not follow me. | Perhaps |
+| Genesis 27:12 | My father **peradventure** will feel me, and I shall … | perhaps |
+| Genesis 31:31 | … Because I was afraid: for I said, **Peradventure** thou wouldest take by force thy … | Perhaps |
+| Genesis 32:20 | … and afterward I will see his face; **peradventure** he will accept of me. | perhaps |
+| Genesis 38:11 | … son be grown: for he said, Lest **peradventure** he die also, as his brethren … | perhaps |
+| Genesis 42:4 | … with his brethren; for he said, Lest **peradventure** mischief befall him. | perhaps |
+| Genesis 43:12 | … sacks, carry it again in your hand; **peradventure** it was an oversight: | perhaps |
+| Genesis 44:34 | … the lad be not with me? lest **peradventure** I see the evil that shall … | perhaps |
+| Genesis 50:15 | … father was dead, they said, Joseph will **peradventure** hate us, and will certainly requite … | perhaps |
+| Exodus 13:17 | … that was near; for God said, Lest **peradventure** the people repent when they see … | perhaps |
+| Exodus 32:30 | … I will go up unto the LORD; **peradventure** I shall make an atonement for … | perhaps |
+| Numbers 22:6 | … for they are too mighty for me: **peradventure** I shall prevail, that we may … | perhaps |
+| Numbers 22:11 | … the earth: come now, curse me them; **peradventure** I shall be able to overcome … | perhaps |
+| Numbers 23:3 | … thy burnt offering, and I will go: **peradventure** the LORD will come to meet … | perhaps |
+| Numbers 23:27 | … I will bring thee unto another place; **peradventure** it will please God that thou … | perhaps |
+| Joshua 9:7 | … men of Israel said unto the Hivites, **Peradventure** ye dwell among us; and how … | Perhaps |
+| 1 Samuel 6:5 | … give glory unto the God of Israel: **peradventure** he will lighten his hand from … | perhaps |
+| 1 Samuel 9:6 | … to pass: now let us go thither; **peradventure** he can shew us our way … | perhaps |
+| 1 Kings 18:5 | … fountains of water, and unto all brooks: **peradventure** we may find grass to save … | perhaps |
+| 1 Kings 18:27 | … or he is in a journey, or **peradventure** he sleepeth, and must be awaked. | perhaps |
+| 1 Kings 20:31 | … go out to the king of Israel: **peradventure** he will save thy life. | perhaps |
+| 2 Kings 2:16 | … pray thee, and seek thy master: lest **peradventure** the Spirit of the LORD hath … | perhaps |
+| Jeremiah 20:10 | … my familiars watched for my halting, saying, **Peradventure** he will be enticed, and we … | Perhaps |
+| 2 Esdras 4:8 | **Peradventure** thou wouldest say unto me, I … | Perhaps |
+| 2 Esdras 4:39 | And for our sakes **peradventure** it is that the floors of … | perhaps |
+| 2 Esdras 7:70 | There should be very few left **peradventure** in an innumerable multitude. | perhaps |
+| Wisdom 13:6 | … the less to be blamed: for they **peradventure** err, seeking God, and desirous to … | perhaps |
+| Wisdom 14:19 | For he, **peradventure** willing to please one in authority, … | perhaps |
+| Wisdom 19:15 | And not only so, but **peradventure** some respect shall be had of … | perhaps |
+| 1 Maccabees 4:10 | … therefore let us cry unto heaven, if **peradventure** the Lord will have mercy upon … | perhaps |
+| 1 Maccabees 9:8 | … and go up against our enemies, if **peradventure** we may be able to fight … | perhaps |
+| 1 Maccabees 13:17 | … he the money and the children, lest **peradventure** he should procure to himself great … | perhaps |
+| Romans 5:7 | … a righteous man will one die: yet **peradventure** for a good man some would … | perhaps |
+| 2 Timothy 2:25 | … instructing those that oppose themselves; if God **peradventure** will give them repentance to the … | perhaps |
+
+## Discover (40)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Exodus 20:26 | … mine altar, that thy nakedness be not **discovered** thereon. | uncovered |
+| Leviticus 20:18 | … and shall uncover her nakedness; he hath **discovered** her fountain, and she hath uncovered … | uncovered |
+| Deuteronomy 22:30 | … shall not take his father’s wife, nor **discover** his father’s skirt. | uncover |
+| 1 Samuel 14:8 | … over unto these men, and we will **discover** ourselves unto them. | show |
+| 1 Samuel 14:11 | And both of them **discovered** themselves unto the garrison of the … | showed |
+| 2 Samuel 22:16 | … appeared, the foundations of the world were **discovered**, at the rebuking of the LORD, … | uncovered |
+| Job 12:22 | He **discovereth** deep things out of darkness, and … | uncovers |
+| Job 41:13 | Who can **discover** the face of his garment? or … | uncover |
+| Psalm 18:15 | … and the foundations of the world were **discovered** at thy rebuke, O LORD, at … | uncovered |
+| Psalm 29:9 | … LORD maketh the hinds to calve, and **discovereth** the forests: and in his temple … | uncovers |
+| Proverbs 18:2 | … in understanding, but that his heart may **discover** itself. | reveal |
+| Proverbs 25:9 | … thy cause with thy neighbour himself; and **discover** not a secret to another: | reveal |
+| Isaiah 3:17 | … daughters of Zion, and the LORD will **discover** their secret parts. | uncover |
+| Isaiah 22:8 | And he **discovered** the covering of Judah, and thou … | removed |
+| Isaiah 57:8 | … set up thy remembrance: for thou hast **discovered** thyself to another than me, and … | uncovered |
+| Jeremiah 13:22 | … greatness of thine iniquity are thy skirts **discovered**, and thy heels made bare. | uncovered |
+| Jeremiah 13:26 | Therefore will I **discover** thy skirts upon thy face, that … | uncover |
+| Lamentations 2:14 | … things for thee: and they have not **discovered** thine iniquity, to turn away thy … | uncovered |
+| Lamentations 4:22 | … iniquity, O daughter of Edom; he will **discover** thy sins. | uncover |
+| Ezekiel 13:14 | … so that the foundation thereof shall be **discovered**, and it shall fall, and ye … | uncovered |
+| Ezekiel 16:36 | … filthiness was poured out, and thy nakedness **discovered** through thy whoredoms with thy lovers, … | uncovered |
+| Ezekiel 16:37 | … them round about against thee, and will **discover** thy nakedness unto them, that they … | uncover |
+| Ezekiel 16:57 | Before thy wickedness was **discovered**, as at the time of thy … | uncovered |
+| Ezekiel 21:24 | … be remembered, in that your transgressions are **discovered**, so that in all your doings … | uncovered |
+| Ezekiel 22:10 | In thee have they **discovered** their fathers’ nakedness: in thee have … | uncovered |
+| Ezekiel 23:10 | These **discovered** her nakedness: they took her sons … | uncovered |
+| Ezekiel 23:18 | So she **discovered** her whoredoms, and discovered her nakedness: … | uncovered |
+| Ezekiel 23:18 | So she discovered her whoredoms, and **discovered** her nakedness: then my mind was … | uncovered |
+| Ezekiel 23:29 | … the nakedness of thy whoredoms shall be **discovered**, both thy lewdness and thy whoredoms. | uncovered |
+| Hosea 2:10 | And now will I **discover** her lewdness in the sight of … | uncover |
+| Hosea 7:1 | … Israel, then the iniquity of Ephraim was **discovered**, and the wickedness of Samaria: for … | uncovered |
+| Micah 1:6 | … thereof into the valley, and I will **discover** the foundations thereof. | uncover |
+| Nahum 3:5 | … the LORD of hosts; and I will **discover** thy skirts upon thy face, and … | uncover |
+| 1 Esdras 8:79 | And to **discover** unto us a light in the … | reveal |
+| Judith 9:2 | … of a maid to defile her, and **discovered** the thigh to her shame, and … | uncovered |
+| Sirach 1:30 | … dishonour upon thy soul, and so God **discover** thy secrets, and cast thee down … | reveal |
+| Sirach 6:9 | … being turned to enmity, and strife will **discover** thy reproach. | reveal |
+| Sirach 11:27 | … in his end his deeds shall be **discovered**. | revealed |
+| Sirach 27:16 | Whoso **discovereth** secrets loseth his credit; and shall … | reveals |
+| Acts 21:3 | Now when we had **discovered** Cyprus, we left it on the … | sighted |
+
+## Victuals (38)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 14:11 | … of Sodom and Gomorrah, and all their **victuals**, and went their way. | provisions |
+| Exodus 12:39 | … neither had they prepared for themselves any **victual**. | provisions |
+| Leviticus 25:37 | … money upon usury, nor lend him thy **victuals** for increase. | food |
+| Deuteronomy 23:19 | … thy brother; usury of money, usury of **victuals**, usury of any thing that is … | food |
+| Joshua 1:11 | … and command the people, saying, Prepare you **victuals**; for within three days ye shall … | provisions |
+| Joshua 9:11 | … our country spake to us, saying, Take **victuals** with you for the journey, and … | provisions |
+| Joshua 9:14 | And the men took of their **victuals**, and asked not counsel at the … | provisions |
+| Judges 7:8 | So the people took **victuals** in their hand, and their trumpets: … | provisions |
+| Judges 17:10 | … and a suit of apparel, and thy **victuals**. So the Levite went in. | food |
+| Judges 20:10 | … thousand out of ten thousand, to fetch **victual** for the people, that they may … | provisions |
+| 1 Samuel 22:10 | … the LORD for him, and gave him **victuals**, and gave him the sword of … | provisions |
+| 1 Kings 4:7 | … twelve officers over all Israel, which provided **victuals** for the king and his household: … | food |
+| 1 Kings 4:27 | And those officers provided **victual** for king Solomon, and for all … | food |
+| 1 Kings 11:18 | … gave him an house, and appointed him **victuals**, and gave him land. | food |
+| 2 Chronicles 11:11 | … put captains in them, and store of **victual**, and of oil and wine. | food |
+| 2 Chronicles 11:23 | … every fenced city: and he gave them **victual** in abundance. And he desired many … | food |
+| Nehemiah 10:31 | … of the land bring ware or any **victuals** on the sabbath day to sell, … | food |
+| Nehemiah 13:15 | … them in the day wherein they sold **victuals**. | food |
+| Jeremiah 40:5 | … the captain of the guard gave him **victuals** and a reward, and let him … | food |
+| Jeremiah 44:17 | … Jerusalem: for then had we plenty of **victuals**, and were well, and saw no … | food |
+| 2 Esdras 16:21 | Behold, **victuals** shall be so good cheap upon … | food |
+| Judith 2:18 | And plenty of **victual** for every man of the army, … | food |
+| Judith 4:5 | … that were in them, and laid up **victuals** for the provision of war: for … | food |
+| Judith 11:12 | For their **victuals** fail them, and all their water … | provisions |
+| 1 Maccabees 1:35 | They stored it also with armour and **victuals**, and when they had gathered together … | provisions |
+| 1 Maccabees 6:49 | … of the city, because they had no **victuals** there to endure the siege, it … | food |
+| 1 Maccabees 6:53 | … at the last, their vessels being without **victuals**, (for that it was the seventh … | food |
+| 1 Maccabees 6:57 | … the company, We decay daily, and our **victuals** are but small, and the place … | provisions |
+| 1 Maccabees 8:26 | … war upon them, or aid them with **victuals**, weapons, money, or ships, as it … | provisions |
+| 1 Maccabees 8:28 | Neither shall **victuals** be given to them that take … | provisions |
+| 1 Maccabees 9:52 | … put forces in them, and provision of **victuals**. | food |
+| 1 Maccabees 13:21 | … them by the wilderness, and send them **victuals**. | food |
+| 1 Maccabees 13:33 | … and gates, and bars, and laid up **victuals** therein. | food |
+| 1 Maccabees 13:49 | … were in great distress for want of **victuals**, and a great number of them … | food |
+| 1 Maccabees 14:10 | He provided **victuals** for the cities, and set in … | food |
+| 2 Maccabees 12:14 | … strength of the walls and provision of **victuals**, that they behaved themselves rudely toward … | food |
+| Matthew 14:15 | … go into the villages, and buy themselves **victuals**. | food |
+| Luke 9:12 | … country round about, and lodge, and get **victuals**: for we are here in a … | food |
+
+## Cunning (35)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 25:27 | … the boys grew: and Esau was a **cunning** hunter, a man of the field; … | skilful |
+| Exodus 26:1 | … and purple, and scarlet: with cherubims of **cunning** work shalt thou make them. | skilful |
+| Exodus 26:31 | … and scarlet, and fine twined linen of **cunning** work: with cherubims shall it be … | skilful |
+| Exodus 28:6 | … of scarlet, and fine twined linen, with **cunning** work. | skilful |
+| Exodus 28:15 | … shalt make the breastplate of judgment with **cunning** work; after the work of the … | skilful |
+| Exodus 31:4 | To devise **cunning** works, to work in gold, and … | skilful |
+| Exodus 35:33 | … of wood, to make any manner of **cunning** work. | skilful |
+| Exodus 35:35 | … work, of the engraver, and of the **cunning** workman, and of the embroiderer, in … | skilful |
+| Exodus 35:35 | … any work, and of those that devise **cunning** work. | skilful |
+| Exodus 36:8 | … and purple, and scarlet: with cherubims of **cunning** work made he them. | skilful |
+| Exodus 36:35 | … linen: with cherubims made he it of **cunning** work. | skilful |
+| Exodus 38:23 | … tribe of Dan, an engraver, and a **cunning** workman, and an embroiderer in blue, … | skilful |
+| Exodus 39:3 | … scarlet, and in the fine linen, with **cunning** work. | skilful |
+| Exodus 39:8 | And he made the breastplate of **cunning** work, like the work of the … | skilful |
+| 1 Samuel 16:16 | … seek out a man, who is a **cunning** player on an harp: and it … | skilful |
+| 1 Samuel 16:18 | … son of Jesse the Beth-lehemite, that is **cunning** in playing, and a mighty valiant … | skilful |
+| 1 Kings 7:14 | … was filled with wisdom, and understanding, and **cunning** to work all works in brass. … | skill |
+| 1 Chronicles 22:15 | … stone and timber, and all manner of **cunning** men for every manner of work. | skilful |
+| 1 Chronicles 25:7 | … of the LORD, even all that were **cunning**, was two hundred fourscore and eight. | skilful |
+| 2 Chronicles 2:7 | Send me now therefore a man **cunning** to work in gold, and in … | skilful |
+| 2 Chronicles 2:7 | … that can skill to grave with the **cunning** men that are with me in … | skilful |
+| 2 Chronicles 2:13 | And now I have sent a **cunning** man, endued with understanding, of Huram … | skilful |
+| 2 Chronicles 2:14 | … shall be put to him, with thy **cunning** men, and with the cunning men … | skilful |
+| 2 Chronicles 2:14 | … with thy cunning men, and with the **cunning** men of my lord David thy … | skilful |
+| 2 Chronicles 26:15 | … he made in Jerusalem engines, invented by **cunning** men, to be on the towers … | skilful |
+| Psalm 137:5 | … Jerusalem, let my right hand forget her **cunning**. | skill |
+| Song of Solomon 7:1 | … the work of the hands of a **cunning** workman. | skilful |
+| Isaiah 3:3 | … honourable man, and the counsellor, and the **cunning** artificer, and the eloquent orator. | skilful |
+| Isaiah 40:20 | … not rot; he seeketh unto him a **cunning** workman to prepare a graven image, … | skilful |
+| Jeremiah 9:17 | … that they may come; and send for **cunning** women, that they may come: | skilful |
+| Jeremiah 10:9 | … clothing: they are all the work of **cunning** men. | skilful |
+| Daniel 1:4 | … favoured, and skilful in all wisdom, and **cunning** in knowledge, and understanding science, and … | learned |
+| Wisdom 8:6 | … of all that are is a more **cunning** workman than she? | skilful |
+| Sirach 45:11 | With twisted scarlet, the work of the **cunning** workman, with precious stones graven like … | skilful |
+| 1 Maccabees 13:29 | And in these he made **cunning** devices, about the which he set … | skilful |
+
+## Husbandman (33)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 9:20 | And Noah began to be an **husbandman**, and he planted a vineyard: | farmer |
+| 2 Kings 25:12 | … of the land to be vinedressers and **husbandmen**. | farmers |
+| 2 Chronicles 26:10 | … the low country, and in the plains: **husbandmen** also, and vine dressers in the … | farmers |
+| Jeremiah 31:24 | … and in all the cities thereof together, **husbandmen**, and they that go forth with … | farmers |
+| Jeremiah 51:23 | … thee will I break in pieces the **husbandman** and his yoke of oxen; and … | farmer |
+| Jeremiah 52:16 | … of the land for vinedressers and for **husbandmen**. | farmers |
+| Joel 1:11 | Be ye ashamed, O ye **husbandmen**; howl, O ye vinedressers, for the … | farmers |
+| Amos 5:16 | … Alas! alas! and they shall call the **husbandman** to mourning, and such as are … | farmer |
+| Zechariah 13:5 | … I am no prophet, I am an **husbandman**; for man taught me to keep … | farmer |
+| 2 Esdras 8:41 | For as the **husbandman** soweth much seed upon the ground, … | farmer |
+| 2 Esdras 8:43 | Like as the **husbandman’s** seed perisheth, if it come not … | farmer’s |
+| 2 Esdras 8:44 | … all things, and likened him unto the **husbandman’s** seed. | farmer’s |
+| 2 Esdras 9:17 | … also is the work; and as the **husbandman** is himself, so is his husbandry … | farmer |
+| Wisdom 17:17 | For whether he were **husbandman**, or shepherd, or a labourer in … | farmer |
+| Matthew 21:33 | … a tower, and let it out to **husbandmen**, and went into a far country: | farmers |
+| Matthew 21:34 | … near, he sent his servants to the **husbandmen**, that they might receive the fruits … | farmers |
+| Matthew 21:35 | And the **husbandmen** took his servants, and beat one, … | farmers |
+| Matthew 21:38 | But when the **husbandmen** saw the son, they said among … | farmers |
+| Matthew 21:40 | … cometh, what will he do unto those **husbandmen**? | farmers |
+| Matthew 21:41 | … will let out his vineyard unto other **husbandmen**, which shall render him the fruits … | farmers |
+| Mark 12:1 | … a tower, and let it out to **husbandmen**, and went into a far country. | farmers |
+| Mark 12:2 | … at the season he sent to the **husbandmen** a servant, that he might receive … | farmers |
+| Mark 12:2 | … servant, that he might receive from the **husbandmen** of the fruit of the vineyard. | farmers |
+| Mark 12:7 | But those **husbandmen** said among themselves, This is the … | farmers |
+| Mark 12:9 | … do? he will come and destroy the **husbandmen**, and will give the vineyard unto … | farmers |
+| Luke 20:9 | … a vineyard, and let it forth to **husbandmen**, and went into a far country … | farmers |
+| Luke 20:10 | … season he sent a servant to the **husbandmen**, that they should give him of … | farmers |
+| Luke 20:10 | … the fruit of the vineyard: but the **husbandmen** beat him, and sent him away … | farmers |
+| Luke 20:14 | But when the **husbandmen** saw him, they reasoned among themselves, … | farmers |
+| Luke 20:16 | He shall come and destroy these **husbandmen**, and shall give the vineyard to … | farmers |
+| John 15:1 | … true vine, and my Father is the **husbandman**. | vinedresser |
+| 2 Timothy 2:6 | The **husbandman** that laboureth must be first partaker … | farmer |
+| James 5:7 | … the coming of the Lord. Behold, the **husbandman** waiteth for the precious fruit of … | farmer |
+
 ## Charity (29)
 
 | Place | King James | Shown as |
@@ -660,6 +1289,123 @@
 | Jude 1:12 | These are spots in your feasts of **charity**, when they feast with you, feeding … | love |
 | Revelation 2:19 | I know thy works, and **charity**, and service, and faith, and thy … | love |
 
+## Kine (25)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 32:15 | Thirty milch camels with their colts, forty **kine**, and ten bulls, twenty she asses, … | cows |
+| Genesis 41:2 | … out of the river seven well favoured **kine** and fatfleshed; and they fed in … | cows |
+| Genesis 41:3 | And, behold, seven other **kine** came up after them out of … | cows |
+| Genesis 41:3 | … and leanfleshed; and stood by the other **kine** upon the brink of the river. | cows |
+| Genesis 41:4 | And the ill favoured and leanfleshed **kine** did eat up the seven well … | cows |
+| Genesis 41:4 | … up the seven well favoured and fat **kine**. So Pharaoh awoke. | cows |
+| Genesis 41:18 | … came up out of the river seven **kine**, fatfleshed and well favoured; and they … | cows |
+| Genesis 41:19 | And, behold, seven other **kine** came up after them, poor and … | cows |
+| Genesis 41:20 | And the lean and the ill favoured **kine** did eat up the first seven … | cows |
+| Genesis 41:20 | … did eat up the first seven fat **kine**: | cows |
+| Genesis 41:26 | The seven good **kine** are seven years; and the seven … | cows |
+| Genesis 41:27 | And the seven thin and ill favoured **kine** that came up after them are … | cows |
+| Deuteronomy 7:13 | … and thine oil, the increase of thy **kine**, and the flocks of thy sheep, … | cows |
+| Deuteronomy 28:4 | … of thy cattle, the increase of thy **kine**, and the flocks of thy sheep. | cows |
+| Deuteronomy 28:18 | … of thy land, the increase of thy **kine**, and the flocks of thy sheep. | cows |
+| Deuteronomy 28:51 | … or oil, or the increase of thy **kine**, or flocks of thy sheep, until … | cows |
+| Deuteronomy 32:14 | Butter of **kine**, and milk of sheep, with fat … | cows |
+| 1 Samuel 6:7 | … a new cart, and take two milch **kine**, on which there hath come no … | cows |
+| 1 Samuel 6:7 | … hath come no yoke, and tie the **kine** to the cart, and bring their … | cows |
+| 1 Samuel 6:10 | … men did so; and took two milch **kine**, and tied them to the cart, … | cows |
+| 1 Samuel 6:12 | And the **kine** took the straight way to the … | cows |
+| 1 Samuel 6:14 | … wood of the cart, and offered the **kine** a burnt offering unto the LORD. | cows |
+| 2 Samuel 17:29 | … and butter, and sheep, and cheese of **kine**, for David, and for the people … | cows |
+| Amos 4:1 | Hear this word, ye **kine** of Bashan, that are in the … | cows |
+| Sirach 38:26 | … furrows; and is diligent to give the **kine** fodder. | cows |
+
+## Usury (24)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Exodus 22:25 | … usurer, neither shalt thou lay upon him **usury**. | interest |
+| Leviticus 25:36 | Take thou no **usury** of him, or increase: but fear … | interest |
+| Leviticus 25:37 | … shalt not give him thy money upon **usury**, nor lend him thy victuals for … | interest |
+| Deuteronomy 23:19 | Thou shalt not lend upon **usury** to thy brother; usury of money, … | interest |
+| Deuteronomy 23:19 | … not lend upon usury to thy brother; **usury** of money, usury of victuals, usury … | interest |
+| Deuteronomy 23:19 | … usury to thy brother; usury of money, **usury** of victuals, usury of any thing … | interest |
+| Deuteronomy 23:19 | … brother; usury of money, usury of victuals, **usury** of any thing that is lent … | interest |
+| Deuteronomy 23:19 | … of any thing that is lent upon **usury**: | interest |
+| Deuteronomy 23:20 | Unto a stranger thou mayest lend upon **usury**; but unto thy brother thou shalt … | interest |
+| Deuteronomy 23:20 | … thy brother thou shalt not lend upon **usury**: that the LORD thy God may … | interest |
+| Nehemiah 5:7 | … rulers, and said unto them, Ye exact **usury**, every one of his brother. And … | interest |
+| Nehemiah 5:10 | … pray you, let us leave off this **usury**. | interest |
+| Psalm 15:5 | … that putteth not out his money to **usury**, nor taketh reward against the innocent. … | interest |
+| Proverbs 28:8 | He that by **usury** and unjust gain increaseth his substance, … | interest |
+| Isaiah 24:2 | … the borrower; as with the taker of **usury**, so with the giver of usury … | interest |
+| Isaiah 24:2 | … of usury, so with the giver of **usury** to him. | interest |
+| Jeremiah 15:10 | … whole earth! I have neither lent on **usury**, nor men have lent to me … | interest |
+| Jeremiah 15:10 | … nor men have lent to me on **usury**; yet every one of them doth … | interest |
+| Ezekiel 18:8 | He that hath not given forth upon **usury**, neither hath taken any increase, that … | interest |
+| Ezekiel 18:13 | Hath given forth upon **usury**, and hath taken increase: shall he … | interest |
+| Ezekiel 18:17 | … from the poor, that hath not received **usury** nor increase, hath executed my judgments, … | interest |
+| Ezekiel 22:12 | … gifts to shed blood; thou hast taken **usury** and increase, and thou hast greedily … | interest |
+| Matthew 25:27 | … I should have received mine own with **usury**. | interest |
+| Luke 19:23 | … I might have required mine own with **usury**? | interest |
+
+## Froward (24)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Deuteronomy 32:20 | … shall be: for they are a very **froward** generation, children in whom is no … | perverse |
+| Job 5:13 | … own craftiness: and the counsel of the **froward** is carried headlong. | perverse |
+| Psalm 101:4 | A **froward** heart shall depart from me: I … | perverse |
+| Proverbs 2:12 | … evil man, from the man that speaketh **froward** things; | perverse |
+| Proverbs 2:14 | … to do evil, and delight in the **frowardness** of the wicked; | perversity |
+| Proverbs 2:15 | Whose ways are crooked, and they **froward** in their paths: | perverse |
+| Proverbs 3:32 | For the **froward** is abomination to the LORD: but … | perverse |
+| Proverbs 4:24 | Put away from thee a **froward** mouth, and perverse lips put far … | crooked |
+| Proverbs 6:12 | … person, a wicked man, walketh with a **froward** mouth. | perverse |
+| Proverbs 6:14 | **Frowardness** is in his heart, he deviseth … | Perversity |
+| Proverbs 8:8 | … mouth are in righteousness; there is nothing **froward** or perverse in them. | crooked |
+| Proverbs 8:13 | … arrogancy, and the evil way, and the **froward** mouth, do I hate. | perverse |
+| Proverbs 10:31 | … the just bringeth forth wisdom: but the **froward** tongue shall be cut out. | perverse |
+| Proverbs 10:32 | … but the mouth of the wicked speaketh **frowardness**. | perversity |
+| Proverbs 11:20 | They that are of a **froward** heart are abomination to the LORD: … | perverse |
+| Proverbs 16:28 | A **froward** man soweth strife: and a whisperer … | perverse |
+| Proverbs 16:30 | He shutteth his eyes to devise **froward** things: moving his lips he bringeth … | perverse |
+| Proverbs 17:20 | He that hath a **froward** heart findeth no good: and he … | crooked |
+| Proverbs 21:8 | The way of man is **froward** and strange: but as for the … | perverse |
+| Proverbs 22:5 | … snares are in the way of the **froward**: he that doth keep his soul … | perverse |
+| Isaiah 57:17 | … and was wroth, and he went on **frowardly** in the way of his heart. | perversely |
+| Wisdom 1:3 | For **froward** thoughts separate from God: and his … | perverse |
+| Sirach 36:20 | A **froward** heart causeth heaviness: but a man … | perverse |
+| 1 Peter 2:18 | … good and gentle, but also to the **froward**. | harsh |
+
+## Room (24)
+
+| Place | King James | Shown as |
+|---|---|---|
+| 2 Samuel 19:13 | … the host before me continually in the **room** of Joab. | place |
+| 1 Kings 2:35 | … Benaiah the son of Jehoiada in his **room** over the host: and Zadok the … | place |
+| 1 Kings 2:35 | … priest did the king put in the **room** of Abiathar. | place |
+| 1 Kings 5:1 | … they had anointed him king in the **room** of his father: for Hiram was … | place |
+| 1 Kings 5:5 | … will set upon thy throne in thy **room**, he shall build an house unto … | place |
+| 1 Kings 8:20 | … and I am risen up in the **room** of David my father, and sit … | place |
+| 1 Kings 19:16 | … thou anoint to be prophet in thy **room**. | place |
+| 1 Kings 20:24 | … his place, and put captains in their **rooms**: | places |
+| 2 Kings 15:25 | … he killed him, and reigned in his **room**. | place |
+| 2 Kings 23:34 | … the son of Josiah king in the **room** of Josiah his father, and turned … | place |
+| 1 Chronicles 4:41 | … unto this day, and dwelt in their **rooms**: because there was pasture there for … | places |
+| 2 Chronicles 6:10 | … for I am risen up in the **room** of David my father, and am … | place |
+| 2 Chronicles 26:1 | … old, and made him king in the **room** of his father Amaziah. | place |
+| Psalm 31:8 | … hast set my feet in a large **room**. | place |
+| Matthew 2:22 | … Archelaus did reign in Judea in the **room** of his father Herod, he was … | place |
+| Matthew 23:6 | And love the uppermost **rooms** at feasts, and the chief seats … | places |
+| Mark 12:39 | … seats in the synagogues, and the uppermost **rooms** at feasts: | places |
+| Luke 14:7 | … marked how they chose out the chief **rooms**; saying unto them, | places |
+| Luke 14:8 | … wedding, sit not down in the highest **room**; lest a more honourable man than … | place |
+| Luke 14:9 | … begin with shame to take the lowest **room**. | place |
+| Luke 14:10 | … go and sit down in the lowest **room**; that when he that bade thee … | place |
+| Luke 20:46 | … seats in the synagogues, and the chief **rooms** at feasts; | places |
+| Acts 24:27 | … two years Porcius Festus came into Felix’ **room**: and Felix, willing to shew the … | place |
+| 1 Corinthians 14:16 | … spirit, how shall he that occupieth the **room** of the unlearned say Amen at … | place |
+
 ## Conversation (24)
 
 | Place | King James | Shown as |
@@ -689,6 +1435,60 @@
 | 2 Peter 2:7 | … delivered just Lot, vexed with the filthy **conversation** of the wicked: | conduct |
 | 2 Peter 3:11 | … ought ye to be in all holy **conversation** and godliness, | conduct |
 
+## Seethe (22)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 25:29 | And Jacob **sod** pottage: and Esau came from the … | boiled |
+| Exodus 12:9 | Eat not of it raw, nor **sodden** at all with water, but roast … | boiled |
+| Exodus 16:23 | … which ye will bake to day, and **seethe** that ye will seethe; and that … | boil |
+| Exodus 16:23 | … to day, and seethe that ye will **seethe**; and that which remaineth over lay … | boil |
+| Exodus 23:19 | … the LORD thy God. Thou shalt not **seethe** a kid in his mother’s milk. | boil |
+| Exodus 29:31 | … take the ram of the consecration, and **seethe** his flesh in the holy place. | boil |
+| Exodus 34:26 | … the LORD thy God. Thou shalt not **seethe** a kid in his mother’s milk. | boil |
+| Leviticus 6:28 | But the earthen vessel wherein it is **sodden** shall be broken: and if it … | boiled |
+| Leviticus 6:28 | … shall be broken: and if it be **sodden** in a brasen pot, it shall … | boiled |
+| Numbers 6:19 | And the priest shall take the **sodden** shoulder of the ram, and one … | boiled |
+| Deuteronomy 14:21 | … the LORD thy God. Thou shalt not **seethe** a kid in his mother’s milk. | boil |
+| 1 Samuel 2:13 | … servant came, while the flesh was in **seething**, with a fleshhook of three teeth … | boiling |
+| 1 Samuel 2:15 | … the priest; for he will not have **sodden** flesh of thee, but raw. | boiled |
+| 2 Kings 4:38 | … servant, Set on the great pot, and **seethe** pottage for the sons of the … | boil |
+| 2 Chronicles 35:13 | … the ordinance: but the other holy offerings **sod** they in pots, and in caldrons, … | boiled |
+| Job 41:20 | … nostrils goeth smoke, as out of a **seething** pot or caldron. | boiling |
+| Jeremiah 1:13 | … thou? And I said, I see a **seething** pot; and the face thereof is … | boiling |
+| Lamentations 4:10 | The hands of the pitiful women have **sodden** their own children: they were their … | boiled |
+| Ezekiel 24:5 | … make it boil well, and let them **seethe** the bones of it therein. | boil |
+| Zechariah 14:21 | … shall come and take of them, and **seethe** therein: and in that day there … | boil |
+| 1 Esdras 1:12 | … as appertaineth: as for the sacrifices, they **sod** them in brass pots and pans … | boiled |
+| Bel and the Dragon 1:27 | … pitch, and fat, and hair, and did **seethe** them together, and made lumps thereof: … | boil |
+
+## Tabret, timbrel (22)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 31:27 | … away with mirth, and with songs, with **tabret**, and with harp? | tambourine |
+| Exodus 15:20 | … prophetess, the sister of Aaron, took a **timbrel** in her hand; and all the … | tambourine |
+| Exodus 15:20 | … the women went out after her with **timbrels** and with dances. | tambourines |
+| Judges 11:34 | … daughter came out to meet him with **timbrels** and with dances: and she was … | tambourines |
+| 1 Samuel 10:5 | … high place with a psaltery, and a **tabret**, and a pipe, and a harp, … | tambourine |
+| 1 Samuel 18:6 | … and dancing, to meet king Saul, with **tabrets**, with joy, and with instruments of … | tambourines |
+| 2 Samuel 6:5 | … on harps, and on psalteries, and on **timbrels**, and on cornets, and on cymbals. | tambourines |
+| 1 Chronicles 13:8 | … with harps, and with psalteries, and with **timbrels**, and with cymbals, and with trumpets. | tambourines |
+| Job 17:6 | … people; and aforetime I was as a **tabret**. | tambourine |
+| Job 21:12 | They take the **timbrel** and harp, and rejoice at the … | tambourine |
+| Psalm 68:25 | … among them were the damsels playing with **timbrels**. | tambourines |
+| Psalm 81:2 | Take a psalm, and bring hither the **timbrel**, the pleasant harp with the psaltery. | tambourine |
+| Psalm 149:3 | … them sing praises unto him with the **timbrel** and harp. | tambourine |
+| Psalm 150:4 | Praise him with the **timbrel** and dance: praise him with stringed … | tambourine |
+| Isaiah 5:12 | And the harp, and the viol, the **tabret**, and pipe, and wine, are in … | tambourine |
+| Isaiah 24:8 | The mirth of **tabrets** ceaseth, the noise of them that … | tambourines |
+| Isaiah 30:32 | … lay upon him, it shall be with **tabrets** and harps: and in battles of … | tambourines |
+| Jeremiah 31:4 | … thou shalt again be adorned with thy **tabrets**, and shalt go forth in the … | tambourines |
+| Ezekiel 28:13 | … carbuncle, and gold: the workmanship of thy **tabrets** and of thy pipes was prepared … | tambourines |
+| 1 Esdras 5:2 | … to Jerusalem safely, and with musical instruments **tabrets** and flutes. | tambourines |
+| Judith 3:7 | … them with garlands, with dances, and with **timbrels**. | tambourines |
+| Judith 16:2 | … Judith said, Begin unto my God with **timbrels**, sing unto my Lord with cymbals: … | tambourines |
+
 ## Prevent (22)
 
 | Place | King James | Shown as |
@@ -716,6 +1516,173 @@
 | Matthew 17:25 | … he was come into the house, Jesus **prevented** him, saying, What thinkest thou, Simon? … | anticipated |
 | 1 Thessalonians 4:15 | … the coming of the Lord shall not **prevent** them which are asleep. | precede |
 
+## Charger (20)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Numbers 7:13 | And his offering was one silver **charger**, the weight thereof was an hundred … | platter |
+| Numbers 7:19 | He offered for his offering one silver **charger**, the weight whereof was an hundred … | platter |
+| Numbers 7:25 | His offering was one silver **charger**, the weight whereof was an hundred … | platter |
+| Numbers 7:31 | His offering was one silver **charger** of the weight of an hundred … | platter |
+| Numbers 7:37 | His offering was one silver **charger**, the weight whereof was an hundred … | platter |
+| Numbers 7:43 | His offering was one silver **charger** of the weight of an hundred … | platter |
+| Numbers 7:49 | His offering was one silver **charger**, the weight whereof was an hundred … | platter |
+| Numbers 7:55 | His offering was one silver **charger** of the weight of an hundred … | platter |
+| Numbers 7:61 | His offering was one silver **charger**, the weight whereof was an hundred … | platter |
+| Numbers 7:67 | His offering was one silver **charger**, the weight whereof was an hundred … | platter |
+| Numbers 7:73 | His offering was one silver **charger**, the weight whereof was an hundred … | platter |
+| Numbers 7:79 | His offering was one silver **charger**, the weight whereof was an hundred … | platter |
+| Numbers 7:84 | … anointed, by the princes of Israel: twelve **chargers** of silver, twelve silver bowls, twelve … | platters |
+| Numbers 7:85 | Each **charger** of silver weighing an hundred and … | platter |
+| Ezra 1:9 | … this is the number of them: thirty **chargers** of gold, a thousand chargers of … | platters |
+| Ezra 1:9 | … them: thirty chargers of gold, a thousand **chargers** of silver, nine and twenty knives, | platters |
+| Matthew 14:8 | … me here John Baptist’s head in a **charger**. | platter |
+| Matthew 14:11 | And his head was brought in a **charger**, and given to the damsel: and … | platter |
+| Mark 6:25 | … give me by and by in a **charger** the head of John the Baptist. | platter |
+| Mark 6:28 | And brought his head in a **charger**, and gave it to the damsel: … | platter |
+
+## Communicate (16)
+
+| Place | King James | Shown as |
+|---|---|---|
+| 2 Kings 9:11 | … them, Ye know the man, and his **communication**. | talk |
+| Wisdom 7:13 | I learned diligently, and do **communicate** her liberally: I do not hide … | share |
+| Sirach 9:15 | … be with the wise, and all thy **communication** in the law of the most … | conversation |
+| Sirach 13:11 | … not his many words: for with much **communication** will he tempt thee, and smiling … | conversation |
+| 2 Maccabees 5:20 | … that happened to the nation, did afterward **communicate** in the benefits sent from the … | share |
+| Matthew 5:37 | But let your **communication** be, Yea, yea; Nay, nay: for … | speech |
+| Luke 24:17 | … he said unto them, What manner of **communications** are these that ye have one … | conversations |
+| 1 Corinthians 15:33 | Be not deceived: evil **communications** corrupt good manners. | conversations |
+| Galatians 6:6 | … him that is taught in the word **communicate** unto him that teacheth in all … | share |
+| Ephesians 4:29 | Let no corrupt **communication** proceed out of your mouth, but … | talk |
+| Philippians 4:14 | … ye have well done, that ye did **communicate** with my affliction. | share |
+| Philippians 4:15 | … when I departed from Macedonia, no church **communicated** with me as concerning giving and … | shared |
+| Colossians 3:8 | … all these; anger, wrath, malice, blasphemy, filthy **communication** out of your mouth. | talk |
+| 1 Timothy 6:18 | … good works, ready to distribute, willing to **communicate**; | share |
+| Philemon 1:6 | That the **communication** of thy faith may become effectual … | sharing |
+| Hebrews 13:16 | But to do good and to **communicate** forget not: for with such sacrifices … | share |
+
+## Careful (14)
+
+| Place | King James | Shown as |
+|---|---|---|
+| 2 Kings 4:13 | … now unto her, Behold, thou hast been **careful** for us with all this care; … | concerned |
+| Jeremiah 17:8 | … shall be green; and shall not be **careful** in the year of drought, neither … | anxious |
+| Ezekiel 12:18 | … drink thy water with trembling and with **carefulness**; | anxiety |
+| Ezekiel 12:19 | … Israel; They shall eat their bread with **carefulness**, and drink their water with astonishment, … | anxiety |
+| Daniel 3:16 | … the king, O Nebuchadnezzar, we are not **careful** to answer thee in this matter. | concerned |
+| Micah 1:12 | For the inhabitant of Maroth waited **carefully** for good: but evil came down … | anxiously |
+| Sirach 30:24 | Envy and wrath shorten the life, and **carefulness** bringeth age before the time. | anxiety |
+| Luke 10:41 | … said unto her, Martha, Martha, thou art **careful** and troubled about many things: | anxious |
+| 1 Corinthians 7:32 | But I would have you without **carefulness**. He that is unmarried careth for … | anxiety |
+| 2 Corinthians 7:11 | … ye sorrowed after a godly sort, what **carefulness** it wrought in you, yea, what … | earnestness |
+| Philippians 2:28 | I sent him therefore the more **carefully**, that, when ye see him again, … | eagerly |
+| Philippians 4:6 | Be **careful** for nothing; but in every thing … | anxious |
+| Philippians 4:10 | … hath flourished again; wherein ye were also **careful**, but ye lacked opportunity. | concerned |
+| Hebrews 12:17 | … place of repentance, though he sought it **carefully** with tears. | earnestly |
+
+## Straitly (13)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 43:7 | And they said, The man asked us **straitly** of our state, and of our … | closely |
+| Exodus 13:19 | … of Joseph with him: for he had **straitly** sworn the children of Israel, saying, … | strictly |
+| Joshua 6:1 | Now Jericho was **straitly** shut up because of the children … | tightly |
+| 1 Samuel 14:28 | … of the people, and said, Thy father **straitly** charged the people with an oath, … | strictly |
+| Wisdom 17:16 | So then whosoever there fell down was **straitly** kept, shut up in a prison … | closely |
+| Sirach 26:10 | … thy daughter be shameless, keep her in **straitly**, lest she abuse herself through overmuch … | strictly |
+| Matthew 9:30 | And their eyes were opened; and Jesus **straitly** charged them, saying, See that no … | strictly |
+| Mark 1:43 | And he **straitly** charged him, and forthwith sent him … | strictly |
+| Mark 3:12 | And he **straitly** charged them that they should not … | strictly |
+| Mark 5:43 | And he charged them **straitly** that no man should know it; … | strictly |
+| Luke 9:21 | And he **straitly** charged them, and commanded them to … | strictly |
+| Acts 4:17 | … no further among the people, let us **straitly** threaten them, that they speak henceforth … | severely |
+| Acts 5:28 | Saying, Did not we **straitly** command you that ye should not … | strictly |
+
+## Wist (13)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Exodus 16:15 | … to another, It is manna: for they **wist** not what it was. And Moses … | knew |
+| Exodus 34:29 | … came down from the mount, that Moses **wist** not that the skin of his … | knew |
+| Leviticus 5:17 | … the commandments of the LORD; though he **wist** it not, yet is he guilty, … | knew |
+| Leviticus 5:18 | … concerning his ignorance wherein he erred and **wist** it not, and it shall be … | knew |
+| Joshua 2:4 | … There came men unto me, but I **wist** not whence they were: | knew |
+| Joshua 8:14 | … time appointed, before the plain; but he **wist** not that there were liers in … | knew |
+| Judges 16:20 | … times before, and shake myself. And he **wist** not that the LORD was departed … | knew |
+| Mark 9:6 | For he **wist** not what to say; for they … | knew |
+| Mark 14:40 | … again, (for their eyes were heavy,) neither **wist** they what to answer him. | knew |
+| Luke 2:49 | … How is it that ye sought me? **wist** ye not that I must be … | knew |
+| John 5:13 | And he that was healed **wist** not who it was: for Jesus … | knew |
+| Acts 12:9 | … he went out, and followed him; and **wist** not that it was true which … | knew |
+| Acts 23:5 | Then said Paul, I **wist** not, brethren, that he was the … | knew |
+
+## Utter (13)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Ezekiel 40:31 | And the arches thereof were toward the **utter** court; and palm trees were upon … | outer |
+| Ezekiel 40:37 | And the posts thereof were toward the **utter** court; and palm trees were upon … | outer |
+| Ezekiel 42:1 | Then he brought me forth into the **utter** court, the way toward the north: … | outer |
+| Ezekiel 42:3 | … against the pavement which was for the **utter** court, was gallery against gallery in … | outer |
+| Ezekiel 42:7 | … without over against the chambers, toward the **utter** court on the forepart of the … | outer |
+| Ezekiel 42:8 | … of the chambers that were in the **utter** court was fifty cubits: and, lo, … | outer |
+| Ezekiel 42:9 | … as one goeth into them from the **utter** court. | outer |
+| Ezekiel 42:14 | … out of the holy place into the **utter** court, but there they shall lay … | outer |
+| Ezekiel 44:19 | And when they go forth into the **utter** court, even into the utter court … | outer |
+| Ezekiel 44:19 | … into the utter court, even into the **utter** court to the people, they shall … | outer |
+| Ezekiel 46:20 | … they bear them not out into the **utter** court, to sanctify the people. | outer |
+| Ezekiel 46:21 | Then he brought me forth into the **utter** court, and caused me to pass … | outer |
+| Ezekiel 47:2 | … me about the way without unto the **utter** gate by the way that looketh … | outer |
+
+## Wot (11)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 21:26 | And Abimelech said, I **wot** not who hath done this thing: … | know |
+| Genesis 39:8 | … unto his master’s wife, Behold, my master **wotteth** not what is with me in … | knows |
+| Genesis 44:15 | … deed is this that ye have done? **wot** ye not that such a man … | know |
+| Exodus 32:1 | … out of the land of Egypt, we **wot** not what is become of him. | know |
+| Exodus 32:23 | … out of the land of Egypt, we **wot** not what is become of him. | know |
+| Numbers 22:6 | … them out of the land: for I **wot** that he whom thou blessest is … | know |
+| Joshua 2:5 | … went out: whither the men went I **wot** not: pursue after them quickly; for … | know |
+| Acts 3:17 | And now, brethren, I **wot** that through ignorance ye did it, … | know |
+| Acts 7:40 | … out of the land of Egypt, we **wot** not what is become of him. | know |
+| Romans 11:2 | … cast away his people which he foreknew. **Wot** ye not what the scripture saith … | Know |
+| Philippians 1:22 | … labour: yet what I shall choose I **wot** not. | know |
+
+## Halt (11)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 32:31 | … the sun rose upon him, and he **halted** upon his thigh. | limped |
+| 1 Kings 18:21 | … all the people, and said, How long **halt** ye between two opinions? if the … | limp |
+| Psalm 38:17 | For I am ready to **halt**, and my sorrow is continually before … | stumble |
+| Jeremiah 20:10 | … it. All my familiars watched for my **halting**, saying, Peradventure he will be enticed, … | stumbling |
+| Micah 4:6 | … the LORD, will I assemble her that **halteth**, and I will gather her that … | limps |
+| Micah 4:7 | And I will make her that **halted** a remnant, and her that was … | limped |
+| Zephaniah 3:19 | … thee: and I will save her that **halteth**, and gather her that was driven … | limps |
+| Matthew 18:8 | … better for thee to enter into life **halt** or maimed, rather than having two … | lame |
+| Mark 9:45 | … it is better for thee to enter **halt** into life, than having two feet … | lame |
+| Luke 14:21 | … the poor, and the maimed, and the **halt**, and the blind. | lame |
+| John 5:3 | … great multitude of impotent folk, of blind, **halt**, withered, waiting for the moving of … | lame |
+
+## Demand (11)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Exodus 5:14 | … had set over them, were beaten, and **demanded**, Wherefore have ye not fulfilled your … | asked |
+| 2 Samuel 11:7 | … when Uriah was come unto him, David **demanded** of him how Joab did, and … | asked |
+| Job 38:3 | … loins like a man; for I will **demand** of thee, and answer thou me. | ask |
+| Job 40:7 | … loins now like a man: I will **demand** of thee, and declare thou unto … | ask |
+| Job 42:4 | … thee, and I will speak: I will **demand** of thee, and declare thou unto … | ask |
+| 1 Esdras 6:12 | … give knowledge unto thee by writing, we **demanded** of them who were the chief … | asked |
+| 2 Maccabees 15:3 | Then the most ungracious wretch **demanded**, if there were a Mighty one … | asked |
+| Matthew 2:4 | … and scribes of the people together, he **demanded** of them where Christ should be … | asked |
+| Luke 3:14 | And the soldiers likewise **demanded** of him, saying, And what shall … | asked |
+| Luke 17:20 | And when he was **demanded** of the Pharisees, when the kingdom … | asked |
+| Acts 21:33 | … to be bound with two chains; and **demanded** who he was, and what he … | asked |
+
 ## Carriage (11)
 
 | Place | King James | Shown as |
@@ -732,6 +1699,20 @@
 | 1 Maccabees 9:39 | … behold, there was much ado and great **carriage**: and the bridegroom came forth, and … | baggage |
 | Acts 21:15 | … after those days we took up our **carriages**, and went up to Jerusalem. | baggage |
 
+## Replenish (9)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 1:28 | … unto them, Be fruitful, and multiply, and **replenish** the earth, and subdue it: and … | fill |
+| Genesis 9:1 | … unto them, Be fruitful, and multiply, and **replenish** the earth. | fill |
+| Isaiah 2:6 | … the house of Jacob, because they be **replenished** from the east, and are soothsayers … | filled |
+| Isaiah 23:2 | … Zidon, that pass over the sea, have **replenished**. | filled |
+| Jeremiah 31:25 | … satiated the weary soul, and I have **replenished** every sorrowful soul. | filled |
+| Ezekiel 26:2 | … is turned unto me: I shall be **replenished**, now she is laid waste: | filled |
+| Ezekiel 27:25 | … thee in thy market: and thou wast **replenished**, and made very glorious in the … | filled |
+| Sirach 16:4 | … that hath understanding shall the city be **replenished**: but the kindred of the wicked … | filled |
+| Sirach 32:13 | … bless him that made thee, and hath **replenished** thee with his good things. | filled |
+
 ## Quick (9)
 
 | Place | King James | Shown as |
@@ -746,6 +1727,95 @@
 | Hebrews 4:12 | For the word of God is **quick**, and powerful, and sharper than any … | living |
 | 1 Peter 4:5 | … him that is ready to judge the **quick** and the dead. | living |
 
+## Post (9)
+
+| Place | King James | Shown as |
+|---|---|---|
+| 2 Chronicles 30:6 | So the **posts** went with the letters from the … | couriers |
+| 2 Chronicles 30:10 | So the **posts** passed from city to city through … | couriers |
+| Esther 3:13 | And the letters were sent by **posts** into all the king’s provinces, to … | couriers |
+| Esther 3:15 | The **posts** went out, being hastened by the … | couriers |
+| Esther 8:10 | … the king’s ring, and sent letters by **posts** on horseback, and riders on mules, … | couriers |
+| Esther 8:14 | So the **posts** that rode upon mules and camels … | couriers |
+| Job 9:25 | Now my days are swifter than a **post**: they flee away, they see no … | courier |
+| Jeremiah 51:31 | One **post** shall run to meet another, and … | courier |
+| Wisdom 5:9 | … away like a shadow, and as a **post** that hasted by; | courier |
+
+## Emerods (8)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Deuteronomy 28:27 | … the botch of Egypt, and with the **emerods**, and with the scab, and with … | tumours |
+| 1 Samuel 5:6 | … he destroyed them, and smote them with **emerods**, even Ashdod and the coasts thereof. | tumours |
+| 1 Samuel 5:9 | … both small and great, and they had **emerods** in their secret parts. | tumours |
+| 1 Samuel 5:12 | … that died not were smitten with the **emerods**: and the cry of the city … | tumours |
+| 1 Samuel 6:4 | … return to him? They answered, Five golden **emerods**, and five golden mice, according to … | tumours |
+| 1 Samuel 6:5 | Wherefore ye shall make images of your **emerods**, and images of your mice that … | tumours |
+| 1 Samuel 6:11 | … of gold and the images of their **emerods**. | tumours |
+| 1 Samuel 6:17 | And these are the golden **emerods** which the Philistines returned for a … | tumours |
+
+## Convenient (8)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Proverbs 30:8 | … poverty nor riches; feed me with food **convenient** for me: | fitting |
+| Sirach 10:23 | … man that hath understanding; neither is it **convenient** to magnify a sinful man. | fitting |
+| 1 Maccabees 14:34 | … there, and furnished them with all things **convenient** for the reparation thereof.) | suitable |
+| 2 Maccabees 4:19 | … upon the sacrifice, because it was not **convenient**, but to be reserved for other … | fitting |
+| 2 Maccabees 10:18 | … strong castles, having all manner of things **convenient** to sustain the siege, | suitable |
+| Romans 1:28 | … to do those things which are not **convenient**; | fitting |
+| Ephesians 5:4 | … foolish talking, nor jesting, which are not **convenient**: but rather giving of thanks. | fitting |
+| Philemon 1:8 | … Christ to enjoin thee that which is **convenient**, | fitting |
+
+## Tares (8)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Matthew 13:25 | … men slept, his enemy came and sowed **tares** among the wheat, and went his … | weeds |
+| Matthew 13:26 | … and brought forth fruit, then appeared the **tares** also. | weeds |
+| Matthew 13:27 | … thy field? from whence then hath it **tares**? | weeds |
+| Matthew 13:29 | … Nay; lest while ye gather up the **tares**, ye root up also the wheat … | weeds |
+| Matthew 13:30 | … the reapers, Gather ye together first the **tares**, and bind them in bundles to … | weeds |
+| Matthew 13:36 | … Declare unto us the parable of the **tares** of the field. | weeds |
+| Matthew 13:38 | … the children of the kingdom; but the **tares** are the children of the wicked … | weeds |
+| Matthew 13:40 | As therefore the **tares** are gathered and burned in the … | weeds |
+
+## Dearth (7)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Genesis 41:54 | And the seven years of **dearth** began to come, according as Joseph … | famine |
+| Genesis 41:54 | … according as Joseph had said: and the **dearth** was in all lands; but in … | famine |
+| 2 Kings 4:38 | … again to Gilgal: and there was a **dearth** in the land; and the sons … | famine |
+| 2 Chronicles 6:28 | If there be **dearth** in the land, if there be … | famine |
+| Nehemiah 5:3 | … we might buy corn, because of the **dearth**. | famine |
+| Acts 7:11 | Now there came a **dearth** over all the land of Egypt … | famine |
+| Acts 11:28 | … the spirit that there should be great **dearth** throughout all the world: which came … | famine |
+
+## Divers (7)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Deuteronomy 22:9 | Thou shalt not sow thy vineyard with **divers** seeds: lest the fruit of thy … | different |
+| Deuteronomy 22:11 | Thou shalt not wear a garment of **divers** sorts, as of woollen and linen … | different |
+| Deuteronomy 25:13 | Thou shalt not have in thy bag **divers** weights, a great and a small. | differing |
+| Deuteronomy 25:14 | Thou shalt not have in thine house **divers** measures, a great and a small. | differing |
+| Proverbs 20:10 | **Divers** weights, and divers measures, both of … | Differing |
+| Proverbs 20:10 | Divers weights, and **divers** measures, both of them are alike … | differing |
+| Proverbs 20:23 | **Divers** weights are an abomination unto the … | Differing |
+
+## Scrip (7)
+
+| Place | King James | Shown as |
+|---|---|---|
+| 1 Samuel 17:40 | … bag which he had, even in a **scrip**; and his sling was in his … | pouch |
+| Matthew 10:10 | Nor **scrip** for your journey, neither two coats, … | bag |
+| Mark 6:8 | … their journey, save a staff only; no **scrip**, no bread, no money in their … | bag |
+| Luke 9:3 | … nothing for your journey, neither staves, nor **scrip**, neither bread, neither money; neither have … | bag |
+| Luke 10:4 | Carry neither purse, nor **scrip**, nor shoes: and salute no man … | bag |
+| Luke 22:35 | … When I sent you without purse, and **scrip**, and shoes, lacked ye any thing? … | bag |
+| Luke 22:36 | … let him take it, and likewise his **scrip**: and he that hath no sword, … | bag |
+
 ## Let (6)
 
 | Place | King James | Shown as |
@@ -757,6 +1827,39 @@
 | 2 Thessalonians 2:7 | … doth already work: only he who now **letteth** will let, until he be taken … | restrains |
 | 2 Thessalonians 2:7 | … work: only he who now letteth will **let**, until he be taken out of … | restrain |
 
+## Presently (6)
+
+| Place | King James | Shown as |
+|---|---|---|
+| 1 Samuel 2:16 | … them not fail to burn the fat **presently**, and then take as much as … | immediately |
+| Proverbs 12:16 | A fool’s wrath is **presently** known: but a prudent man covereth … | immediately |
+| Sirach 9:13 | … fault, lest he take away thy life **presently**: remember that thou goest in the … | immediately |
+| Matthew 21:19 | … grow on thee henceforward for ever. And **presently** the fig tree withered away. | immediately |
+| Matthew 26:53 | … pray to my Father, and he shall **presently** give me more than twelve legions … | immediately |
+| Philippians 2:23 | Him therefore I hope to send **presently**, so soon as I shall see … | immediately |
+
+## Haply (6)
+
+| Place | King James | Shown as |
+|---|---|---|
+| 1 Samuel 14:30 | How much more, if **haply** the people had eaten freely to … | perhaps |
+| Mark 11:13 | … afar off having leaves, he came, if **haply** he might find any thing thereon: … | perhaps |
+| Luke 14:29 | Lest **haply**, after he hath laid the foundation, … | perhaps |
+| Acts 5:39 | … of God, ye cannot overthrow it; lest **haply** ye be found even to fight … | perhaps |
+| Acts 17:27 | That they should seek the Lord, if **haply** they might feel after him, and … | perhaps |
+| 2 Corinthians 9:4 | Lest **haply** if they of Macedonia come with … | perhaps |
+
+## Sometimes (6)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Wisdom 5:3 | … themselves, This was he, whom we had **sometimes** in derision, and a proverb of … | formerly |
+| Ephesians 2:13 | But now in Christ Jesus ye who **sometimes** were far off are made nigh … | formerly |
+| Ephesians 5:8 | For ye were **sometimes** darkness, but now are ye light … | formerly |
+| Colossians 1:21 | And you, that were **sometime** alienated and enemies in your mind … | formerly |
+| Titus 3:3 | For we ourselves also were **sometimes** foolish, disobedient, deceived, serving divers lusts … | formerly |
+| 1 Peter 3:20 | Which **sometime** were disobedient, when once the longsuffering … | formerly |
+
 ## Virtue (6)
 
 | Place | King James | Shown as |
@@ -767,3 +1870,78 @@
 | Mark 5:30 | And Jesus, immediately knowing in himself that **virtue** had gone out of him, turned … | power |
 | Luke 6:19 | … sought to touch him: for there went **virtue** out of him, and healed them … | power |
 | Luke 8:46 | … hath touched me: for I perceive that **virtue** is gone out of me. | power |
+
+## Mote (6)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Matthew 7:3 | And why beholdest thou the **mote** that is in thy brother’s eye, … | speck |
+| Matthew 7:4 | … thy brother, Let me pull out the **mote** out of thine eye; and, behold, … | speck |
+| Matthew 7:5 | … thou see clearly to cast out the **mote** out of thy brother’s eye. | speck |
+| Luke 6:41 | And why beholdest thou the **mote** that is in thy brother’s eye, … | speck |
+| Luke 6:42 | … brother, Brother, let me pull out the **mote** that is in thine eye, when … | speck |
+| Luke 6:42 | … thou see clearly to pull out the **mote** that is in thy brother’s eye. | speck |
+
+## Lucre (5)
+
+| Place | King James | Shown as |
+|---|---|---|
+| 1 Samuel 8:3 | … in his ways, but turned aside after **lucre**, and took bribes, and perverted judgment. | gain |
+| 1 Timothy 3:3 | … wine, no striker, not greedy of filthy **lucre**; but patient, not a brawler, not … | gain |
+| 1 Timothy 3:8 | … to much wine, not greedy of filthy **lucre**; | gain |
+| Titus 1:7 | … wine, no striker, not given to filthy **lucre**; | gain |
+| 1 Peter 5:2 | … by constraint, but willingly; not for filthy **lucre**, but of a ready mind; | gain |
+
+## Gin (5)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Job 18:9 | The **gin** shall take him by the heel, … | trap |
+| Psalm 140:5 | … net by the wayside; they have set **gins** for me. Selah. | traps |
+| Psalm 141:9 | … they have laid for me, and the **gins** of the workers of iniquity. | traps |
+| Isaiah 8:14 | … both the houses of Israel, for a **gin** and for a snare to the … | trap |
+| Amos 3:5 | … a snare upon the earth, where no **gin** is for him? shall one take … | trap |
+
+## Press (5)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Mark 2:4 | … not come nigh unto him for the **press**, they uncovered the roof where he … | crowd |
+| Mark 5:27 | … had heard of Jesus, came in the **press** behind, and touched his garment. | crowd |
+| Mark 5:30 | … of him, turned him about in the **press**, and said, Who touched my clothes? | crowd |
+| Luke 8:19 | … could not come at him for the **press**. | crowd |
+| Luke 19:3 | … he was; and could not for the **press**, because he was little of stature. | crowd |
+
+## Allow (5)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Luke 11:48 | Truly ye bear witness that ye **allow** the deeds of your fathers: for … | approve |
+| Acts 24:15 | … hope toward God, which they themselves also **allow**, that there shall be a resurrection … | accept |
+| Romans 7:15 | For that which I do I **allow** not: for what I would, that … | approve |
+| Romans 14:22 | … not himself in that thing which he **alloweth**. | approves |
+| 1 Thessalonians 2:4 | But as we were **allowed** of God to be put in … | approved |
+
+## Bewray (4)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Proverbs 27:16 | … the ointment of his right hand, which **bewrayeth** itself. | reveals |
+| Proverbs 29:24 | … his own soul: he heareth cursing, and **bewrayeth** it not. | reveals |
+| Isaiah 16:3 | … midst of the noonday; hide the outcasts; **bewray** not him that wandereth. | betray |
+| Matthew 26:73 | … art one of them; for thy speech **bewrayeth** thee. | betrays |
+
+## Leasing (3)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Psalm 4:2 | … will ye love vanity, and seek after **leasing**? Selah. | lies |
+| Psalm 5:6 | Thou shalt destroy them that speak **leasing**: the LORD will abhor the bloody … | lies |
+| 2 Esdras 14:18 | … the time is fled far away, and **leasing** is hard at hand: for now … | lying |
+
+## Bruit (2)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Jeremiah 10:22 | Behold, the noise of the **bruit** is come, and a great commotion … | report |
+| Nahum 3:19 | … wound is grievous: all that hear the **bruit** of thee shall clap the hands … | report |

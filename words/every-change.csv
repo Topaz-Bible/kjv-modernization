@@ -333,7 +333,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1CH,28,21,31,thee,you,pronoun-thee-to-you
 1CH,28,21,57,thy,your,possessive-thy-to-your
 1CH,29,1,16,hath,has,verb-hath-to-has
-1CH,29,2,61,divers,diverse,spelling-divers-to-diverse
+1CH,29,2,61,divers,various,word-divers-to-various
 1CH,29,3,17,mine,my,possessive-mine-before-listed-word-to-my
 1CH,29,4,26,withal,with,spelling-withal-at-phrase-end-to-with
 1CH,29,10,15,thou,you,pronoun-thou-to-you
@@ -641,7 +641,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1CO,12,3,16,calleth,calls,verb-calleth-to-calls
 1CO,12,6,14,worketh,works,verb-worketh-to-works
 1CO,12,7,14,withal,with,spelling-withal-at-phrase-end-to-with
-1CO,12,10,17,divers,diverse,spelling-divers-to-diverse
+1CO,12,10,17,divers,various,word-divers-to-various
 1CO,12,11,4,worketh,works,verb-worketh-to-works
 1CO,12,12,8,hath,has,verb-hath-to-has
 1CO,12,18,3,hath,has,verb-hath-to-has
@@ -2322,7 +2322,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,11,9,28,thou,you,pronoun-thou-to-you
 1MA,11,9,29,shalt,shall,verb-shalt-to-shall
 1MA,11,9,32,thy,your,possessive-thy-to-your
-1MA,11,24,9,divers,diverse,spelling-divers-to-diverse
+1MA,11,24,9,divers,various,word-divers-to-various
 1MA,11,30,14,sendeth,sends,verb-sendeth-to-sends
 1MA,11,31,21,ye,you,pronoun-ye-to-you
 1MA,11,32,7,sendeth,sends,verb-sendeth-to-sends
@@ -4077,7 +4077,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CH,16,9,32,hast,have,verb-hast-to-have
 2CH,16,9,38,thou,you,pronoun-thou-to-you
 2CH,16,9,39,shalt,shall,verb-shalt-to-shall
-2CH,16,14,33,divers,diverse,spelling-divers-to-diverse
+2CH,16,14,33,divers,various,word-divers-to-various
 2CH,16,14,41,art,are,verb-art-to-are
 2CH,17,5,4,stablished,established,spelling-stablished-to-established
 2CH,17,18,9,an,a,article-an-to-a-before-consonant-sound
@@ -4188,7 +4188,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CH,20,37,17,thyself,yourself,pronoun-thyself-to-yourself
 2CH,20,37,22,hath,has,verb-hath-to-has
 2CH,20,37,24,thy,your,possessive-thy-to-your
-2CH,21,4,25,divers,diverse,spelling-divers-to-diverse
+2CH,21,4,25,divers,some,divers-some-2ch-21-4-25
 2CH,21,12,14,saith,says,verb-saith-to-says
 2CH,21,12,20,thy,your,possessive-thy-to-your
 2CH,21,12,23,thou,you,pronoun-thou-to-you
@@ -4304,7 +4304,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CH,30,8,23,hath,has,verb-hath-to-has
 2CH,30,9,3,ye,you,pronoun-ye-to-you
 2CH,30,9,51,ye,you,pronoun-ye-to-you
-2CH,30,11,2,divers,diverse,spelling-divers-to-diverse
+2CH,30,11,2,divers,some,divers-some-2ch-30-11-2
 2CH,30,19,2,prepareth,prepares,verb-prepareth-to-prepares
 2CH,30,22,3,spake,spoke,verb-spake-to-spoke
 2CH,31,1,20,brake,broke,verb-brake-to-broke
@@ -4634,7 +4634,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2ES,2,17,13,saith,says,verb-saith-to-says
 2ES,2,18,2,thy,your,possessive-thy-to-your
 2ES,2,18,21,thee,you,pronoun-thee-to-you
-2ES,2,18,26,divers,diverse,spelling-divers-to-diverse
+2ES,2,18,26,divers,various,word-divers-to-various
 2ES,2,19,24,thy,your,possessive-thy-to-your
 2ES,2,22,7,thy,your,possessive-thy-to-your
 2ES,2,23,2,thou,you,pronoun-thou-to-you
@@ -5066,7 +5066,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2ES,6,42,24,thou,you,pronoun-thou-to-you
 2ES,6,42,45,thee,you,pronoun-thee-to-you
 2ES,6,43,5,thy,your,possessive-thy-to-your
-2ES,6,44,12,divers,diverse,spelling-divers-to-diverse
+2ES,6,44,12,divers,various,word-divers-to-various
 2ES,6,45,5,thou,you,pronoun-thou-to-you
 2ES,6,45,6,commandedst,commanded,verb-commandedst-to-commanded
 2ES,6,46,2,gavest,gave,verb-gavest-to-gave
@@ -6720,12 +6720,12 @@ book,chapter,verse,word,kjv,modernized,rule
 2MA,12,2,4,governours,governors,spelling-governours-to-governors
 2MA,12,6,32,thither,there,direction-thither-to-there
 2MA,12,10,7,thence,there,direction-thence-after-from-to-there
-2MA,12,13,25,divers,diverse,spelling-divers-to-diverse
+2MA,12,13,25,divers,various,word-divers-to-various
 2MA,12,17,5,thence,there,direction-thence-after-from-to-there
 2MA,12,18,22,thence,there,direction-thence-after-from-to-there
 2MA,12,20,22,an,a,article-an-to-a-before-consonant-sound
 2MA,12,22,24,seeth,sees,verb-seeth-to-sees
-2MA,12,27,28,divers,diverse,spelling-divers-to-diverse
+2MA,12,27,28,divers,various,word-divers-to-various
 2MA,12,28,16,breaketh,breaks,verb-breaketh-to-breaks
 2MA,12,29,2,thence,there,direction-thence-after-from-to-there
 2MA,12,29,8,lieth,lies,verb-lieth-to-lies
@@ -6761,7 +6761,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2MA,15,15,19,spake,spoke,verb-spake-to-spoke
 2MA,15,16,12,thou,you,pronoun-thou-to-you
 2MA,15,16,13,shalt,shall,verb-shalt-to-shall
-2MA,15,21,10,divers,diverse,spelling-divers-to-diverse
+2MA,15,21,10,divers,various,word-divers-to-various
 2MA,15,21,32,worketh,works,verb-worketh-to-works
 2MA,15,21,37,cometh,comes,verb-cometh-to-comes
 2MA,15,21,45,seemeth,seems,verb-seemeth-to-seems
@@ -7238,8 +7238,8 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,13,13,41,thee,you,pronoun-thee-to-you
 2SA,13,16,22,thou,you,pronoun-thou-to-you
 2SA,13,16,23,didst,did,verb-didst-to-did
-2SA,13,18,7,divers,diverse,spelling-divers-to-diverse
-2SA,13,19,13,divers,diverse,spelling-divers-to-diverse
+2SA,13,18,7,divers,various,word-divers-to-various
+2SA,13,19,13,divers,various,word-divers-to-various
 2SA,13,20,8,Hath,Has,verb-hath-to-has
 2SA,13,20,10,thy,your,possessive-thy-to-your
 2SA,13,20,14,thee,you,pronoun-thee-to-you
@@ -7782,7 +7782,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2TI,2,19,13,knoweth,knows,verb-knoweth-to-knows
 2TI,2,19,23,nameth,names,verb-nameth-to-names
 2TI,3,4,3,highminded,high-minded,split-highminded
-2TI,3,6,22,divers,diverse,spelling-divers-to-diverse
+2TI,3,6,22,divers,various,word-divers-to-various
 2TI,3,10,2,thou,you,pronoun-thou-to-you
 2TI,3,10,3,hast,have,verb-hast-to-have
 2TI,3,14,3,thou,you,pronoun-thou-to-you
@@ -8266,7 +8266,7 @@ ACT,19,2,12,ye,you,pronoun-ye-to-you
 ACT,19,3,10,ye,you,pronoun-ye-to-you
 ACT,19,6,18,spake,spoke,verb-spake-to-spoke
 ACT,19,8,8,spake,spoke,verb-spake-to-spoke
-ACT,19,9,3,divers,diverse,spelling-divers-to-diverse
+ACT,19,9,3,divers,some,divers-some-act-19-9-3
 ACT,19,9,10,spake,spoke,verb-spake-to-spoke
 ACT,19,13,33,preacheth,preaches,verb-preacheth-to-preaches
 ACT,19,15,18,ye,you,pronoun-ye-to-you
@@ -11386,7 +11386,7 @@ DEU,22,8,29,thence,there,direction-thence-after-from-to-there
 DEU,22,9,1,Thou,You,pronoun-thou-to-you
 DEU,22,9,2,shalt,shall,verb-shalt-to-shall
 DEU,22,9,5,thy,your,possessive-thy-to-your
-DEU,22,9,8,divers,diverse,spelling-divers-to-diverse
+DEU,22,9,8,divers,diverse,divers-diverse-deu-22-9-8
 DEU,22,9,14,thy,your,possessive-thy-to-your
 DEU,22,9,17,thou,you,pronoun-thou-to-you
 DEU,22,9,18,hast,have,verb-hast-to-have
@@ -11395,7 +11395,7 @@ DEU,22,10,1,Thou,You,pronoun-thou-to-you
 DEU,22,10,2,shalt,shall,verb-shalt-to-shall
 DEU,22,11,1,Thou,You,pronoun-thou-to-you
 DEU,22,11,2,shalt,shall,verb-shalt-to-shall
-DEU,22,11,8,divers,diverse,spelling-divers-to-diverse
+DEU,22,11,8,divers,diverse,divers-diverse-deu-22-11-8
 DEU,22,12,1,Thou,You,pronoun-thou-to-you
 DEU,22,12,2,shalt,shall,verb-shalt-to-shall
 DEU,22,12,4,thee,you,pronoun-thee-to-you
@@ -11646,11 +11646,11 @@ DEU,25,12,8,thine,your,possessive-thine-default-to-your
 DEU,25,13,1,Thou,You,pronoun-thou-to-you
 DEU,25,13,2,shalt,shall,verb-shalt-to-shall
 DEU,25,13,6,thy,your,possessive-thy-to-your
-DEU,25,13,8,divers,diverse,spelling-divers-to-diverse
+DEU,25,13,8,divers,diverse,divers-diverse-deu-25-13-8
 DEU,25,14,1,Thou,You,pronoun-thou-to-you
 DEU,25,14,2,shalt,shall,verb-shalt-to-shall
 DEU,25,14,6,thine,your,possessive-thine-default-to-your
-DEU,25,14,8,divers,diverse,spelling-divers-to-diverse
+DEU,25,14,8,divers,diverse,divers-diverse-deu-25-14-8
 DEU,25,15,2,thou,you,pronoun-thou-to-you
 DEU,25,15,3,shalt,shall,verb-shalt-to-shall
 DEU,25,15,15,shalt,shall,verb-shalt-to-shall
@@ -12614,7 +12614,7 @@ ECC,5,6,13,thou,you,pronoun-thou-to-you
 ECC,5,6,22,wherefore,why,wherefore-why-ecc-5-6-22
 ECC,5,6,28,thy,your,possessive-thy-to-your
 ECC,5,6,35,thine,your,possessive-thine-default-to-your
-ECC,5,7,13,divers,diverse,spelling-divers-to-diverse
+ECC,5,7,13,divers,various,word-divers-to-various
 ECC,5,7,17,thou,you,pronoun-thou-to-you
 ECC,5,8,2,thou,you,pronoun-thou-to-you
 ECC,5,8,3,seest,see,verb-seest-to-see
@@ -15339,7 +15339,7 @@ EZK,16,16,5,thou,you,pronoun-thou-to-you
 EZK,16,16,6,didst,did,verb-didst-to-did
 EZK,16,16,9,deckedst,decked,verb-deckedst-to-decked
 EZK,16,16,10,thy,your,possessive-thy-to-your
-EZK,16,16,14,divers,diverse,spelling-divers-to-diverse
+EZK,16,16,14,divers,various,word-divers-to-various
 EZK,16,16,17,playedst,played,verb-playedst-to-played
 EZK,16,17,1,Thou,You,pronoun-thou-to-you
 EZK,16,17,2,hast,have,verb-hast-to-have
@@ -15606,7 +15606,7 @@ EZK,16,63,29,hast,have,verb-hast-to-have
 EZK,16,63,31,saith,says,verb-saith-to-says
 EZK,17,3,4,saith,says,verb-saith-to-says
 EZK,17,3,14,longwinged,long-winged,split-longwinged
-EZK,17,3,20,divers,diverse,spelling-divers-to-diverse
+EZK,17,3,20,divers,various,word-divers-to-various
 EZK,17,4,17,traffick,traffic,spelling-traffick-to-traffic
 EZK,17,9,2,thou,you,pronoun-thou-to-you
 EZK,17,9,4,saith,says,verb-saith-to-says
@@ -19029,7 +19029,7 @@ HAG,2,23,21,saith,says,verb-saith-to-says
 HAG,2,23,27,thee,you,pronoun-thee-to-you
 HAG,2,23,35,thee,you,pronoun-thee-to-you
 HAG,2,23,36,saith,says,verb-saith-to-says
-HEB,1,1,8,divers,diverse,spelling-divers-to-diverse
+HEB,1,1,8,divers,various,word-divers-to-various
 HEB,1,1,10,spake,spoke,verb-spake-to-spoke
 HEB,1,2,1,Hath,Has,verb-hath-to-has
 HEB,1,2,14,hath,has,verb-hath-to-has
@@ -19066,7 +19066,7 @@ HEB,1,13,20,thine,your,possessive-thine-default-to-your
 HEB,1,13,22,thy,your,possessive-thy-to-your
 HEB,2,2,9,stedfast,steadfast,spelling-stedfast-to-steadfast
 HEB,2,2,18,recompence,recompense,spelling-recompence-to-recompense
-HEB,2,4,13,divers,diverse,spelling-divers-to-diverse
+HEB,2,4,13,divers,various,word-divers-to-various
 HEB,2,5,5,hath,has,verb-hath-to-has
 HEB,2,6,13,thou,you,pronoun-thou-to-you
 HEB,2,6,14,art,are,verb-art-to-are
@@ -19173,7 +19173,7 @@ HEB,8,13,19,waxeth,waxes,verb-waxeth-to-waxes
 HEB,9,2,18,shewbread,showbread,spelling-shewbread-to-showbread
 HEB,9,4,32,tables,tablets,tablet-g4109-heb-9-4-32
 HEB,9,5,10,mercyseat,mercy seat,split-mercyseat
-HEB,9,10,9,divers,diverse,spelling-divers-to-diverse
+HEB,9,10,9,divers,various,word-divers-to-various
 HEB,9,11,5,an,a,article-an-to-a-before-consonant-sound
 HEB,9,13,14,an,a,article-an-to-a-before-consonant-sound
 HEB,9,13,19,sanctifieth,sanctifies,verb-sanctifieth-to-sanctifies
@@ -19264,7 +19264,7 @@ HEB,13,5,14,ye,you,pronoun-ye-to-you
 HEB,13,5,18,hath,has,verb-hath-to-has
 HEB,13,5,24,thee,you,pronoun-thee-to-you
 HEB,13,5,27,thee,you,pronoun-thee-to-you
-HEB,13,9,6,divers,diverse,spelling-divers-to-diverse
+HEB,13,9,6,divers,various,word-divers-to-various
 HEB,13,11,22,without,outside,without-outside-heb-13-11-22
 HEB,13,12,15,without,outside,without-outside-heb-13-12-15
 HEB,13,13,8,without,outside,without-outside-heb-13-13-8
@@ -21638,7 +21638,7 @@ ISA,66,22,18,saith,says,verb-saith-to-says
 ISA,66,23,28,saith,says,verb-saith-to-says
 ISA,66,24,10,carcases,carcasses,spelling-carcases-to-carcasses
 JAS,1,2,8,ye,you,pronoun-ye-to-you
-JAS,1,2,11,divers,diverse,spelling-divers-to-diverse
+JAS,1,2,11,divers,various,word-divers-to-various
 JAS,1,3,9,worketh,works,verb-worketh-to-works
 JAS,1,4,9,ye,you,pronoun-ye-to-you
 JAS,1,5,13,giveth,gives,verb-giveth-to-gives
@@ -21868,9 +21868,9 @@ JDG,5,22,11,pransings,prancings,spelling-pransings-to-prancings
 JDG,5,22,13,pransings,prancings,spelling-pransings-to-prancings
 JDG,5,23,2,ye,you,pronoun-ye-to-you
 JDG,5,23,11,ye,you,pronoun-ye-to-you
-JDG,5,30,23,divers,diverse,spelling-divers-to-diverse
-JDG,5,30,28,divers,diverse,spelling-divers-to-diverse
-JDG,5,30,33,divers,diverse,spelling-divers-to-diverse
+JDG,5,30,23,divers,various,word-divers-to-various
+JDG,5,30,28,divers,various,word-divers-to-various
+JDG,5,30,33,divers,various,word-divers-to-various
 JDG,5,31,4,thine,your,possessive-thine-default-to-your
 JDG,5,31,21,goeth,goes,verb-goeth-to-goes
 JDG,6,4,14,thou,you,pronoun-thou-to-you
@@ -29368,7 +29368,7 @@ LUK,4,34,27,art,are,verb-art-to-are
 LUK,4,35,7,thy,your,possessive-thy-to-your
 LUK,4,36,7,spake,spoke,verb-spake-to-spoke
 LUK,4,36,22,commandeth,commands,verb-commandeth-to-commands
-LUK,4,40,14,divers,diverse,spelling-divers-to-diverse
+LUK,4,40,14,divers,various,word-divers-to-various
 LUK,4,41,12,Thou,You,pronoun-thou-to-you
 LUK,4,41,13,art,are,verb-art-to-are
 LUK,5,5,20,thy,your,possessive-thy-to-your
@@ -30158,7 +30158,7 @@ LUK,21,8,7,ye,you,pronoun-ye-to-you
 LUK,21,8,25,draweth,draws,verb-draweth-to-draws
 LUK,21,8,28,ye,you,pronoun-ye-to-you
 LUK,21,9,3,ye,you,pronoun-ye-to-you
-LUK,21,11,7,divers,diverse,spelling-divers-to-diverse
+LUK,21,11,7,divers,various,word-divers-to-various
 LUK,21,14,12,ye,you,pronoun-ye-to-you
 LUK,21,16,2,ye,you,pronoun-ye-to-you
 LUK,21,17,2,ye,you,pronoun-ye-to-you
@@ -30514,7 +30514,7 @@ MAT,4,10,25,thou,you,pronoun-thou-to-you
 MAT,4,11,4,leaveth,leaves,verb-leaveth-to-leaves
 MAT,4,19,3,saith,says,verb-saith-to-says
 MAT,4,21,5,thence,there,direction-thence-after-from-to-there
-MAT,4,24,20,divers,diverse,spelling-divers-to-diverse
+MAT,4,24,20,divers,various,word-divers-to-various
 MAT,4,24,35,lunatick,lunatic,spelling-lunatick-to-lunatic
 MAT,5,11,3,ye,you,pronoun-ye-to-you
 MAT,5,13,1,Ye,You,pronoun-ye-to-you
@@ -31367,7 +31367,7 @@ MAT,24,2,7,ye,you,pronoun-ye-to-you
 MAT,24,3,31,thy,your,possessive-thy-to-your
 MAT,24,6,2,ye,you,pronoun-ye-to-you
 MAT,24,6,13,ye,you,pronoun-ye-to-you
-MAT,24,7,21,divers,diverse,spelling-divers-to-diverse
+MAT,24,7,21,divers,various,word-divers-to-various
 MAT,24,9,15,ye,you,pronoun-ye-to-you
 MAT,24,15,2,ye,you,pronoun-ye-to-you
 MAT,24,15,22,readeth,reads,verb-readeth-to-reads
@@ -31803,7 +31803,7 @@ MRK,1,24,26,thou,you,pronoun-thou-to-you
 MRK,1,24,27,art,are,verb-art-to-are
 MRK,1,25,7,thy,your,possessive-thy-to-your
 MRK,1,27,25,commandeth,commands,verb-commandeth-to-commands
-MRK,1,34,9,divers,diverse,spelling-divers-to-diverse
+MRK,1,34,9,divers,various,word-divers-to-various
 MRK,1,37,15,thee,you,pronoun-thee-to-you
 MRK,1,40,20,thou,you,pronoun-thou-to-you
 MRK,1,40,21,wilt,will,verb-wilt-to-will
@@ -31997,7 +31997,7 @@ MRK,7,35,17,spake,spoke,verb-spake-to-spoke
 MRK,7,37,8,hath,has,verb-hath-to-has
 MRK,7,37,14,maketh,makes,verb-maketh-to-makes
 MRK,8,1,21,saith,says,verb-saith-to-says
-MRK,8,3,19,divers,diverse,spelling-divers-to-diverse
+MRK,8,3,19,divers,some,divers-some-mrk-8-3-19
 MRK,8,4,7,whence,where,direction-whence-after-from-to-where
 MRK,8,5,9,ye,you,pronoun-ye-to-you
 MRK,8,6,22,brake,broke,verb-brake-to-broke
@@ -32212,7 +32212,7 @@ MRK,13,2,7,Seest,See,verb-seest-to-see
 MRK,13,2,8,thou,you,pronoun-thou-to-you
 MRK,13,7,3,ye,you,pronoun-ye-to-you
 MRK,13,7,13,ye,you,pronoun-ye-to-you
-MRK,13,8,17,divers,diverse,spelling-divers-to-diverse
+MRK,13,8,17,divers,various,word-divers-to-various
 MRK,13,9,18,ye,you,pronoun-ye-to-you
 MRK,13,9,23,ye,you,pronoun-ye-to-you
 MRK,13,11,16,ye,you,pronoun-ye-to-you
@@ -34583,8 +34583,8 @@ PRO,20,2,18,sinneth,sins,verb-sinneth-to-sins
 PRO,20,7,4,walketh,walks,verb-walketh-to-walks
 PRO,20,8,4,sitteth,sits,verb-sitteth-to-sits
 PRO,20,8,10,scattereth,scatters,verb-scattereth-to-scatters
-PRO,20,10,1,Divers,Diverse,spelling-divers-to-diverse
-PRO,20,10,4,divers,diverse,spelling-divers-to-diverse
+PRO,20,10,1,Divers,Diverse,divers-diverse-pro-20-10-1
+PRO,20,10,4,divers,diverse,divers-diverse-pro-20-10-4
 PRO,20,12,10,hath,has,verb-hath-to-has
 PRO,20,13,5,thou,you,pronoun-thou-to-you
 PRO,20,13,10,thine,your,possessive-thine-default-to-your
@@ -34598,7 +34598,7 @@ PRO,20,19,16,flattereth,flatters,verb-flattereth-to-flatters
 PRO,20,20,2,curseth,curses,verb-curseth-to-curses
 PRO,20,22,3,thou,you,pronoun-thou-to-you
 PRO,20,22,17,thee,you,pronoun-thee-to-you
-PRO,20,23,1,Divers,Diverse,spelling-divers-to-diverse
+PRO,20,23,1,Divers,Diverse,divers-diverse-pro-20-23-1
 PRO,20,25,9,devoureth,devours,verb-devoureth-to-devours
 PRO,20,26,4,scattereth,scatters,verb-scattereth-to-scatters
 PRO,20,26,8,bringeth,brings,verb-bringeth-to-brings
@@ -36856,7 +36856,7 @@ PSA,78,19,3,spake,spoke,verb-spake-to-spoke
 PSA,78,37,12,stedfast,steadfast,spelling-stedfast-to-steadfast
 PSA,78,39,12,passeth,passes,verb-passeth-to-passes
 PSA,78,39,15,cometh,comes,verb-cometh-to-comes
-PSA,78,45,3,divers,diverse,spelling-divers-to-diverse
+PSA,78,45,3,divers,various,word-divers-to-various
 PSA,78,46,8,caterpiller,caterpillar,spelling-caterpiller-to-caterpillar
 PSA,78,47,9,sycomore,sycamore,spelling-sycomore-to-sycamore
 PSA,78,65,16,shouteth,shouts,verb-shouteth-to-shouts
@@ -37515,7 +37515,7 @@ PSA,105,16,11,brake,broke,verb-brake-to-broke
 PSA,105,25,11,subtilly,subtly,spelling-subtilly-to-subtly
 PSA,105,27,2,shewed,showed,spelling-shewed-to-showed
 PSA,105,31,2,spake,spoke,verb-spake-to-spoke
-PSA,105,31,6,divers,diverse,spelling-divers-to-diverse
+PSA,105,31,6,divers,various,word-divers-to-various
 PSA,105,33,11,brake,broke,verb-brake-to-broke
 PSA,105,34,2,spake,spoke,verb-spake-to-spoke
 PSA,105,34,8,caterpillers,caterpillars,spelling-caterpillers-to-caterpillars
@@ -41033,7 +41033,7 @@ SIR,36,17,29,thou,you,pronoun-thou-to-you
 SIR,36,17,30,art,are,verb-art-to-are
 SIR,36,18,3,devoureth,devours,verb-devoureth-to-devours
 SIR,36,19,4,tasteth,tastes,verb-tasteth-to-tastes
-SIR,36,19,5,divers,diverse,spelling-divers-to-diverse
+SIR,36,19,5,divers,various,word-divers-to-various
 SIR,36,19,10,doth,does,verb-doth-to-does
 SIR,36,19,11,an,a,article-an-to-a-before-consonant-sound
 SIR,36,20,4,causeth,causes,verb-causeth-to-causes
@@ -41645,7 +41645,7 @@ TIT,2,11,7,bringeth,brings,verb-bringeth-to-brings
 TIT,2,11,9,hath,has,verb-hath-to-has
 TIT,2,15,15,thee,you,pronoun-thee-to-you
 TIT,3,2,13,shewing,showing,spelling-shewing-to-showing
-TIT,3,3,11,divers,diverse,spelling-divers-to-diverse
+TIT,3,3,11,divers,various,word-divers-to-various
 TIT,3,8,12,thou,you,pronoun-thou-to-you
 TIT,3,10,5,an,a,article-an-to-a-before-consonant-sound
 TIT,3,10,6,heretick,heretic,spelling-heretick-to-heretic
@@ -42323,7 +42323,7 @@ WIS,15,2,9,thy,your,possessive-thy-to-your
 WIS,15,2,21,thine,yours,possessive-thine-after-punctuation-to-yours
 WIS,15,3,4,thee,you,pronoun-thee-to-you
 WIS,15,3,11,thy,your,possessive-thy-to-your
-WIS,15,4,16,divers,diverse,spelling-divers-to-diverse
+WIS,15,4,16,divers,various,word-divers-to-various
 WIS,15,5,4,enticeth,entices,verb-enticeth-to-entices
 WIS,15,5,21,hath,has,verb-hath-to-has
 WIS,15,7,7,fashioneth,fashions,verb-fashioneth-to-fashions
