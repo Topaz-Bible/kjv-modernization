@@ -1286,6 +1286,7 @@ split-wellbeloved,rule,split,old_past_tense,wellbeloved,well-beloved,,,,6,1283
 split-wellfavoured,rule,split,old_past_tense,wellfavoured,well-favoured,,,,1,1284
 split-wellpleasing,rule,split,old_past_tense,wellpleasing,well-pleasing,,,,2,1285
 split-firstbegotten,rule,split,old_past_tense,firstbegotten,first-begotten,,,,1,1286
+word-howbeit-to-however,rule,spelling,spelling,howbeit,however,,,,93,1287
 override-thine-standalone-gen-31-32-to-yours,override,pronoun,override,thine,yours,,,GEN 31:32 #18,1,
 override-thine-first-deu-15-3-to-yours,override,pronoun,override,thine,yours,,,DEU 15:3 #13,1,
 override-thine-standalone-deu-30-4-to-yours,override,pronoun,override,thine,yours,,,DEU 30:4 #4,1,

@@ -59,12 +59,12 @@ standardized its spelling and punctuation; that 1769 text is what people call
 
 | Layer | What it does | Size | Status |
 |---|---|---|---|
-| [Word forms](words/) | *thou* → *you*, *believeth* → *believes*, *spake* → *spoke*, *shew* → *show*, *divers* → *various*, *stumblingblock* → *stumbling block*, *can not* → *cannot* | 1,287 rules, 438 single-verse exceptions, 1,152 joined pairs; 42,707 words changed | **In the KJVo** |
-| [Punctuation](punctuation/) | The KJV's marks given today's weights: colons and semicolons, run-on sentences, mid-sentence capitals, dashes | 17,047 edits; 4,955 verse starts; 1,111 sentence starts | **In the KJVo** |
+| [Word forms](words/) | *thou* → *you*, *believeth* → *believes*, *spake* → *spoke*, *shew* → *show*, *divers* → *various*, *howbeit* → *however*, *stumblingblock* → *stumbling block*, *can not* → *cannot* | 1,288 rules, 449 single-verse exceptions, 1,152 joined pairs; 42,800 words changed | **In the KJVo** |
+| [Punctuation](punctuation/) | The KJV's marks given today's weights: colons and semicolons, run-on sentences, mid-sentence capitals, dashes | 17,137 edits; 4,955 verse starts; 1,111 sentence starts | **In the KJVo** |
 | [Quotation marks](quotes/) | " " and ' ' around speech, sayings and words used as words, carried over from the BSB and read against the NIV and ESV | 7,605 quotes | **In the KJVo**, still being reviewed |
 | [Names](names/) | Old Testament names in the New Testament take their Old Testament spelling (*Elias* → *Elijah*, *Esaias* → *Isaiah*); given names take capitals ("called the Valley of Achor") | 1,059 names; 69 capitals | **In the KJVo** |
 | [Paragraphs and poetry](breaks/) | The *Cambridge Paragraph Bible*'s (1873) paragraphs, poetry lines and stanzas | whole Bible | **In the Topaz KJV and KJVo** |
-| [False friends](false-friends/) | Words that now mislead, or that few readers know, give way to today's: *suffer* → *allow*, *kine* → *cows* | 1,664 words | **Optional, off to begin with** |
+| [False friends](false-friends/) | Words that now mislead, or that few readers know, give way to today's: *suffer* → *allow*, *kine* → *cows* | 2,726 words | **Optional, off to begin with** |
 | [Headings](headings/) | Section headings written for the KJV | | Planned |
 
 Each layer's folder explains how it was made and which calls were hard, and

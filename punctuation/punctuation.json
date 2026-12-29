@@ -238658,6 +238658,1266 @@
    "replace": {
     "a": ":"
    }
+  },
+  {
+   "location": {
+    "book_id": "JDG",
+    "chapter": 4,
+    "verse": 17,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "JDG",
+    "chapter": 11,
+    "verse": 28,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "JDG",
+    "chapter": 16,
+    "verse": 22,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "JDG",
+    "chapter": 18,
+    "verse": 29,
+    "token": 22
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "JDG",
+    "chapter": 21,
+    "verse": 18,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "RUT",
+    "chapter": 3,
+    "verse": 12,
+    "token": 12
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1SA",
+    "chapter": 8,
+    "verse": 9,
+    "token": 7
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2SA",
+    "chapter": 2,
+    "verse": 23,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2SA",
+    "chapter": 13,
+    "verse": 14,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2SA",
+    "chapter": 13,
+    "verse": 25,
+    "token": 26
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2SA",
+    "chapter": 23,
+    "verse": 19,
+    "token": 13
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1KI",
+    "chapter": 2,
+    "verse": 15,
+    "token": 24
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1KI",
+    "chapter": 10,
+    "verse": 7,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1KI",
+    "chapter": 11,
+    "verse": 13,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1KI",
+    "chapter": 11,
+    "verse": 22,
+    "token": 27
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1KI",
+    "chapter": 11,
+    "verse": 34,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2KI",
+    "chapter": 3,
+    "verse": 25,
+    "token": 44
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2KI",
+    "chapter": 8,
+    "verse": 10,
+    "token": 14
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2KI",
+    "chapter": 10,
+    "verse": 29,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2KI",
+    "chapter": 12,
+    "verse": 13,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2KI",
+    "chapter": 14,
+    "verse": 4,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2KI",
+    "chapter": 15,
+    "verse": 35,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2KI",
+    "chapter": 17,
+    "verse": 29,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2KI",
+    "chapter": 17,
+    "verse": 40,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2KI",
+    "chapter": 22,
+    "verse": 7,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1CH",
+    "chapter": 11,
+    "verse": 21,
+    "token": 16
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1CH",
+    "chapter": 28,
+    "verse": 4,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2CH",
+    "chapter": 9,
+    "verse": 6,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2CH",
+    "chapter": 18,
+    "verse": 34,
+    "token": 7
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2CH",
+    "chapter": 20,
+    "verse": 33,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2CH",
+    "chapter": 21,
+    "verse": 7,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2CH",
+    "chapter": 21,
+    "verse": 20,
+    "token": 25
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2CH",
+    "chapter": 24,
+    "verse": 5,
+    "token": 45
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2CH",
+    "chapter": 27,
+    "verse": 2,
+    "token": 22
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2CH",
+    "chapter": 32,
+    "verse": 31,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "NEH",
+    "chapter": 9,
+    "verse": 33,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "NEH",
+    "chapter": 13,
+    "verse": 2,
+    "token": 24
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "JOB",
+    "chapter": 30,
+    "verse": 24,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "ISA",
+    "chapter": 10,
+    "verse": 7,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "JER",
+    "chapter": 44,
+    "verse": 4,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1ES",
+    "chapter": 1,
+    "verse": 28,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "TOB",
+    "chapter": 2,
+    "verse": 14,
+    "token": 16
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "ESG",
+    "chapter": 12,
+    "verse": 6,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "WIS",
+    "chapter": 13,
+    "verse": 8,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "WIS",
+    "chapter": 14,
+    "verse": 30,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "SIR",
+    "chapter": 45,
+    "verse": 22,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 1,
+    "verse": 62,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 2,
+    "verse": 36,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 4,
+    "verse": 15,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 5,
+    "verse": 48,
+    "token": 36
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 5,
+    "verse": 63,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 6,
+    "verse": 21,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 6,
+    "verse": 47,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 7,
+    "verse": 16,
+    "token": 5
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 7,
+    "verse": 29,
+    "token": 12
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 8,
+    "verse": 30,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 9,
+    "verse": 48,
+    "token": 19
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 9,
+    "verse": 60,
+    "token": 30
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 11,
+    "verse": 45,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 12,
+    "verse": 14,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 12,
+    "verse": 29,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 12,
+    "verse": 40,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 13,
+    "verse": 19,
+    "token": 11
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 16,
+    "verse": 5,
+    "token": 27
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1MA",
+    "chapter": 16,
+    "verse": 15,
+    "token": 24
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2MA",
+    "chapter": 5,
+    "verse": 7,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2MA",
+    "chapter": 9,
+    "verse": 7,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2MA",
+    "chapter": 12,
+    "verse": 19,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2MA",
+    "chapter": 14,
+    "verse": 5,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "MAT",
+    "chapter": 17,
+    "verse": 21,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "MRK",
+    "chapter": 5,
+    "verse": 19,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "MRK",
+    "chapter": 7,
+    "verse": 7,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "JHN",
+    "chapter": 6,
+    "verse": 23,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "JHN",
+    "chapter": 7,
+    "verse": 13,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "JHN",
+    "chapter": 7,
+    "verse": 27,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "JHN",
+    "chapter": 11,
+    "verse": 13,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "JHN",
+    "chapter": 16,
+    "verse": 13,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "ACT",
+    "chapter": 4,
+    "verse": 4,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "ACT",
+    "chapter": 7,
+    "verse": 48,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "ACT",
+    "chapter": 17,
+    "verse": 34,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "ACT",
+    "chapter": 27,
+    "verse": 26,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "ACT",
+    "chapter": 28,
+    "verse": 6,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1CO",
+    "chapter": 2,
+    "verse": 6,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1CO",
+    "chapter": 8,
+    "verse": 7,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1CO",
+    "chapter": 14,
+    "verse": 2,
+    "token": 21
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1CO",
+    "chapter": 14,
+    "verse": 20,
+    "token": 7
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1CO",
+    "chapter": 15,
+    "verse": 46,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "2CO",
+    "chapter": 11,
+    "verse": 21,
+    "token": 12
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "1TI",
+    "chapter": 1,
+    "verse": 16,
+    "token": 1
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
+  },
+  {
+   "location": {
+    "book_id": "HEB",
+    "chapter": 3,
+    "verse": 16,
+    "token": 9
+   },
+   "match": {
+    "a": ""
+   },
+   "replace": {
+    "a": ","
+   }
   }
  ],
  "verse_start_lowercase": {

@@ -8,8 +8,8 @@ The King James text itself is never edited. These rules are a display layer: the
 
 | | |
 |---:|---|
-| **42,707** | words changed, out of 931,489 in the KJV (4.6%) |
-| **1,287** | word rules |
+| **42,800** | words changed, out of 931,489 in the KJV (4.6%) |
+| **1,288** | word rules |
 | **449** | single-verse exceptions |
 
 ## What's here

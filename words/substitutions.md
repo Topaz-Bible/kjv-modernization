@@ -1,8 +1,8 @@
 # Every word the modernized KJV changes
 
-The Topaz Bible's “Modern overlay” option changes **42,707** of the KJV's **931,489** words (about 4.6%). It uses 1,287 word rules and 449 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
+The Topaz Bible's “Modern overlay” option changes **42,800** of the KJV's **931,489** words (about 4.6%). It uses 1,288 word rules and 449 single-verse exceptions. The underlying text never changes: switch the option off and every word is back to the King James text.
 
-Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.588.25.
+Counts are how many times each change happens in the KJV, Apocrypha included. Generated from KJV package 1.4-primary.20261110.588.26.
 
 ## At a glance
 
@@ -13,7 +13,7 @@ Counts are how many times each change happens in the KJV, Apocrypha included. Ge
 | Third-person “-eth” verbs (believeth → believes) | 687 | 5,759 |
 | Second-person “-est” verbs (thou knowest → you know) | 352 | 1,483 |
 | Old past tenses (spake → spoke, bare → bore) | 82 | 1,305 |
-| Old spellings (shew → show) | 134 | 2,076 |
+| Old spellings (shew → show) | 135 | 2,169 |
 | Here, there and where (hither → here, from thence → from there) | 7 | 474 |
 | Single-verse exceptions | 449 | 434 changed, the rest kept as written |
 
@@ -154,6 +154,7 @@ Same word, modern spelling.
 | an | a | before one of 95 listed words | 767 |
 | shew | show |  | 305 |
 | shewed | showed |  | 180 |
+| howbeit | however |  | 93 |
 | vail | veil |  | 38 |
 | carcase | carcass |  | 35 |
 | divers | various |  | 34 |

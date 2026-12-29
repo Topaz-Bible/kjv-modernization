@@ -41,7 +41,7 @@ The optional [false friends](false-friends/) layer replaces *wist*, *wot*, *bewr
 | trow | think, suppose | | "I trow not" (Luke 17:9) |
 | sith | since | | "sith thou hast not hated blood" (Ezekiel 35:6) |
 | bewray | reveal, give away | not the old form of *betray*: *bewray* comes from Old English *wrēgan*, "accuse"; *betray* from Latin *tradere*, "hand over" (by way of French). They met in sound and sense, but they are two words | "thy speech bewrayeth thee" (Matthew 26:73) |
-| peradventure, howbeit, haply, kine, wroth, asunder, nigh, ere | | still read clearly, and each would need a synonym chosen | "Peradventure there be fifty righteous" (Genesis 18:24) |
+| peradventure, haply, kine, wroth, asunder, nigh, ere | | still read clearly, and each would need a synonym chosen | "Peradventure there be fifty righteous" (Genesis 18:24) |
 
 **Words still in use, kept as the KJV's voice:** unto, behold, lo, verily, brethren, begat, thereof,
 wherefore (where it means “therefore”), wherewith. Changing them would be style, not form.

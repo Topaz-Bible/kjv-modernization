@@ -47,6 +47,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1CH,11,6,5,smiteth,smites,verb-smiteth-to-smites
 1CH,11,11,14,an,a,article-an-to-a-before-consonant-sound
 1CH,11,18,4,brake,broke,verb-brake-to-broke
+1CH,11,21,16,howbeit,however,word-howbeit-to-however
 1CH,12,14,18,an,a,article-an-to-a-before-consonant-sound
 1CH,12,17,15,ye,you,pronoun-ye-to-you
 1CH,12,17,24,mine,my,possessive-mine-before-listed-word-to-my
@@ -303,6 +304,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1CH,28,3,16,thou,you,pronoun-thou-to-you
 1CH,28,3,17,hast,have,verb-hast-to-have
 1CH,28,3,24,hast,have,verb-hast-to-have
+1CH,28,4,1,Howbeit,However,word-howbeit-to-however
 1CH,28,4,25,hath,has,verb-hath-to-has
 1CH,28,5,9,hath,has,verb-hath-to-has
 1CH,28,5,15,hath,has,verb-hath-to-has
@@ -388,6 +390,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1CO,1,28,12,hath,has,verb-hath-to-has
 1CO,1,30,5,ye,you,pronoun-ye-to-you
 1CO,1,31,9,glorieth,glories,verb-glorieth-to-glories
+1CO,2,6,1,Howbeit,However,word-howbeit-to-however
 1CO,2,9,7,hath,has,verb-hath-to-has
 1CO,2,9,25,hath,has,verb-hath-to-has
 1CO,2,10,3,hath,has,verb-hath-to-has
@@ -557,6 +560,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1CO,8,1,20,edifieth,edifies,verb-edifieth-to-edifies
 1CO,8,2,8,knoweth,knows,verb-knoweth-to-knows
 1CO,8,2,12,knoweth,knows,verb-knoweth-to-knows
+1CO,8,7,1,Howbeit,However,word-howbeit-to-however
 1CO,8,8,3,commendeth,commends,verb-commendeth-to-commends
 1CO,8,9,14,stumblingblock,stumbling block,split-stumblingblock
 1CO,8,10,6,thee,you,pronoun-thee-to-you
@@ -671,6 +675,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1CO,14,2,4,speaketh,speaks,verb-speaketh-to-speaks
 1CO,14,2,9,speaketh,speaks,verb-speaketh-to-speaks
 1CO,14,2,19,understandeth,understands,verb-understandeth-to-understands
+1CO,14,2,21,howbeit,however,word-howbeit-to-however
 1CO,14,2,26,speaketh,speaks,verb-speaketh-to-speaks
 1CO,14,3,4,prophesieth,prophesies,verb-prophesieth-to-prophesies
 1CO,14,3,5,speaketh,speaks,verb-speaketh-to-speaks
@@ -703,6 +708,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1CO,14,17,2,thou,you,pronoun-thou-to-you
 1CO,14,17,4,givest,give,verb-givest-to-give
 1CO,14,18,11,ye,you,pronoun-ye-to-you
+1CO,14,20,7,howbeit,however,word-howbeit-to-however
 1CO,14,20,11,ye,you,pronoun-ye-to-you
 1CO,14,21,31,saith,says,verb-saith-to-says
 1CO,14,22,20,serveth,serves,verb-serveth-to-serves
@@ -739,6 +745,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1CO,15,38,3,giveth,gives,verb-giveth-to-gives
 1CO,15,38,9,hath,has,verb-hath-to-has
 1CO,15,41,23,differeth,differs,verb-differeth-to-differs
+1CO,15,46,1,Howbeit,However,word-howbeit-to-however
 1CO,15,50,17,doth,does,verb-doth-to-does
 1CO,15,51,3,shew,show,spelling-shew-to-show
 1CO,15,55,5,thy,your,possessive-thy-to-your
@@ -769,6 +776,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1ES,1,23,12,an,a,article-an-to-a-before-consonant-sound
 1ES,1,26,16,thee,you,pronoun-thee-to-you
 1ES,1,27,11,thee,you,pronoun-thee-to-you
+1ES,1,28,1,Howbeit,However,word-howbeit-to-however
 1ES,1,31,2,gat,got,verb-gat-to-got
 1ES,1,36,10,an,a,article-an-to-a-before-consonant-sound
 1ES,1,51,13,spake,spoke,verb-spake-to-spoke
@@ -1254,6 +1262,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1KI,2,14,10,thee,you,pronoun-thee-to-you
 1KI,2,15,4,Thou,You,pronoun-thou-to-you
 1KI,2,15,5,knowest,know,verb-knowest-to-know
+1KI,2,15,24,howbeit,however,word-howbeit-to-however
 1KI,2,16,8,thee,you,pronoun-thee-to-you
 1KI,2,17,7,thee,you,pronoun-thee-to-you
 1KI,2,17,17,thee,you,pronoun-thee-to-you
@@ -1623,6 +1632,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1KI,10,6,16,mine,my,possessive-mine-before-listed-word-to-my
 1KI,10,6,20,thy,your,possessive-thy-to-your
 1KI,10,6,24,thy,your,possessive-thy-to-your
+1KI,10,7,1,Howbeit,However,word-howbeit-to-however
 1KI,10,7,11,mine,my,possessive-mine-before-listed-word-to-my
 1KI,10,7,24,thy,your,possessive-thy-to-your
 1KI,10,7,28,exceedeth,exceeds,verb-exceedeth-to-exceeds
@@ -1651,6 +1661,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1KI,11,12,3,thy,your,possessive-thy-to-your
 1KI,11,12,12,thy,your,possessive-thy-to-your
 1KI,11,12,25,thy,your,possessive-thy-to-your
+1KI,11,13,1,Howbeit,However,word-howbeit-to-however
 1KI,11,13,16,thy,your,possessive-thy-to-your
 1KI,11,18,33,an,a,article-an-to-a-before-consonant-sound
 1KI,11,20,6,bare,bore,verb-bare-to-bore
@@ -1660,10 +1671,12 @@ book,chapter,verse,word,kjv,modernized,rule
 1KI,11,22,15,thou,you,pronoun-thou-to-you
 1KI,11,22,16,seekest,seek,verb-seekest-to-seek
 1KI,11,22,20,thine,your,possessive-thine-default-to-your
+1KI,11,22,27,howbeit,however,word-howbeit-to-however
 1KI,11,31,7,thee,you,pronoun-thee-to-you
 1KI,11,31,12,saith,says,verb-saith-to-says
 1KI,11,31,37,thee,you,pronoun-thee-to-you
 1KI,11,33,45,mine,my,possessive-mine-before-listed-word-to-my
+1KI,11,34,1,Howbeit,However,word-howbeit-to-however
 1KI,11,35,17,thee,you,pronoun-thee-to-you
 1KI,11,36,18,alway,always,spelling-alway-to-always
 1KI,11,37,5,thee,you,pronoun-thee-to-you
@@ -2133,6 +2146,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,1,22,6,shewbread,showbread,spelling-shewbread-to-showbread
 1MA,1,30,2,spake,spoke,verb-spake-to-spoke
 1MA,1,38,16,an,a,article-an-to-a-before-consonant-sound
+1MA,1,62,1,Howbeit,However,word-howbeit-to-however
 1MA,2,7,6,wherefore,why,wherefore-why-1ma-2-7-6
 1MA,2,10,3,hath,has,verb-hath-to-has
 1MA,2,17,13,Thou,You,pronoun-thou-to-you
@@ -2148,6 +2162,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,2,27,19,maintaineth,maintains,verb-maintaineth-to-maintains
 1MA,2,33,9,ye,you,pronoun-ye-to-you
 1MA,2,33,26,ye,you,pronoun-ye-to-you
+1MA,2,36,1,Howbeit,However,word-howbeit-to-however
 1MA,2,37,18,ye,you,pronoun-ye-to-you
 1MA,2,49,17,hath,has,verb-hath-to-has
 1MA,2,50,6,ye,you,pronoun-ye-to-you
@@ -2177,6 +2192,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,4,8,18,ye,you,pronoun-ye-to-you
 1MA,4,11,13,delivereth,delivers,verb-delivereth-to-delivers
 1MA,4,11,15,saveth,saves,verb-saveth-to-saves
+1MA,4,15,1,Howbeit,However,word-howbeit-to-however
 1MA,4,18,15,ye,you,pronoun-ye-to-you
 1MA,4,18,26,ye,you,pronoun-ye-to-you
 1MA,4,24,25,endureth,endures,verb-endureth-to-endures
@@ -2199,11 +2215,14 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,5,36,2,thence,there,direction-thence-after-from-to-there
 1MA,5,39,2,hath,has,verb-hath-to-has
 1MA,5,39,25,thee,you,pronoun-thee-to-you
+1MA,5,48,36,howbeit,however,word-howbeit-to-however
 1MA,5,51,14,rased,razed,spelling-rased-to-razed
+1MA,5,63,1,Howbeit,However,word-howbeit-to-however
 1MA,5,66,2,thence,there,direction-thence-after-from-to-there
 1MA,5,67,8,shew,show,spelling-shew-to-show
 1MA,6,10,17,mine,my,possessive-mine-before-listed-word-to-my
 1MA,6,10,22,faileth,fails,verb-faileth-to-fails
+1MA,6,21,1,Howbeit,However,word-howbeit-to-however
 1MA,6,22,15,thou,you,pronoun-thou-to-you
 1MA,6,23,7,thy,your,possessive-thy-to-your
 1MA,6,27,3,thou,you,pronoun-thou-to-you
@@ -2213,6 +2232,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,6,30,9,an,a,article-an-to-a-before-consonant-sound
 1MA,6,34,13,shewed,showed,spelling-shewed-to-showed
 1MA,6,36,12,whithersoever,wherever,direction-whithersoever-to-wherever
+1MA,6,47,1,Howbeit,However,word-howbeit-to-however
 1MA,7,6,17,thy,your,possessive-thy-to-your
 1MA,7,7,7,thou,you,pronoun-thou-to-you
 1MA,7,7,8,trustest,trust,verb-trustest-to-trust
@@ -2220,9 +2240,11 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,7,7,18,hath,has,verb-hath-to-has
 1MA,7,15,3,spake,spoke,verb-spake-to-spoke
 1MA,7,15,8,sware,swore,verb-sware-to-swore
+1MA,7,16,5,howbeit,however,word-howbeit-to-however
 1MA,7,17,4,thy,your,possessive-thy-to-your
 1MA,7,24,25,durst,dared,verb-durst-to-dared
 1MA,7,26,14,bare,bore,verb-bare-to-bore
+1MA,7,29,12,Howbeit,However,word-howbeit-to-however
 1MA,7,33,34,shew,show,spelling-shew-to-show
 1MA,7,34,14,spake,spoke,verb-spake-to-spoke
 1MA,7,35,2,sware,swore,verb-sware-to-swore
@@ -2244,6 +2266,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,8,22,16,tables,tablets,tablet-apoc-1ma-8-22-16
 1MA,8,26,25,hath,has,verb-hath-to-has
 1MA,8,28,21,hath,has,verb-hath-to-has
+1MA,8,30,1,Howbeit,However,word-howbeit-to-however
 1MA,8,31,8,doeth,does,verb-doeth-to-does
 1MA,8,31,18,Wherefore,Why,wherefore-why-1ma-8-31-18
 1MA,8,31,19,thou,you,pronoun-thou-to-you
@@ -2262,8 +2285,10 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,9,44,19,standeth,stands,verb-standeth-to-stands
 1MA,9,46,3,ye,you,pronoun-ye-to-you
 1MA,9,46,8,ye,you,pronoun-ye-to-you
+1MA,9,48,19,howbeit,however,word-howbeit-to-however
 1MA,9,55,17,enterprizes,enterprises,spelling-enterprizes-to-enterprises
 1MA,9,58,28,hither,here,direction-hither-to-here
+1MA,9,60,30,howbeit,however,word-howbeit-to-however
 1MA,9,71,12,sware,swore,verb-sware-to-swore
 1MA,10,6,9,an,a,article-an-to-a-before-consonant-sound
 1MA,10,8,18,an,a,article-an-to-a-before-consonant-sound
@@ -2335,6 +2360,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,11,43,3,thou,you,pronoun-thou-to-you
 1MA,11,43,4,shalt,shall,verb-shalt-to-shall
 1MA,11,43,8,thou,you,pronoun-thou-to-you
+1MA,11,45,1,Howbeit,However,word-howbeit-to-however
 1MA,11,45,21,an,a,article-an-to-a-before-consonant-sound
 1MA,11,47,33,an,a,article-an-to-a-before-consonant-sound
 1MA,11,48,9,gat,got,verb-gat-to-got
@@ -2351,10 +2377,13 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,12,7,32,doth,does,verb-doth-to-does
 1MA,12,10,31,ye,you,pronoun-ye-to-you
 1MA,12,11,35,becometh,becomes,verb-becometh-to-becomes
+1MA,12,14,1,Howbeit,However,word-howbeit-to-however
 1MA,12,15,8,succoureth,succours,verb-succoureth-to-succours
 1MA,12,18,3,ye,you,pronoun-ye-to-you
 1MA,12,22,10,ye,you,pronoun-ye-to-you
+1MA,12,29,1,Howbeit,However,word-howbeit-to-however
 1MA,12,33,18,whence,where,direction-whence-after-from-to-where
+1MA,12,40,1,Howbeit,However,word-howbeit-to-however
 1MA,12,42,13,durst,dared,verb-durst-to-dared
 1MA,12,44,7,hast,have,verb-hast-to-have
 1MA,12,44,8,thou,you,pronoun-thou-to-you
@@ -2374,6 +2403,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,13,15,5,thy,your,possessive-thy-to-your
 1MA,13,16,4,an,a,article-an-to-a-before-consonant-sound
 1MA,13,17,8,spake,spoke,verb-spake-to-spoke
+1MA,13,19,11,howbeit,however,word-howbeit-to-however
 1MA,13,20,20,leadeth,leads,verb-leadeth-to-leads
 1MA,13,30,12,standeth,stands,verb-standeth-to-stands
 1MA,13,36,22,sendeth,sends,verb-sendeth-to-sends
@@ -2430,8 +2460,10 @@ book,chapter,verse,word,kjv,modernized,rule
 1MA,15,41,13,an,a,article-an-to-a-before-consonant-sound
 1MA,16,3,7,ye,you,pronoun-ye-to-you
 1MA,16,3,17,ye,you,pronoun-ye-to-you
+1MA,16,5,27,howbeit,however,word-howbeit-to-however
 1MA,16,5,33,betwixt,between,spelling-betwixt-to-between
 1MA,16,8,27,gat,got,verb-gat-to-got
+1MA,16,15,24,howbeit,however,word-howbeit-to-however
 1MA,16,18,16,an,a,article-an-to-a-before-consonant-sound
 1MA,16,21,22,hath,has,verb-hath-to-has
 1MA,16,21,26,thee,you,pronoun-thee-to-you
@@ -2676,6 +2708,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1SA,8,7,20,thee,you,pronoun-thee-to-you
 1SA,8,7,26,thee,you,pronoun-thee-to-you
 1SA,8,8,39,thee,you,pronoun-thee-to-you
+1SA,8,9,7,howbeit,however,word-howbeit-to-however
 1SA,8,9,14,shew,show,spelling-shew-to-show
 1SA,8,17,10,ye,you,pronoun-ye-to-you
 1SA,8,18,2,ye,you,pronoun-ye-to-you
@@ -3662,6 +3695,7 @@ book,chapter,verse,word,kjv,modernized,rule
 1TI,1,3,16,thou,you,pronoun-thou-to-you
 1TI,1,3,17,mightest,might,verb-mightest-to-might
 1TI,1,12,9,hath,has,verb-hath-to-has
+1TI,1,16,1,Howbeit,However,word-howbeit-to-however
 1TI,1,16,15,shew,show,spelling-shew-to-show
 1TI,1,18,6,thee,you,pronoun-thee-to-you
 1TI,1,18,17,thee,you,pronoun-thee-to-you
@@ -3986,6 +4020,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CH,9,5,16,mine,my,possessive-mine-before-listed-word-to-my
 2CH,9,5,20,thine,your,possessive-thine-default-to-your
 2CH,9,5,24,thy,your,possessive-thy-to-your
+2CH,9,6,1,Howbeit,However,word-howbeit-to-however
 2CH,9,6,11,mine,my,possessive-mine-before-listed-word-to-my
 2CH,9,6,25,thy,your,possessive-thy-to-your
 2CH,9,6,32,thou,you,pronoun-thou-to-you
@@ -4127,6 +4162,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CH,18,33,31,thine,your,possessive-thine-default-to-your
 2CH,18,33,34,thou,you,pronoun-thou-to-you
 2CH,18,33,35,mayest,may,verb-mayest-to-may
+2CH,18,34,7,howbeit,however,word-howbeit-to-however
 2CH,19,2,19,Shouldest,Should,verb-shouldest-to-should
 2CH,19,2,20,thou,you,pronoun-thou-to-you
 2CH,19,2,35,thee,you,pronoun-thee-to-you
@@ -4183,12 +4219,14 @@ book,chapter,verse,word,kjv,modernized,rule
 2CH,20,20,42,ye,you,pronoun-ye-to-you
 2CH,20,20,50,ye,you,pronoun-ye-to-you
 2CH,20,21,39,endureth,endures,verb-endureth-to-endures
+2CH,20,33,1,Howbeit,However,word-howbeit-to-however
 2CH,20,37,14,thou,you,pronoun-thou-to-you
 2CH,20,37,15,hast,have,verb-hast-to-have
 2CH,20,37,17,thyself,yourself,pronoun-thyself-to-yourself
 2CH,20,37,22,hath,has,verb-hath-to-has
 2CH,20,37,24,thy,your,possessive-thy-to-your
 2CH,21,4,25,divers,some,divers-some-2ch-21-4-25
+2CH,21,7,1,Howbeit,However,word-howbeit-to-however
 2CH,21,12,14,saith,says,verb-saith-to-says
 2CH,21,12,20,thy,your,possessive-thy-to-your
 2CH,21,12,23,thou,you,pronoun-thou-to-you
@@ -4209,6 +4247,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CH,21,15,10,thy,your,possessive-thy-to-your
 2CH,21,15,13,thy,your,possessive-thy-to-your
 2CH,21,17,8,brake,broke,verb-brake-to-broke
+2CH,21,20,25,Howbeit,However,word-howbeit-to-however
 2CH,23,3,30,hath,has,verb-hath-to-has
 2CH,23,4,6,ye,you,pronoun-ye-to-you
 2CH,23,7,21,cometh,comes,verb-cometh-to-comes
@@ -4220,6 +4259,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CH,23,17,12,brake,broke,verb-brake-to-broke
 2CH,23,17,16,brake,broke,verb-brake-to-broke
 2CH,24,5,41,ye,you,pronoun-ye-to-you
+2CH,24,5,45,Howbeit,However,word-howbeit-to-however
 2CH,24,6,14,hast,have,verb-hast-to-have
 2CH,24,6,15,thou,you,pronoun-thou-to-you
 2CH,24,8,13,without,outside,without-outside-2ch-24-8-13
@@ -4278,6 +4318,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CH,26,18,44,hast,have,verb-hast-to-have
 2CH,26,18,51,thine,your,possessive-thine-default-to-your
 2CH,26,20,27,thence,there,direction-thence-after-from-to-there
+2CH,27,2,22,howbeit,however,word-howbeit-to-however
 2CH,27,5,24,an,a,article-an-to-a-before-consonant-sound
 2CH,28,6,10,an,a,article-an-to-a-before-consonant-sound
 2CH,28,9,41,hath,has,verb-hath-to-has
@@ -4330,6 +4371,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CH,32,17,49,mine,my,possessive-mine-before-listed-word-to-my
 2CH,32,19,3,spake,spoke,verb-spake-to-spoke
 2CH,32,24,17,spake,spoke,verb-spake-to-spoke
+2CH,32,31,1,Howbeit,However,word-howbeit-to-however
 2CH,33,10,4,spake,spoke,verb-spake-to-spoke
 2CH,33,13,8,intreated,entreated,spelling-intreated-to-entreated
 2CH,33,14,8,without,outside,without-outside-2ch-33-14-8
@@ -4541,6 +4583,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2CO,11,19,2,ye,you,pronoun-ye-to-you
 2CO,11,19,7,ye,you,pronoun-ye-to-you
 2CO,11,20,2,ye,you,pronoun-ye-to-you
+2CO,11,21,12,Howbeit,However,word-howbeit-to-however
 2CO,11,26,15,mine,my,possessive-mine-before-listed-word-to-my
 2CO,11,28,6,without,outside,without-outside-2co-11-28-6
 2CO,11,28,9,cometh,comes,verb-cometh-to-comes
@@ -5991,6 +6034,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,3,17,25,ye,you,pronoun-ye-to-you
 2KI,3,17,29,ye,you,pronoun-ye-to-you
 2KI,3,19,2,ye,you,pronoun-ye-to-you
+2KI,3,25,44,howbeit,however,word-howbeit-to-however
 2KI,4,1,19,Thy,Your,possessive-thy-to-your
 2KI,4,1,26,thou,you,pronoun-thou-to-you
 2KI,4,1,27,knowest,know,verb-knowest-to-know
@@ -6173,6 +6217,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,8,9,41,thee,you,pronoun-thee-to-you
 2KI,8,10,10,Thou,You,pronoun-thou-to-you
 2KI,8,10,11,mayest,may,verb-mayest-to-may
+2KI,8,10,14,howbeit,however,word-howbeit-to-however
 2KI,8,10,17,hath,has,verb-hath-to-has
 2KI,8,10,18,shewed,showed,spelling-shewed-to-showed
 2KI,8,11,6,stedfastly,steadfastly,spelling-stedfastly-to-steadfastly
@@ -6258,6 +6303,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,10,24,34,letteth,lets,verb-letteth-to-lets
 2KI,10,27,3,brake,broke,verb-brake-to-broke
 2KI,10,27,10,brake,broke,verb-brake-to-broke
+2KI,10,29,1,Howbeit,However,word-howbeit-to-however
 2KI,10,30,8,thou,you,pronoun-thou-to-you
 2KI,10,30,9,hast,have,verb-hast-to-have
 2KI,10,30,19,mine,my,possessive-mine-before-listed-word-to-my
@@ -6280,6 +6326,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,12,4,46,cometh,comes,verb-cometh-to-comes
 2KI,12,7,19,ye,you,pronoun-ye-to-you
 2KI,12,9,29,cometh,comes,verb-cometh-to-comes
+2KI,12,13,1,Howbeit,However,word-howbeit-to-however
 2KI,12,13,16,basons,basins,spelling-basons-to-basins
 2KI,12,20,18,goeth,goes,verb-goeth-to-goes
 2KI,13,16,10,thine,your,possessive-thine-default-to-your
@@ -6294,6 +6341,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,13,19,27,hadst,had,verb-hadst-to-had
 2KI,13,19,32,thou,you,pronoun-thou-to-you
 2KI,13,19,33,shalt,shall,verb-shalt-to-shall
+2KI,14,4,1,Howbeit,However,word-howbeit-to-however
 2KI,14,9,30,thy,your,possessive-thy-to-your
 2KI,14,9,49,trode,trod,verb-trode-to-trod
 2KI,14,10,1,Thou,You,pronoun-thou-to-you
@@ -6313,6 +6361,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,14,25,30,spake,spoke,verb-spake-to-spoke
 2KI,15,12,10,spake,spoke,verb-spake-to-spoke
 2KI,15,12,14,Thy,Your,possessive-thy-to-your
+2KI,15,35,1,Howbeit,However,word-howbeit-to-however
 2KI,16,6,13,drave,drove,verb-drave-to-drove
 2KI,16,7,13,thy,your,possessive-thy-to-your
 2KI,16,7,16,thy,your,possessive-thy-to-your
@@ -6330,6 +6379,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,17,27,9,thither,there,direction-thither-to-there
 2KI,17,27,15,ye,you,pronoun-ye-to-you
 2KI,17,27,18,thence,there,direction-thence-after-from-to-there
+2KI,17,29,1,Howbeit,However,word-howbeit-to-however
 2KI,17,33,21,thence,there,direction-thence-after-from-to-there
 2KI,17,35,13,Ye,You,pronoun-ye-to-you
 2KI,17,36,24,ye,you,pronoun-ye-to-you
@@ -6340,6 +6390,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,17,38,10,ye,you,pronoun-ye-to-you
 2KI,17,38,16,ye,you,pronoun-ye-to-you
 2KI,17,39,6,ye,you,pronoun-ye-to-you
+2KI,17,40,1,Howbeit,However,word-howbeit-to-however
 2KI,18,4,7,brake,broke,verb-brake-to-broke
 2KI,18,4,16,brake,broke,verb-brake-to-broke
 2KI,18,4,20,brasen,brazen,spelling-brasen-to-brazen
@@ -6509,6 +6560,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2KI,21,12,21,heareth,hears,verb-heareth-to-hears
 2KI,21,13,27,wipeth,wipes,verb-wipeth-to-wipes
 2KI,21,14,8,mine,my,possessive-mine-before-listed-word-to-my
+2KI,22,7,1,Howbeit,However,word-howbeit-to-however
 2KI,22,9,17,Thy,Your,possessive-thy-to-your
 2KI,22,10,5,shewed,showed,spelling-shewed-to-showed
 2KI,22,10,12,hath,has,verb-hath-to-has
@@ -6614,6 +6666,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2MA,4,9,7,an,a,article-an-to-a-before-consonant-sound
 2MA,4,21,42,thence,there,direction-thence-after-from-to-there
 2MA,4,33,20,lieth,lies,verb-lieth-to-lies
+2MA,5,7,1,Howbeit,However,word-howbeit-to-however
 2MA,5,23,14,bare,bore,verb-bare-to-bore
 2MA,5,23,15,an,a,article-an-to-a-before-consonant-sound
 2MA,6,5,12,forbiddeth,forbids,verb-forbiddeth-to-forbids
@@ -6691,6 +6744,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2MA,8,4,20,shew,show,spelling-shew-to-show
 2MA,8,19,20,an,a,article-an-to-a-before-consonant-sound
 2MA,8,20,41,an,a,article-an-to-a-before-consonant-sound
+2MA,9,7,1,Howbeit,However,word-howbeit-to-however
 2MA,9,8,43,an,a,article-an-to-a-before-consonant-sound
 2MA,9,8,45,shewing,showing,spelling-shewing-to-showing
 2MA,9,14,26,buryingplace,burying place,split-buryingplace
@@ -6723,6 +6777,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2MA,12,13,25,divers,various,word-divers-to-various
 2MA,12,17,5,thence,there,direction-thence-after-from-to-there
 2MA,12,18,22,thence,there,direction-thence-after-from-to-there
+2MA,12,19,1,Howbeit,However,word-howbeit-to-however
 2MA,12,20,22,an,a,article-an-to-a-before-consonant-sound
 2MA,12,22,24,seeth,sees,verb-seeth-to-sees
 2MA,12,27,28,divers,various,word-divers-to-various
@@ -6735,6 +6790,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2MA,13,2,21,an,a,article-an-to-a-before-consonant-sound
 2MA,13,23,16,intreated,entreated,spelling-intreated-to-entreated
 2MA,13,23,22,sware,swore,verb-sware-to-swore
+2MA,14,5,1,Howbeit,However,word-howbeit-to-however
 2MA,14,5,9,enterprize,enterprise,spelling-enterprize-to-enterprise
 2MA,14,7,17,hither,here,direction-hither-to-here
 2MA,14,8,25,mine,my,possessive-mine-before-listed-word-to-my
@@ -6858,6 +6914,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,2,22,13,wherefore,why,wherefore-why-2sa-2-22-13
 2SA,2,22,17,thee,you,pronoun-thee-to-you
 2SA,2,22,31,thy,your,possessive-thy-to-your
+2SA,2,23,1,Howbeit,However,word-howbeit-to-however
 2SA,2,24,23,lieth,lies,verb-lieth-to-lies
 2SA,2,25,21,an,a,article-an-to-a-before-consonant-sound
 2SA,2,26,14,knowest,know,verb-knowest-to-know
@@ -7200,6 +7257,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,12,13,23,thy,your,possessive-thy-to-your
 2SA,12,13,25,thou,you,pronoun-thou-to-you
 2SA,12,13,26,shalt,shall,verb-shalt-to-shall
+2SA,12,14,1,Howbeit,However,word-howbeit-to-however
 2SA,12,14,6,thou,you,pronoun-thou-to-you
 2SA,12,14,7,hast,have,verb-hast-to-have
 2SA,12,14,26,thee,you,pronoun-thee-to-you
@@ -7236,6 +7294,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,13,13,16,shalt,shall,verb-shalt-to-shall
 2SA,13,13,29,thee,you,pronoun-thee-to-you
 2SA,13,13,41,thee,you,pronoun-thee-to-you
+2SA,13,14,1,Howbeit,However,word-howbeit-to-however
 2SA,13,16,22,thou,you,pronoun-thou-to-you
 2SA,13,16,23,didst,did,verb-didst-to-did
 2SA,13,18,7,divers,various,word-divers-to-various
@@ -7251,6 +7310,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,13,24,20,thee,you,pronoun-thee-to-you
 2SA,13,24,26,thy,your,possessive-thy-to-your
 2SA,13,25,21,thee,you,pronoun-thee-to-you
+2SA,13,25,26,howbeit,however,word-howbeit-to-however
 2SA,13,26,8,thee,you,pronoun-thee-to-you
 2SA,13,26,27,thee,you,pronoun-thee-to-you
 2SA,13,28,9,ye,you,pronoun-ye-to-you
@@ -7674,6 +7734,7 @@ book,chapter,verse,word,kjv,modernized,rule
 2SA,23,10,15,clave,cleaved,verb-clave-to-cleaved
 2SA,23,14,6,an,a,article-an-to-a-before-consonant-sound
 2SA,23,16,6,brake,broke,verb-brake-to-broke
+2SA,23,19,13,howbeit,however,word-howbeit-to-however
 2SA,24,2,31,ye,you,pronoun-ye-to-you
 2SA,24,3,10,thy,your,possessive-thy-to-your
 2SA,24,3,21,an,a,article-an-to-a-before-consonant-sound
@@ -7919,6 +7980,7 @@ ACT,3,22,27,ye,you,pronoun-ye-to-you
 ACT,3,25,1,Ye,You,pronoun-ye-to-you
 ACT,3,25,23,thy,your,possessive-thy-to-your
 ACT,4,1,4,spake,spoke,verb-spake-to-spoke
+ACT,4,4,1,Howbeit,However,word-howbeit-to-however
 ACT,4,7,20,ye,you,pronoun-ye-to-you
 ACT,4,8,11,Ye,You,pronoun-ye-to-you
 ACT,4,10,24,ye,you,pronoun-ye-to-you
@@ -8006,6 +8068,7 @@ ACT,7,43,2,ye,you,pronoun-ye-to-you
 ACT,7,43,18,ye,you,pronoun-ye-to-you
 ACT,7,45,20,drave,drove,verb-drave-to-drove
 ACT,7,47,5,an,a,article-an-to-a-before-consonant-sound
+ACT,7,48,1,Howbeit,However,word-howbeit-to-however
 ACT,7,48,5,dwelleth,dwells,verb-dwelleth-to-dwells
 ACT,7,48,13,saith,says,verb-saith-to-says
 ACT,7,49,13,ye,you,pronoun-ye-to-you
@@ -8194,6 +8257,7 @@ ACT,14,10,9,thy,your,possessive-thy-to-your
 ACT,14,15,6,ye,you,pronoun-ye-to-you
 ACT,14,15,23,ye,you,pronoun-ye-to-you
 ACT,14,19,4,thither,there,direction-thither-to-there
+ACT,14,20,1,Howbeit,However,word-howbeit-to-however
 ACT,14,26,7,whence,where,direction-whence-after-from-to-where
 ACT,15,1,15,ye,you,pronoun-ye-to-you
 ACT,15,1,23,ye,you,pronoun-ye-to-you
@@ -8247,6 +8311,7 @@ ACT,17,31,22,hath,has,verb-hath-to-has
 ACT,17,31,26,hath,has,verb-hath-to-has
 ACT,17,31,35,hath,has,verb-hath-to-has
 ACT,17,32,19,thee,you,pronoun-thee-to-you
+ACT,17,34,1,Howbeit,However,word-howbeit-to-however
 ACT,17,34,4,clave,cleaved,verb-clave-to-cleaved
 ACT,18,9,2,spake,spoke,verb-spake-to-spoke
 ACT,18,9,21,thy,your,possessive-thy-to-your
@@ -8484,6 +8549,7 @@ ACT,27,24,5,thou,you,pronoun-thou-to-you
 ACT,27,24,14,hath,has,verb-hath-to-has
 ACT,27,24,16,thee,you,pronoun-thee-to-you
 ACT,27,24,22,thee,you,pronoun-thee-to-you
+ACT,27,26,1,Howbeit,However,word-howbeit-to-however
 ACT,27,31,16,ye,you,pronoun-ye-to-you
 ACT,27,33,23,ye,you,pronoun-ye-to-you
 ACT,27,34,19,an,a,article-an-to-a-before-consonant-sound
@@ -8491,6 +8557,7 @@ ACT,27,40,21,hoised,hoisted,spelling-hoised-to-hoisted
 ACT,28,2,5,shewed,showed,spelling-shewed-to-showed
 ACT,28,4,27,hath,has,verb-hath-to-has
 ACT,28,4,33,suffereth,suffers,verb-suffereth-to-suffers
+ACT,28,6,1,Howbeit,However,word-howbeit-to-however
 ACT,28,13,3,thence,there,direction-thence-after-from-to-there
 ACT,28,15,3,thence,there,direction-thence-after-from-to-there
 ACT,28,19,5,spake,spoke,verb-spake-to-spoke
@@ -12911,6 +12978,7 @@ ESG,10,9,24,hath,has,verb-hath-to-has
 ESG,10,9,33,hath,has,verb-hath-to-has
 ESG,10,10,2,hath,has,verb-hath-to-has
 ESG,11,12,19,bare,bore,verb-bare-to-bore
+ESG,12,6,1,Howbeit,However,word-howbeit-to-however
 ESG,13,1,12,writeth,writes,verb-writeth-to-writes
 ESG,13,1,19,governours,governors,spelling-governours-to-governors
 ESG,13,1,29,an,a,article-an-to-a-before-consonant-sound
@@ -17165,6 +17233,7 @@ GAL,4,6,3,ye,you,pronoun-ye-to-you
 GAL,4,6,7,hath,has,verb-hath-to-has
 GAL,4,7,2,thou,you,pronoun-thou-to-you
 GAL,4,7,3,art,are,verb-art-to-are
+GAL,4,8,1,Howbeit,However,word-howbeit-to-however
 GAL,4,8,4,ye,you,pronoun-ye-to-you
 GAL,4,8,8,ye,you,pronoun-ye-to-you
 GAL,4,9,5,ye,you,pronoun-ye-to-you
@@ -19093,6 +19162,7 @@ HEB,3,10,12,alway,always,spelling-alway-to-always
 HEB,3,11,3,sware,swore,verb-sware-to-swore
 HEB,3,14,16,stedfast,steadfast,spelling-stedfast-to-steadfast
 HEB,3,15,8,ye,you,pronoun-ye-to-you
+HEB,3,16,9,howbeit,however,word-howbeit-to-however
 HEB,3,17,18,carcases,carcasses,spelling-carcases-to-carcasses
 HEB,3,18,4,sware,swore,verb-sware-to-swore
 HEB,4,4,3,spake,spoke,verb-spake-to-spoke
@@ -19631,6 +19701,7 @@ ISA,10,3,30,ye,you,pronoun-ye-to-you
 ISA,10,5,6,mine,my,possessive-mine-before-listed-word-to-my
 ISA,10,5,15,mine,my,possessive-mine-before-listed-word-to-my
 ISA,10,6,6,an,a,article-an-to-a-before-consonant-sound
+ISA,10,7,1,Howbeit,However,word-howbeit-to-however
 ISA,10,7,3,meaneth,means,verb-meaneth-to-means
 ISA,10,7,7,doth,does,verb-doth-to-does
 ISA,10,8,3,saith,says,verb-saith-to-says
@@ -21835,6 +21906,7 @@ JDG,4,12,3,shewed,showed,spelling-shewed-to-showed
 JDG,4,14,16,hath,has,verb-hath-to-has
 JDG,4,14,20,thine,your,possessive-thine-default-to-your
 JDG,4,14,29,thee,you,pronoun-thee-to-you
+JDG,4,17,1,Howbeit,However,word-howbeit-to-however
 JDG,4,19,10,thee,you,pronoun-thee-to-you
 JDG,4,20,20,doth,does,verb-doth-to-does
 JDG,4,20,25,thee,you,pronoun-thee-to-you
@@ -22076,6 +22148,7 @@ JDG,11,26,34,ye,you,pronoun-ye-to-you
 JDG,11,27,7,thee,you,pronoun-thee-to-you
 JDG,11,27,9,thou,you,pronoun-thou-to-you
 JDG,11,27,10,doest,do,verb-doest-to-do
+JDG,11,28,1,Howbeit,However,word-howbeit-to-however
 JDG,11,30,12,thou,you,pronoun-thou-to-you
 JDG,11,30,13,shalt,shall,verb-shalt-to-shall
 JDG,11,30,22,mine,my,possessive-mine-before-listed-word-to-my
@@ -22233,6 +22306,7 @@ JDG,16,17,19,mine,my,possessive-mine-before-listed-word-to-my
 JDG,16,18,30,hath,has,verb-hath-to-has
 JDG,16,18,31,shewed,showed,spelling-shewed-to-showed
 JDG,16,20,8,thee,you,pronoun-thee-to-you
+JDG,16,22,1,Howbeit,However,word-howbeit-to-however
 JDG,16,23,28,hath,has,verb-hath-to-has
 JDG,16,24,16,hath,has,verb-hath-to-has
 JDG,16,26,24,standeth,stands,verb-standeth-to-stands
@@ -22292,6 +22366,7 @@ JDG,18,25,24,thou,you,pronoun-thou-to-you
 JDG,18,25,26,thy,your,possessive-thy-to-your
 JDG,18,25,32,thy,your,possessive-thy-to-your
 JDG,18,28,27,lieth,lies,verb-lieth-to-lies
+JDG,18,29,22,howbeit,however,word-howbeit-to-however
 JDG,19,5,34,thine,your,possessive-thine-default-to-your
 JDG,19,6,27,thee,you,pronoun-thee-to-you
 JDG,19,6,34,thine,your,possessive-thine-default-to-your
@@ -22338,6 +22413,7 @@ JDG,21,10,5,thither,there,direction-thither-to-there
 JDG,21,11,7,ye,you,pronoun-ye-to-you
 JDG,21,11,10,Ye,You,pronoun-ye-to-you
 JDG,21,11,20,hath,has,verb-hath-to-has
+JDG,21,18,1,Howbeit,However,word-howbeit-to-however
 JDG,21,18,23,giveth,gives,verb-giveth-to-gives
 JDG,21,19,34,goeth,goes,verb-goeth-to-goes
 JDG,21,21,18,ye,you,pronoun-ye-to-you
@@ -24447,6 +24523,7 @@ JER,44,2,2,saith,says,verb-saith-to-says
 JER,44,2,11,Ye,You,pronoun-ye-to-you
 JER,44,2,41,dwelleth,dwells,verb-dwelleth-to-dwells
 JER,44,3,32,ye,you,pronoun-ye-to-you
+JER,44,4,1,Howbeit,However,word-howbeit-to-however
 JER,44,6,5,mine,my,possessive-mine-before-listed-word-to-my
 JER,44,7,4,saith,says,verb-saith-to-says
 JER,44,7,15,Wherefore,Why,wherefore-why-jer-44-7-15
@@ -25167,6 +25244,7 @@ JHN,6,8,9,saith,says,verb-saith-to-says
 JHN,6,9,7,hath,has,verb-hath-to-has
 JHN,6,20,3,saith,says,verb-saith-to-says
 JHN,6,21,17,whither,where,direction-whither-to-where
+JHN,6,23,1,Howbeit,However,word-howbeit-to-however
 JHN,6,25,20,camest,came,verb-camest-to-came
 JHN,6,25,21,thou,you,pronoun-thou-to-you
 JHN,6,25,22,hither,here,direction-hither-to-here
@@ -25241,6 +25319,7 @@ JHN,7,7,9,hateth,hates,verb-hateth-to-hates
 JHN,7,8,2,ye,you,pronoun-ye-to-you
 JHN,7,12,21,Nay,No,nay-g3756-jhn-7-12-21
 JHN,7,12,24,deceiveth,deceives,verb-deceiveth-to-deceives
+JHN,7,13,1,Howbeit,However,word-howbeit-to-however
 JHN,7,13,4,spake,spoke,verb-spake-to-spoke
 JHN,7,15,7,knoweth,knows,verb-knoweth-to-knows
 JHN,7,18,3,speaketh,speaks,verb-speaketh-to-speaks
@@ -25256,6 +25335,7 @@ JHN,7,21,13,ye,you,pronoun-ye-to-you
 JHN,7,22,18,ye,you,pronoun-ye-to-you
 JHN,7,23,20,ye,you,pronoun-ye-to-you
 JHN,7,26,4,speaketh,speaks,verb-speaketh-to-speaks
+JHN,7,27,1,Howbeit,However,word-howbeit-to-however
 JHN,7,27,12,cometh,comes,verb-cometh-to-comes
 JHN,7,27,15,knoweth,knows,verb-knoweth-to-knows
 JHN,7,28,11,Ye,You,pronoun-ye-to-you
@@ -25490,6 +25570,7 @@ JHN,11,9,23,seeth,sees,verb-seeth-to-sees
 JHN,11,10,10,stumbleth,stumbles,verb-stumbleth-to-stumbles
 JHN,11,11,9,saith,says,verb-saith-to-says
 JHN,11,11,15,sleepeth,sleeps,verb-sleepeth-to-sleeps
+JHN,11,13,1,Howbeit,However,word-howbeit-to-however
 JHN,11,13,3,spake,spoke,verb-spake-to-spoke
 JHN,11,15,16,ye,you,pronoun-ye-to-you
 JHN,11,16,10,fellowdisciples,fellow disciples,split-fellowdisciples
@@ -25764,6 +25845,7 @@ JHN,16,5,20,thou,you,pronoun-thou-to-you
 JHN,16,6,11,hath,has,verb-hath-to-has
 JHN,16,10,10,ye,you,pronoun-ye-to-you
 JHN,16,12,11,ye,you,pronoun-ye-to-you
+JHN,16,13,1,Howbeit,However,word-howbeit-to-however
 JHN,16,13,36,shew,show,spelling-shew-to-show
 JHN,16,14,13,shew,show,spelling-shew-to-show
 JHN,16,15,6,hath,has,verb-hath-to-has
@@ -26977,6 +27059,7 @@ JOB,30,22,9,causest,cause,verb-causest-to-cause
 JOB,30,22,16,dissolvest,dissolve,verb-dissolvest-to-dissolve
 JOB,30,23,5,thou,you,pronoun-thou-to-you
 JOB,30,23,6,wilt,will,verb-wilt-to-will
+JOB,30,24,1,Howbeit,However,word-howbeit-to-however
 JOB,31,1,6,mine,my,possessive-mine-before-listed-word-to-my
 JOB,31,4,1,Doth,Does,verb-doth-to-does
 JOB,31,5,11,hath,has,verb-hath-to-has
@@ -31085,6 +31168,7 @@ MAT,17,16,6,thy,your,possessive-thy-to-your
 MAT,17,17,26,hither,here,direction-hither-to-here
 MAT,17,20,17,ye,you,pronoun-ye-to-you
 MAT,17,20,26,ye,you,pronoun-ye-to-you
+MAT,17,21,1,Howbeit,However,word-howbeit-to-however
 MAT,17,21,4,goeth,goes,verb-goeth-to-goes
 MAT,17,24,18,Doth,Does,verb-doth-to-does
 MAT,17,25,2,saith,says,verb-saith-to-says
@@ -31900,6 +31984,7 @@ MRK,5,7,26,thee,you,pronoun-thee-to-you
 MRK,5,7,30,thou,you,pronoun-thou-to-you
 MRK,5,8,11,thou,you,pronoun-thou-to-you
 MRK,5,9,7,thy,your,possessive-thy-to-your
+MRK,5,19,1,Howbeit,However,word-howbeit-to-however
 MRK,5,19,7,saith,says,verb-saith-to-says
 MRK,5,19,13,thy,your,possessive-thy-to-your
 MRK,5,19,23,hath,has,verb-hath-to-has
@@ -31964,6 +32049,7 @@ MRK,7,4,33,brasen,brazen,spelling-brasen-to-brazen
 MRK,7,5,11,thy,your,possessive-thy-to-your
 MRK,7,6,8,hath,has,verb-hath-to-has
 MRK,7,6,20,honoureth,honours,verb-honoureth-to-honours
+MRK,7,7,1,Howbeit,However,word-howbeit-to-however
 MRK,7,8,8,ye,you,pronoun-ye-to-you
 MRK,7,8,27,ye,you,pronoun-ye-to-you
 MRK,7,9,8,ye,you,pronoun-ye-to-you
@@ -32689,6 +32775,7 @@ NEH,9,32,14,keepest,keep,verb-keepest-to-keep
 NEH,9,32,26,thee,you,pronoun-thee-to-you
 NEH,9,32,28,hath,has,verb-hath-to-has
 NEH,9,32,53,thy,your,possessive-thy-to-your
+NEH,9,33,1,Howbeit,However,word-howbeit-to-however
 NEH,9,33,2,thou,you,pronoun-thou-to-you
 NEH,9,33,3,art,are,verb-art-to-are
 NEH,9,33,13,thou,you,pronoun-thou-to-you
@@ -32713,6 +32800,7 @@ NEH,10,29,2,clave,cleaved,verb-clave-to-cleaved
 NEH,10,33,3,shewbread,showbread,spelling-shewbread-to-showbread
 NEH,11,14,8,an,a,article-an-to-a-before-consonant-sound
 NEH,11,19,14,an,a,article-an-to-a-before-consonant-sound
+NEH,13,2,24,howbeit,however,word-howbeit-to-however
 NEH,13,9,10,thither,there,direction-thither-to-there
 NEH,13,17,19,ye,you,pronoun-ye-to-you
 NEH,13,18,22,ye,you,pronoun-ye-to-you
@@ -39389,6 +39477,7 @@ RUT,3,11,23,doth,does,verb-doth-to-does
 RUT,3,11,26,thou,you,pronoun-thou-to-you
 RUT,3,11,27,art,are,verb-art-to-are
 RUT,3,12,9,thy,your,possessive-thy-to-your
+RUT,3,12,12,howbeit,however,word-howbeit-to-however
 RUT,3,13,17,thee,you,pronoun-thee-to-you
 RUT,3,13,42,thee,you,pronoun-thee-to-you
 RUT,3,13,53,thee,you,pronoun-thee-to-you
@@ -41290,6 +41379,7 @@ SIR,45,3,29,shewed,showed,spelling-shewed-to-showed
 SIR,45,6,4,an,a,article-an-to-a-before-consonant-sound
 SIR,45,10,2,an,a,article-an-to-a-before-consonant-sound
 SIR,45,20,10,an,a,article-an-to-a-before-consonant-sound
+SIR,45,22,1,Howbeit,However,word-howbeit-to-however
 SIR,46,2,4,gat,got,verb-gat-to-got
 SIR,46,8,25,floweth,flows,verb-floweth-to-flows
 SIR,46,9,33,an,a,article-an-to-a-before-consonant-sound
@@ -41663,6 +41753,7 @@ TOB,2,10,13,mine,my,possessive-mine-before-listed-word-to-my
 TOB,2,10,23,mine,my,possessive-mine-before-listed-word-to-my
 TOB,2,10,30,mine,my,possessive-mine-before-listed-word-to-my
 TOB,2,13,17,whence,where,direction-whence-after-from-to-where
+TOB,2,14,16,Howbeit,However,word-howbeit-to-however
 TOB,2,14,43,thine,your,possessive-thine-default-to-your
 TOB,2,14,46,thy,your,possessive-thy-to-your
 TOB,2,14,50,thou,you,pronoun-thou-to-you
@@ -42282,6 +42373,7 @@ WIS,12,23,10,hast,have,verb-hast-to-have
 WIS,12,25,12,thou,you,pronoun-thou-to-you
 WIS,12,25,13,didst,did,verb-didst-to-did
 WIS,13,3,30,hath,has,verb-hath-to-has
+WIS,13,8,1,Howbeit,However,word-howbeit-to-however
 WIS,13,10,27,shew,show,spelling-shew-to-show
 WIS,13,10,28,art,are,verb-art-to-are
 WIS,13,11,5,felleth,fells,verb-felleth-to-fells
@@ -42315,6 +42407,7 @@ WIS,14,6,19,thy,your,possessive-thy-to-your
 WIS,14,7,8,cometh,comes,verb-cometh-to-comes
 WIS,14,11,26,stumblingblocks,stumbling blocks,split-stumblingblocks
 WIS,14,15,10,hath,has,verb-hath-to-has
+WIS,14,30,1,Howbeit,However,word-howbeit-to-however
 WIS,14,31,22,punisheth,punishes,verb-punisheth-to-punishes
 WIS,15,1,2,thou,you,pronoun-thou-to-you
 WIS,15,1,5,art,are,verb-art-to-are

@@ -2,7 +2,7 @@
  "name": "Topaz Bible — KJV Modernized Word Forms",
  "licence": "CC0-1.0",
  "source_profile": "eng.bible.kjv.modernized",
- "package_version": "1.4-primary.20261110.588.25",
+ "package_version": "1.4-primary.20261110.588.26",
  "mode": "display_only",
  "matching": {
   "token_field": "t",
@@ -34,8 +34,8 @@
  },
  "stats": {
   "tokens_in_kjv": 931489,
-  "tokens_changed": 42707,
-  "rules": 1287,
+  "tokens_changed": 42800,
+  "rules": 1288,
   "location_overrides": 449
  },
  "rules": [
@@ -14448,6 +14448,17 @@
    "replace": {
     "text": "first-begotten"
    }
+  },
+  {
+   "id": "word-howbeit-to-however",
+   "enabled": true,
+   "category": "spelling",
+   "match": {
+    "text": "howbeit"
+   },
+   "replace": {
+    "text": "however"
+   }
   }
  ],
  "location_overrides": [
@@ -21896,6 +21907,7 @@
   "direction-hither-to-here": 74,
   "verb-smiteth-to-smites": 13,
   "verb-brake-to-broke": 77,
+  "word-howbeit-to-however": 93,
   "pronoun-ye-to-you": 4279,
   "possessive-mine-before-listed-word-to-my": 641,
   "possessive-thine-before-verb-or-function-word-to-yours": 12,
