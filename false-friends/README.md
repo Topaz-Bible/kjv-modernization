@@ -32,12 +32,16 @@ choice is listed.
 3. **The Hebrew and Greek come second**, in the readings the KJV itself follows where manuscripts and editions differ.
 4. **One word for one word** is the normal case. Two words may replace one in special cases, admitted one kind at a
    time: *will* and *would* meaning "want", because today's verbs need a "to" (*will come* is *wants to come*); and
-   *wanted* meaning "lacked", once (*in need*, 2 Corinthians 11:9).
+   *wanted* meaning "lacked", once (*in need*, 2 Corinthians 11:9). An old expression can also give way to one
+   word: *by and by* is *immediately*.
 5. **A phrase is reworded only when the archaic word's replacement can't work without it.** "Would have passed by" is
    *wanted to pass by*: with *would* gone, "have passed" has to follow.
+   The same goes for "take thought": it is *be anxious*, because "take" only went with "thought".
 6. **The word order never changes.** "What will ye" is *What desire you*, wooden as it is.
 7. **The place decides.** Every place was read in its verse, with the Hebrew or Greek word where it is linked.
 8. **Where today's meaning already fits, the word stays.**
+9. **Every change that isn't plainly one word for another has its reason written down**, place by place, in
+   [reasons.md](reasons.md).
 
 ## The words
 
@@ -66,6 +70,7 @@ choice is listed.
 | discover | 40 | uncovered (18), uncover (9), reveal (5), uncovers (2), show (1), showed (1), removed (1), revealed (1), reveals (1), sighted (1) |
 | victuals | 38 | food (25), provisions (13) |
 | cunning | 35 | skilful (32), skill (2), learned (1) |
+| thought | 34 | anxious (13), be (9), not (7), being (2), are (2), by (1) |
 | husbandman | 33 | farmers (21), farmer (9), farmer’s (2), vinedresser (1) |
 | chapiter | 29 | capitals (16), capital (13) |
 | charity | 29 | love (28), lovingly (1) |
@@ -160,6 +165,7 @@ choice is listed.
 | latchet | 4 | strap (4) |
 | cockatrice | 4 | viper’s (2), viper (1), vipers (1) |
 | visage | 4 | face (4) |
+| by and by | 4 | immediately (4) |
 | milch | 3 | milk (3) |
 | vaunt | 3 | boast (1), flaunt (1), parades (1) |
 | pulse | 3 | vegetables (2), legumes (1) |
@@ -191,7 +197,7 @@ choice is listed.
 | quaternions | 1 | squads (1) |
 | sleight | 1 | trickery (1) |
 | admiration | 1 | amazement (1) |
-| **All** | **3002** | |
+| **All** | **3040** | |
 <!-- /counts -->
 
 ### Notes on the choices
@@ -224,6 +230,12 @@ choice is listed.
 - **Want** meant *lack*. Every one of the 66 changes, Psalm 23 included: "The LORD is my shepherd; I shall not lack."
   It becomes *lack*, *need* or *poverty*, *missing* people (2 Kings 10:19) and *lost* friends (Proverbs 19:7). That
   frees *want* for its everyday sense, above.
+- **By and by** meant *at once*, the opposite of today. All 4 places stand on Greek words for "immediately", and Mark
+  4:17 already has "immediately" where Matthew 13:21 has "by and by".
+- **Thought**, in "take thought", meant *worry*. Its 12 New Testament places stand on μεριμνάω, to be anxious, or its
+  compound, and no other "thought" in the New Testament does. So "take no thought for the morrow" (Matthew 6:34) is
+  *be not anxious*: Jesus isn't forbidding plans. 1 Samuel 9:5 has the Hebrew verb for worrying. "Thoughts" in
+  Psalms 94:19 and 139:23 may be troubled ones, but the word still works there, so it stays.
 - **Coast** meant a border or the land inside it, by the sea or not. It becomes *border*, *territory*, *region* and so
   on by place. Where the land really is beside the sea, it stays.
 - **Discover** becomes *uncover*, or *reveal* for a secret. Paul's ship "discovered" Cyprus, so there it is *sighted*.

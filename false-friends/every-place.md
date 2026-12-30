@@ -1,6 +1,6 @@
 # Every replaced word
 
-3002 places, from KJV package 1.4-primary.20261110.588.29. The King James words, with the replaced one in bold.
+3040 places, from KJV package 1.4-primary.20261110.588.30. The King James words, with the replaced one in bold.
 
 ## Meat (331)
 
@@ -1980,6 +1980,45 @@
 | Sirach 45:11 | With twisted scarlet, the work of the **cunning** workman, with precious stones graven like … | skilful |
 | 1 Maccabees 13:29 | And in these he made **cunning** devices, about the which he set … | skilful |
 
+## Thought (34)
+
+| Place | King James | Shown as |
+|---|---|---|
+| 1 Samuel 9:5 | … father leave caring for the asses, and **take** thought for us. | be |
+| 1 Samuel 9:5 | … leave caring for the asses, and take **thought** for us. | anxious |
+| Matthew 6:25 | Therefore I say unto you, **Take** no thought for your life, what … | Be |
+| Matthew 6:25 | Therefore I say unto you, Take **no** thought for your life, what ye … | not |
+| Matthew 6:25 | Therefore I say unto you, Take no **thought** for your life, what ye shall … | anxious |
+| Matthew 6:27 | Which of you by **taking** thought can add one cubit unto … | being |
+| Matthew 6:27 | Which of you by taking **thought** can add one cubit unto his … | anxious |
+| Matthew 6:28 | And why **take** ye thought for raiment? Consider the … | are |
+| Matthew 6:28 | And why take ye **thought** for raiment? Consider the lilies of … | anxious |
+| Matthew 6:31 | Therefore **take** no thought, saying, What shall we … | be |
+| Matthew 6:31 | Therefore take **no** thought, saying, What shall we eat? … | not |
+| Matthew 6:31 | Therefore take no **thought**, saying, What shall we eat? or, … | anxious |
+| Matthew 6:34 | **Take** therefore no thought for the morrow: … | Be |
+| Matthew 6:34 | Take therefore **no** thought for the morrow: for the … | not |
+| Matthew 6:34 | Take therefore no **thought** for the morrow: for the morrow … | anxious |
+| Matthew 6:34 | … for the morrow: for the morrow shall **take** thought for the things of itself. … | be |
+| Matthew 6:34 | … the morrow: for the morrow shall take **thought** for the things of itself. Sufficient … | anxious |
+| Matthew 10:19 | But when they deliver you up, **take** no thought how or what ye … | be |
+| Matthew 10:19 | But when they deliver you up, take **no** thought how or what ye shall … | not |
+| Matthew 10:19 | … when they deliver you up, take no **thought** how or what ye shall speak: … | anxious |
+| Mark 13:11 | … shall lead you, and deliver you up, **take** no thought beforehand what ye shall … | be |
+| Mark 13:11 | … lead you, and deliver you up, take **no** thought beforehand what ye shall speak, … | not |
+| Mark 13:11 | … you, and deliver you up, take no **thought** beforehand what ye shall speak, neither … | anxious |
+| Luke 12:11 | … the synagogues, and unto magistrates, and powers, **take** ye no thought how or what … | be |
+| Luke 12:11 | … and unto magistrates, and powers, take ye **no** thought how or what thing ye … | not |
+| Luke 12:11 | … unto magistrates, and powers, take ye no **thought** how or what thing ye shall … | anxious |
+| Luke 12:22 | … his disciples, Therefore I say unto you, **Take** no thought for your life, what … | Be |
+| Luke 12:22 | … disciples, Therefore I say unto you, Take **no** thought for your life, what ye … | not |
+| Luke 12:22 | … Therefore I say unto you, Take no **thought** for your life, what ye shall … | anxious |
+| Luke 12:25 | And which of you **with** taking thought can add to his … | by |
+| Luke 12:25 | And which of you with **taking** thought can add to his stature … | being |
+| Luke 12:25 | And which of you with taking **thought** can add to his stature one … | anxious |
+| Luke 12:26 | … do that thing which is least, why **take** ye thought for the rest? | are |
+| Luke 12:26 | … thing which is least, why take ye **thought** for the rest? | anxious |
+
 ## Husbandman (33)
 
 | Place | King James | Shown as |
@@ -3529,6 +3568,15 @@
 | Lamentations 4:8 | Their **visage** is blacker than a coal; they … | face |
 | Daniel 3:19 | … of fury, and the form of his **visage** was changed against Shadrach, Meshach, and … | face |
 | Wisdom 14:17 | … off, they took the counterfeit of his **visage** from far, and made an express … | face |
+
+## By and by (4)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Matthew 13:21 | … or persecution ariseth because of the word, **by and by** he is offended. | immediately |
+| Mark 6:25 | … saying, I will that thou give me **by and by** in a charger the head of … | immediately |
+| Luke 17:7 | … or feeding cattle, will say unto him **by and by**, when he is come from the … | immediately |
+| Luke 21:9 | … to pass; but the end is not **by and by**. | immediately |
 
 ## Milch (3)
 

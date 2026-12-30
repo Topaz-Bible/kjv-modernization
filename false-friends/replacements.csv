@@ -836,6 +836,8 @@ discomfit,1SA,7,10,33,discomfited,routed,וַיְהֻמֵּ֔ם
 coast,1SA,7,13,13,coast,territory,בִּגְב֣וּל
 coast,1SA,7,14,22,coasts,borders,גְּבוּלָ֔ן
 lucre,1SA,8,3,13,lucre,gain,הַבָּ֑צַע
+thought,1SA,9,5,34,take,be,
+thought,1SA,9,5,35,thought,anxious,וְדָ֥אַג
 peradventure,1SA,9,6,36,peradventure,perhaps,
 commune,1SA,9,25,15,communed,spoke,וַיְדַבֵּ֥ר
 sepulchre,1SA,10,2,17,sepulchre,tomb,קְבֻרַ֥ת
@@ -2263,9 +2265,24 @@ communicate,MAT,5,37,4,communication,speech,λόγος
 will,MAT,5,40,5,will,wants to,θέλοντι
 would,MAT,5,42,11,would,wants to,θέλοντα
 closet,MAT,6,6,9,closet,room,ταμίειον
+thought,MAT,6,25,6,Take,Be,μεριμνᾶτε
+thought,MAT,6,25,7,no,not,μή
+thought,MAT,6,25,8,thought,anxious,μεριμνᾶτε
 meat,MAT,6,25,37,meat,food,τροφῆς
 raiment,MAT,6,25,42,raiment,clothing,ἐνδύματος
+thought,MAT,6,27,5,taking,being,μεριμνῶν
+thought,MAT,6,27,6,thought,anxious,μεριμνῶν
+thought,MAT,6,28,3,take,are,μεριμνᾶτε
+thought,MAT,6,28,5,thought,anxious,μεριμνᾶτε
 raiment,MAT,6,28,7,raiment,clothing,ἐνδύματος
+thought,MAT,6,31,2,take,be,μεριμνήσητε
+thought,MAT,6,31,3,no,not,μή
+thought,MAT,6,31,4,thought,anxious,μεριμνήσητε
+thought,MAT,6,34,1,Take,Be,μεριμνησητε
+thought,MAT,6,34,3,no,not,μή
+thought,MAT,6,34,4,thought,anxious,μεριμνησητε
+thought,MAT,6,34,12,take,be,μεριμνήσει
+thought,MAT,6,34,13,thought,anxious,μεριμνήσει
 mote,MAT,7,3,6,mote,speck,κάρφος
 mote,MAT,7,4,14,mote,speck,κάρφος
 mote,MAT,7,5,23,mote,speck,κάρφος
@@ -2289,6 +2306,9 @@ straitly,MAT,9,30,8,straitly,strictly,ἐνεβριμήσατο
 brass,MAT,10,9,7,brass,copper,χαλκόν
 scrip,MAT,10,10,2,scrip,bag,πήραν
 meat,MAT,10,10,21,meat,food,τροφῆς
+thought,MAT,10,19,7,take,be,μεριμνήσητε
+thought,MAT,10,19,8,no,not,μή
+thought,MAT,10,19,9,thought,anxious,μεριμνήσητε
 raiment,MAT,11,8,14,raiment,garments,ἱματίοις
 save,MAT,11,27,25,save,except,μή
 will,MAT,11,27,34,will,desires to,βούληται
@@ -2296,6 +2316,9 @@ corn,MAT,12,1,12,corn,grain,σπορίμων
 corn,MAT,12,1,26,corn,grain,στάχυας
 will,MAT,12,7,10,will,desire to,θέλω
 would,MAT,12,38,14,would,want to,θέλομεν
+by and by,MAT,13,21,23,by,,εὐθύς
+by and by,MAT,13,21,24,and,,εὐθύς
+by and by,MAT,13,21,25,by,immediately,εὐθύς
 tares,MAT,13,25,10,tares,weeds,ζιζάνια
 tares,MAT,13,26,15,tares,weeds,ζιζάνια
 tares,MAT,13,27,27,tares,weeds,ζιζάνια
@@ -2409,6 +2432,9 @@ would,MRK,6,19,9,would,wanted,ἤθελεν
 would,MRK,6,19,10,have,to,ἀποκτεῖναι
 would,MRK,6,19,11,killed,kill,ἀποκτεῖναι
 will,MRK,6,25,15,will,desire,θέλω
+by and by,MRK,6,25,20,by,,εξ αυτης
+by and by,MRK,6,25,21,and,,εξ αυτης
+by and by,MRK,6,25,22,by,immediately,εξ αυτης
 charger,MRK,6,25,25,charger,platter,πίνακι
 charger,MRK,6,28,7,charger,platter,πίνακι
 would,MRK,6,48,32,would,wanted,ἤθελεν
@@ -2448,6 +2474,9 @@ husbandman,MRK,12,9,16,husbandmen,farmers,γεωργούς
 superscription,MRK,12,16,15,superscription,inscription,ἐπιγραφή
 room,MRK,12,39,11,rooms,places,πρωτοκλισίας
 want,MRK,12,44,14,want,poverty,ὑστερήσεως
+thought,MRK,13,11,11,take,be,προμεριμνᾶτε
+thought,MRK,13,11,12,no,not,μή
+thought,MRK,13,11,13,thought,anxious,προμεριμνᾶτε
 meat,MRK,14,3,16,meat,table,κατακειμένου
 will,MRK,14,12,19,wilt,desire,θέλεις
 wist,MRK,14,40,16,wist,knew,ἤδεισαν
@@ -2519,8 +2548,19 @@ sepulchre,LUK,11,47,8,sepulchres,tombs,μνημεῖα
 allow,LUK,11,48,7,allow,approve,συνευδοκεῖτε
 sepulchre,LUK,11,48,22,sepulchres,tombs,μνημεῖα
 closet,LUK,12,3,24,closets,rooms,ταμείοις
+thought,LUK,12,11,14,take,be,μεριμνᾶτε
+thought,LUK,12,11,16,no,not,μή
+thought,LUK,12,11,17,thought,anxious,μεριμνᾶτε
+thought,LUK,12,22,12,Take,Be,μεριμνᾶτε
+thought,LUK,12,22,13,no,not,μή
+thought,LUK,12,22,14,thought,anxious,μεριμνᾶτε
 meat,LUK,12,23,6,meat,food,τροφῆς
 raiment,LUK,12,23,13,raiment,clothing,ἐνδύματος
+thought,LUK,12,25,5,with,by,μεριμνῶν
+thought,LUK,12,25,6,taking,being,μεριμνῶν
+thought,LUK,12,25,7,thought,anxious,μεριμνῶν
+thought,LUK,12,26,15,take,are,μεριμνᾶτε
+thought,LUK,12,26,17,thought,anxious,μεριμνᾶτε
 meat,LUK,12,37,31,meat,eat,ἀνακλινεῖ
 suffer,LUK,12,39,26,suffered,allowed,ἀφῆκεν
 meat,LUK,12,42,28,meat,food,σιτομέτριον
@@ -2542,6 +2582,9 @@ candle,LUK,15,8,18,candle,lamp,λύχνον
 want,LUK,15,14,21,want,need,ὑστερεῖσθαι
 meet,LUK,15,32,3,meet,fitting,ἔδει
 would,LUK,16,26,19,would,want to,θέλοντες
+by and by,LUK,17,7,16,by,,εὐθέως
+by and by,LUK,17,7,17,and,,εὐθέως
+by and by,LUK,17,7,18,by,immediately,εὐθέως
 meat,LUK,17,7,31,meat,eat,ἀνάπεσαι
 trow,LUK,17,9,16,trow,think,δοκῶ
 save,LUK,17,18,12,save,except,εἰ
@@ -2560,6 +2603,9 @@ husbandman,LUK,20,16,7,husbandmen,farmers,γεωργούς
 superscription,LUK,20,24,8,superscription,inscription,ἐπιγραφήν
 room,LUK,20,46,28,rooms,places,πρωτοκλισίας
 penury,LUK,21,4,19,penury,poverty,ὑστερήματος
+by and by,LUK,21,9,26,by,,εὐθέως
+by and by,LUK,21,9,27,and,,εὐθέως
+by and by,LUK,21,9,28,by,immediately,εὐθέως
 commune,LUK,22,4,7,communed,spoke,συνελάλησεν
 will,LUK,22,9,7,wilt,desire,θέλεις
 meat,LUK,22,27,9,meat,table,ἀνακείμενος

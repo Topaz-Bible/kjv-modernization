@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- **“By and by” → “immediately”** (4 places) and **“take thought” → “be anxious”** (13) in the optional layer. Both now say
+  the opposite of, or something other than, what the KJV meant. The layer now has 3,040 places. KJV package 588.30.
+- **A reason for every harder change**: [false-friends/reasons.md](false-friends/reasons.md) explains all 240 places of *by
+  and by*, *thought*, *want*, *would* and *will*, one by one, and the build fails if a phrase change has none.
 - **“Want” no longer means “lack”** in the optional layer: all 66 places changed (“I shall not lack”, Psalm 23:1). That frees
   the word, so 67 of the 157 *will/would* places below now say *want* in place of *desire*: “Herod wants to kill you”
   (Luke 13:31). The layer now replaces 3,002 words. KJV package 588.29. (588.28 briefly changed the word order in 29
