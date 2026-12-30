@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- **“Will” and “would” meaning “want”** in the optional layer ([false-friends/](false-friends/)): 157 places, found from
+  the Greek and Hebrew underneath. They become *desire*, or *wish* for something that isn't so (7 places). “If any man
+  will come after me” → “desires to come after me”; “would have passed by them” → “desired to pass by them”. 84 more were
+  read and left. The layer now replaces 2,934 words. KJV package 588.27.
 - **“Howbeit” → “however”** in the KJVo: all 93 places, Apocrypha included. The one word fits every time. A comma follows it (90 places) unless one is there already or it reads “However then” (Galatians 4:8). KJV package 588.26.
 - **More words in the optional layer** ([false-friends/](false-friends/)): now 2,726 places and 144 words. Added: rare words (*eschew* → *shun*, *privily* → *secretly*, *guile* → *deceit*, *chapiter* → *capital*) and familiar words that mislead (*closet* → *room*, *candle* → *lamp*, *brass* → *bronze*, *duke* → *chief*). They were found by measure: how rare the word is today, whether modern Bibles still use it in the same verses, and whether one word can take its place.
 - **“Prove” and “press” are the KJV's again** in that layer, along with *replenish* in Jeremiah 31:25. Readers still understand them.

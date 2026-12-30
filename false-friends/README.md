@@ -29,7 +29,9 @@ choice is listed.
    choices stand.
 2. **One word for one word.** Nothing is added or dropped around it, so every change can be traced. That
    rules out some natural phrasings: "let the children come" would need the KJV's "to" taken away, so
-   "suffer" becomes "allow".
+   "suffer" becomes "allow". The one exception is *will* and *would* meaning "want": today's verbs need a
+   "to", so *would pass* is *desired to pass*, and in *would have passed* the KJV's three words become
+   *desired*, *to*, *pass*.
 3. **The place decides.** Every place was read in its verse, with the Hebrew or Greek word where it is linked.
 4. **Where today's meaning already fits, the word stays.**
 
@@ -40,11 +42,13 @@ choice is listed.
 |---|---:|---|
 | meat | 331 | food (161), grain (133), foods (16), table (15), eat (5), provision (1) |
 | brass | 169 | bronze (166), copper (3) |
+| would | 135 | desired (41), desire (22), to (22), desire to (11), wish (7), desired to (6), resolved to (3), take (2), gather (2), know (2), reign (1), see (1), devour (1), slay (1), to be (1), desires to (1), kill (1), pass (1), to hear (1), eat (1), do (1), enter (1), make (1), judge (1), to learn (1), retain (1), inherit (1) |
 | suburbs | 117 | pastures (112), outskirts (5) |
 | coast | 111 | borders (37), border (36), territory (14), regions (12), territories (3), region (3), ends (3), bank (1), boundary (1), banks (1) |
 | corn | 107 | grain (106), grainfloor (1) |
 | suffer | 99 | allow (46), allowed (26), permit (6), endure (6), tolerate (4), allows (4), permitted (4), endured (1), allowing (1), bear (1) |
 | sepulchre | 75 | tomb (59), tombs (16) |
+| will | 73 | desire (34), desires to (22), desire to (10), to be (3), to go (1), to see (1), to know (1), to put (1) |
 | save | 67 | except (66), less (1) |
 | raiment | 60 | clothing (51), garments (9) |
 | duke | 59 | chief (43), chiefs (15), commander (1) |
@@ -182,7 +186,7 @@ choice is listed.
 | quaternions | 1 | squads (1) |
 | sleight | 1 | trickery (1) |
 | admiration | 1 | amazement (1) |
-| **All** | **2726** | |
+| **All** | **2934** | |
 <!-- /counts -->
 
 ### Notes on the choices
@@ -201,6 +205,15 @@ choice is listed.
 - **Save** becomes *except*. It was in the KJVo until 2026-12-25; it moved here because "but" or "only" fits
   some places as well as "except" does ([every place and its Hebrew or Greek](save-except.md)).
 
+- **Will** and **would** once meant *want*: "I would" was "I wanted" or "I wish". Today they only point to the future
+  or to an "if", so the sentence still makes sense and says something else. "Herod will kill thee" (Luke 13:31) is
+  *Herod wants to*; "he would have passed by them" (Mark 6:48) is *he meant to*. The Greek shows which is which:
+  every New Testament *will* and *would* standing on θέλω, βούλομαι or ὄφελον was read, and 123 of them changed.
+  - *Desire* is the usual choice, because the KJV already uses it for θέλω (Mark 9:35, Luke 20:46). *Want* would make
+    a new false friend: in the KJV it means *lack*.
+  - *Wish* is kept for longing after something that isn't so: "I wish you were cold or hot" (Revelation 3:15).
+  - "Would not" meaning *refused* stays, and so do "I would have you know" and "whom he will". They still work.
+  - Joshua 17:12 and Judges 1:27, 35 are *resolved to*: the Hebrew says the Canaanites were set on staying.
 - **Coast** meant a border or the land inside it, by the sea or not. It becomes *border*, *territory*, *region* and so
   on by place. Where the land really is beside the sea, it stays.
 - **Discover** becomes *uncover*, or *reveal* for a secret. Paul's ship "discovered" Cyprus, so there it is *sighted*.
@@ -223,6 +236,7 @@ gathers her food in the harvest" (Proverbs 6:8). The KJV has two words there, *m
 <!-- left: written by tools/build_false_friends.py -->
 | Word | Place | Why it stays |
 |---|---|---|
+| would | Exodus 16:3; Numbers 11:29; Numbers 14:2; Numbers 20:3; Deuteronomy 28:67; Joshua 7:7; Judges 9:29; 2 Samuel 18:33; 2 Kings 5:3; Acts 26:29; 1 Corinthians 4:8; 2 Corinthians 11:1 | “would to God” is still understood; only Acts 26:29 has “God” in the Greek or Hebrew |
 | coast | Numbers 24:24; Numbers 34:3; Joshua 9:1; Joshua 15:12; Ezekiel 25:16; Zephaniah 2:5; Zephaniah 2:6; Zephaniah 2:7; Judith 1:7; Judith 2:28; Judith 3:6; Judith 5:2; Judith 7:8; 1 Maccabees 7:1; 1 Maccabees 11:8; 1 Maccabees 15:38; 2 Maccabees 8:11; Matthew 4:13; Luke 6:17; Acts 27:2 | today’s sense fits: the land beside the sea |
 | careful | Deuteronomy 15:5; 1 Esdras 6:27; 1 Esdras 6:29; 1 Esdras 7:2; Wisdom 12:22; Sirach 38:29; Baruch 3:18; 2 Maccabees 2:25; 2 Maccabees 8:31; 2 Maccabees 11:15; 2 Maccabees 14:9; Titus 3:8 | today’s sense fits: taking care |
 | vial | 1 Samuel 10:1 | today’s sense fits: a small flask |
@@ -251,9 +265,17 @@ gathers her food in the harvest" (Proverbs 6:8). The KJV has two words there, *m
 | apothecary | Sirach 38:8 | today’s sense fits: one who makes medicines |
 | prevent | 1 Maccabees 6:27 | today’s sense fits: stop them |
 | discomfit | 2 Maccabees 14:17 | today’s sense fits: shaken, thrown off |
+| would | Matthew 2:18; Matthew 18:30; Matthew 22:3; Matthew 23:37; Matthew 27:34; Mark 6:26; Luke 13:34; Luke 15:28; Luke 18:4; Luke 18:13; John 7:1; Acts 7:39; 2 Thessalonians 3:10; Philemon 1:14; 2 John 1:12 | today’s sense fits: “would not” and “will not” still say someone refused |
+| will | Matthew 8:2; Matthew 8:3; Matthew 11:14; Matthew 15:28; Matthew 17:4; Matthew 20:15; Matthew 26:15; Matthew 26:39; Mark 1:40; Mark 1:41; Mark 6:22; Mark 14:7; Mark 14:36; Luke 4:6; Luke 5:12; Luke 5:13; John 5:21; John 15:7; Acts 18:21; Acts 25:9; Romans 7:18; Romans 9:16; Romans 9:18; 1 Corinthians 4:19; 1 Corinthians 7:36; 1 Corinthians 7:39; 1 Corinthians 12:11; 2 Corinthians 8:11; Philippians 2:13; James 4:15; Revelation 11:6; Revelation 22:17 | today’s sense fits: as someone chooses |
+| will | Matthew 15:32; Matthew 21:29; Matthew 23:4; Luke 19:14; John 5:40; Acts 18:15; 3 John 1:13 | today’s sense fits: “would not” and “will not” still say someone refused |
 | sepulchre | Matthew 23:29 | the verse already has “tombs” for another Greek word |
+| would | Mark 7:24; Luke 1:62; Romans 1:13; Romans 16:19; 1 Corinthians 7:32; 1 Corinthians 11:3; 1 Corinthians 12:1; 2 Corinthians 1:8; 1 Thessalonians 4:13 | today’s sense fits: “I would have you…” still means I want you to |
+| will | Luke 12:49; Acts 17:18 | the words would have to change places |
 | suffer | Luke 22:51 | the Greek may mean “let them go this far” or “no more of this”; every one-word choice picks a side |
+| will | Acts 9:6 | today’s sense fits: “I would have you…” still means I want you to |
 | meat | Acts 15:29 | some modern translations say “meat” here, from the context |
+| would | Acts 16:3 | the words would have to change places |
+| would | Acts 25:20; Acts 26:5 | today’s sense fits: as someone chooses |
 | meat | 1 Corinthians 3:2 | “milk… not meat” is a contrast a reader follows; “milk… not food” would not make sense |
 | brass | 1 Corinthians 13:1 | today’s sense fits: a brass instrument |
 | suffer | 2 Corinthians 11:19 | “suffer fools gladly” is still said, and understood |
