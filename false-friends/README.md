@@ -25,15 +25,19 @@ choice is listed.
 
 ## How each replacement was chosen
 
-1. **It says what the KJV's word meant**, not what we think the KJV should have said. The translators'
-   choices stand.
-2. **One word for one word.** Nothing is added or dropped around it, so every change can be traced. That
-   rules out some natural phrasings: "let the children come" would need the KJV's "to" taken away, so
-   "suffer" becomes "allow". The one exception is *will* and *would* meaning "want": today's verbs need a
-   "to", so *would pass* is *wanted to pass*, and in *would have passed* the KJV's three words become
-   *wanted*, *to*, *pass*. Questions take today's order: *what will ye* is *what do | you want*.
-3. **The place decides.** Every place was read in its verse, with the Hebrew or Greek word where it is linked.
-4. **Where today's meaning already fits, the word stays.**
+1. **An archaic word is the only way in.** A change starts from a word, or a sense of a word, that has died out.
+   We don't look for awkward phrases to smooth. That would be translating, and this is an overlay.
+2. **The KJV translators' meaning comes first.** Each replacement says what they meant by their word, not what we
+   think they should have said.
+3. **The Hebrew and Greek come second**, in the readings the KJV itself follows where manuscripts and editions differ.
+4. **One word for one word** is the normal case. Two words may replace one in special cases, admitted one kind at a
+   time: *will* and *would* meaning "want", because today's verbs need a "to" (*will come* is *wants to come*); and
+   *wanted* meaning "lacked", once (*in need*, 2 Corinthians 11:9).
+5. **A phrase is reworded only when the archaic word's replacement can't work without it.** "Would have passed by" is
+   *wanted to pass by*: with *would* gone, "have passed" has to follow.
+6. **The word order never changes.** "What will ye" is *What desire you*, wooden as it is.
+7. **The place decides.** Every place was read in its verse, with the Hebrew or Greek word where it is linked.
+8. **Where today's meaning already fits, the word stays.**
 
 ## The words
 
@@ -42,15 +46,15 @@ choice is listed.
 |---|---:|---|
 | meat | 331 | food (161), grain (133), foods (16), table (15), eat (5), provision (1) |
 | brass | 169 | bronze (166), copper (3) |
-| would | 143 | wanted (26), to (23), desire (16), desired (12), want to (9), wish (7), do (6), wanted to (5), you want (4), resolved to (3), i want (3), desired to (2), take (2), did (2), gather (2), know (2), reign (1), see (1), devour (1), slay (1), to be (1), wants to (1), kill (1), pass (1), to hear (1), eat (1), enter (1), make (1), judge (1), would like to (1), desire to (1), to learn (1), want (1), retain (1), inherit (1) |
+| would | 137 | wanted (26), to (23), desire (21), desired (14), want to (9), wish (7), wanted to (5), resolved to (3), desired to (2), take (2), gather (2), to hear (2), know (2), want (2), reign (1), see (1), devour (1), slay (1), to be (1), wants to (1), kill (1), pass (1), eat (1), do (1), enter (1), make (1), judge (1), desire to (1), to learn (1), retain (1), inherit (1) |
 | suburbs | 117 | pastures (112), outskirts (5) |
 | coast | 111 | borders (37), border (36), territory (14), regions (12), territories (3), region (3), ends (3), bank (1), boundary (1), banks (1) |
 | corn | 107 | grain (106), grainfloor (1) |
 | suffer | 99 | allow (46), allowed (26), permit (6), endure (6), tolerate (4), allows (4), permitted (4), endured (1), allowing (1), bear (1) |
-| will | 93 | do (22), you want (20), wants to (17), desire (11), want to (6), desires to (5), desire to (4), to be (2), want to go (1), want to be (1), to see (1), to know (1), want (1), to put (1) |
 | sepulchre | 75 | tomb (59), tombs (16) |
+| will | 73 | desire (33), wants to (17), want to (6), desires to (5), desire to (4), to be (3), to go (1), to see (1), to know (1), want (1), to put (1) |
 | save | 67 | except (66), less (1) |
-| want | 67 | lack (25), lacks (10), lacking (8), need (7), poverty (6), lacked (3), needs (2), missing (2), lost (1), do (1), you need (1), in need (1) |
+| want | 66 | lack (25), lacks (10), need (8), lacking (8), poverty (6), lacked (3), needs (2), missing (2), lost (1), in need (1) |
 | raiment | 60 | clothing (51), garments (9) |
 | duke | 59 | chief (43), chiefs (15), commander (1) |
 | candlestick | 58 | lampstand (46), lampstands (12) |
@@ -187,7 +191,7 @@ choice is listed.
 | quaternions | 1 | squads (1) |
 | sleight | 1 | trickery (1) |
 | admiration | 1 | amazement (1) |
-| **All** | **3029** | |
+| **All** | **3002** | |
 <!-- /counts -->
 
 ### Notes on the choices
@@ -210,9 +214,9 @@ choice is listed.
   or to an "if", so the sentence still makes sense and says something else. "Herod will kill thee" (Luke 13:31) is
   *Herod wants to*; "he would have passed by them" (Mark 6:48) is *he meant to*. The Greek shows which is which:
   every New Testament *will* and *would* standing on θέλω, βούλομαι or ὄφελον was read, and 123 of them changed.
-  - *Want* is the usual choice (95 places). The NKJV, NIV, BSB and World English Bible use it in most of them too.
-  - *Desire* stays (51) where most of those have it, as with God's own will ("who desires to have all men to be
-    saved", 1 Timothy 2:4), and where *want* won't fit the KJV's grammar: "I desire that men pray" (1 Timothy 2:8), "the
+  - *Want* is the usual choice (67 places). The NKJV, NIV, BSB and World English Bible use it in most of them too.
+  - *Desire* stays (80) where most of those have it, as with God's own will ("who desires to have all men to be
+    saved", 1 Timothy 2:4), and where *want* won't fit the KJV's grammar or word order: "What desire you" (Mark 10:36), "I desire that men pray" (1 Timothy 2:8), "the
     evil which I desire not" (Romans 7:19).
   - *Wish* is kept for longing after something that isn't so: "I wish you were cold or hot" (Revelation 3:15).
   - "Would not" meaning *refused* stays, and so do "I would have you know" and "whom he will". They still work.

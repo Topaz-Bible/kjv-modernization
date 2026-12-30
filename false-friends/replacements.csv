@@ -669,8 +669,7 @@ coast,JOS,15,1,35,coast,border,
 coast,JOS,15,4,21,coast,border,הַגְּב֖וּל
 coast,JOS,15,4,31,coast,border,גְּב֥וּל
 coast,JOS,15,12,17,coast,border,גְּב֧וּל
-would,JOS,15,18,34,wouldest,do,ךְ
-would,JOS,15,18,35,thou,you want,ךְ
+would,JOS,15,18,34,wouldest,desire,ךְ
 nether,JOS,15,19,30,nether,lower,תַּחְתִּיּֽוֹת
 coast,JOS,15,21,15,coast,border,גְּב֥וּל
 coast,JOS,16,3,7,coast,border,גְּב֣וּל
@@ -759,8 +758,7 @@ meat,JOS,22,23,22,meat,grain,
 meat,JOS,22,29,26,meat,grain,
 meat,JDG,1,7,19,meat,food,
 requite,JDG,1,7,30,requited,repaid,שִׁלַּם
-will,JDG,1,14,35,wilt,do,ךְ
-will,JDG,1,14,36,thou,you want,ךְ
+will,JDG,1,14,35,wilt,desire,ךְ
 nether,JDG,1,15,33,nether,lower,תַּחְתִּֽית
 coast,JDG,1,18,7,coast,territory,גְּבוּלָ֔הּ
 coast,JDG,1,18,13,coast,territory,גְּבוּלָ֑הּ
@@ -941,8 +939,7 @@ save,2SA,22,32,5,save,except,מִבַּלְעֲדֵ֣י
 save,2SA,22,32,13,save,except,מִֽבַּלְעֲדֵ֥י
 strait,2SA,24,14,11,strait,distress,צַר
 coast,1KI,1,3,11,coasts,borders,גְּב֣וּל
-would,1KI,1,16,15,wouldest,do,
-would,1KI,1,16,16,thou,you want,
+would,1KI,1,16,15,wouldest,desire,
 room,1KI,2,35,12,room,place,
 room,1KI,2,35,26,room,place,
 save,1KI,3,18,33,save,except,זוּלָתִ֥י
@@ -1273,8 +1270,7 @@ suffer,EST,3,8,49,suffer,tolerate,
 post,EST,3,13,7,posts,couriers,הָרָצִים֮
 post,EST,3,15,2,posts,couriers,הֽ͏ָרָצִ֞ים
 raiment,EST,4,4,21,raiment,garments,בְּגָדִ֜ים
-will,EST,5,3,8,wilt,do,
-will,EST,5,3,9,thou,you want,
+will,EST,5,3,8,wilt,desire,
 post,EST,8,10,20,posts,couriers,הָרָצִ֨ים
 post,EST,8,14,3,posts,couriers,הָרָצִ֞ים
 eschew,JOB,1,1,27,eschewed,shunned,וְסָ֥ר
@@ -2044,8 +2040,7 @@ raiment,SIR,11,4,7,raiment,garments,
 want,SIR,11,12,13,wanting,lacking,
 discover,SIR,11,27,19,discovered,revealed,
 imagine,SIR,12,16,13,imagineth,plots,
-want,SIR,13,6,28,wantest,do,
-want,SIR,13,6,29,thou,you need,
+want,SIR,13,6,28,wantest,need,
 meat,SIR,13,7,8,meats,foods,
 communicate,SIR,13,11,20,communication,conversation,
 replenish,SIR,16,4,11,replenished,filled,
@@ -2304,8 +2299,7 @@ would,MAT,12,38,14,would,want to,θέλομεν
 tares,MAT,13,25,10,tares,weeds,ζιζάνια
 tares,MAT,13,26,15,tares,weeds,ζιζάνια
 tares,MAT,13,27,27,tares,weeds,ζιζάνια
-will,MAT,13,28,15,Wilt,Do,θέλεις
-will,MAT,13,28,16,thou,you want,θέλεις
+will,MAT,13,28,15,Wilt,Desire,θέλεις
 tares,MAT,13,29,11,tares,weeds,ζιζάνια
 tares,MAT,13,30,25,tares,weeds,ζιζάνια
 tares,MAT,13,36,26,tares,weeds,ζιζανίων
@@ -2340,12 +2334,10 @@ suffer,MAT,19,14,4,Suffer,allow,ἄφετε
 will,MAT,19,17,23,wilt,want to,θέλεις
 will,MAT,19,21,7,wilt,want to,θέλεις
 will,MAT,20,14,10,will,want to,θέλω
-will,MAT,20,21,7,wilt,do,θέλεις
-will,MAT,20,21,8,thou,you want,θέλεις
+will,MAT,20,21,7,wilt,desire,θέλεις
 will,MAT,20,26,11,will,wants to,θέλῃ
 will,MAT,20,27,3,will,wants to,θέλῃ
-will,MAT,20,32,11,will,do,θέλετε
-will,MAT,20,32,12,ye,you want,θέλετε
+will,MAT,20,32,11,will,desire,θέλετε
 presently,MAT,21,19,36,presently,immediately,παραχρῆμα
 husbandman,MAT,21,33,33,husbandmen,farmers,γεωργοῖς
 husbandman,MAT,21,34,16,husbandmen,farmers,γεωργούς
@@ -2358,8 +2350,7 @@ superscription,MAT,22,20,11,superscription,inscription,ἐπιγραφή
 room,MAT,23,6,5,rooms,places,πρωτοκλισίαν
 suffer,MAT,23,13,26,suffer,allow,ἀφίετε
 sepulchre,MAT,23,27,14,sepulchres,tombs,τάφοις
-would,MAT,23,37,19,would,did,ἠθέλησα
-would,MAT,23,37,20,I,I want,ἠθέλησα
+would,MAT,23,37,19,would,desired,ἠθέλησα
 would,MAT,23,37,21,have,to,ἠθέλησα
 would,MAT,23,37,22,gathered,gather,ἐπισυναγαγεῖν
 suffer,MAT,24,43,28,suffered,allowed,εἴασεν
@@ -2368,16 +2359,13 @@ usury,MAT,25,27,24,usury,interest,τόκῳ
 meat,MAT,25,35,10,meat,food,φαγεῖν
 meat,MAT,25,42,11,meat,food,φαγεῖν
 meat,MAT,26,7,25,meat,table,ἀνακειμένου
-will,MAT,26,17,20,wilt,do,θέλεις
-will,MAT,26,17,21,thou,you want,θέλεις
+will,MAT,26,17,20,wilt,desire,θέλεις
 presently,MAT,26,53,14,presently,immediately,παραστήσει
 bewray,MAT,26,73,26,bewrayeth,betrays,δῆλον
 wont,MAT,27,15,8,wont,accustomed,εἰώθει
 would,MAT,27,15,18,would,wanted,ἤθελον
-will,MAT,27,17,12,will,do,θέλετε
-will,MAT,27,17,13,ye,you want,θέλετε
-will,MAT,27,21,12,will,do,θέλετε
-will,MAT,27,21,13,ye,you want,θέλετε
+will,MAT,27,17,12,will,desire,θέλετε
+will,MAT,27,21,12,will,desire,θέλετε
 raiment,MAT,27,31,19,raiment,clothing,ἱμάτια
 vesture,MAT,27,35,31,vesture,clothing,ἱματισμόν
 will,MAT,27,43,12,will,wants to,θέλει
@@ -2446,12 +2434,10 @@ wont,MRK,10,1,30,wont,accustomed,εἰώθει
 suffer,MRK,10,4,5,suffered,permitted,ἐπέτρεψεν
 suffer,MRK,10,14,14,Suffer,allow,ἄφετε
 would,MRK,10,35,15,would,desire,θέλομεν
-would,MRK,10,36,7,would,do,θέλετε
-would,MRK,10,36,8,ye,you want,θέλετε
+would,MRK,10,36,7,would,desire,θέλετε
 will,MRK,10,43,11,will,wants to,θέλῃ
 will,MRK,10,44,5,will,wants to,θέλῃ
-will,MRK,10,51,9,wilt,do,θέλεις
-will,MRK,10,51,10,thou,you want,θέλεις
+will,MRK,10,51,9,wilt,desire,θέλεις
 haply,MRK,11,13,13,haply,perhaps,ἄρα
 suffer,MRK,11,16,4,suffer,allow,ἤφιεν
 husbandman,MRK,12,1,38,husbandmen,farmers,γεωργοῖς
@@ -2463,13 +2449,10 @@ superscription,MRK,12,16,15,superscription,inscription,ἐπιγραφή
 room,MRK,12,39,11,rooms,places,πρωτοκλισίας
 want,MRK,12,44,14,want,poverty,ὑστερήσεως
 meat,MRK,14,3,16,meat,table,κατακειμένου
-will,MRK,14,12,19,wilt,do,θέλεις
-will,MRK,14,12,20,thou,you want,θέλεις
+will,MRK,14,12,19,wilt,desire,θέλεις
 wist,MRK,14,40,16,wist,knew,ἤδεισαν
-will,MRK,15,9,6,Will,Do,θέλετε
-will,MRK,15,9,7,ye,you want,θέλετε
-will,MRK,15,12,10,will,do,θέλετε
-will,MRK,15,12,11,ye,you want,θέλετε
+will,MRK,15,9,6,Will,Desire,θέλετε
+will,MRK,15,12,10,will,desire,θέλετε
 superscription,MRK,15,26,3,superscription,inscription,ἐπιγραφή
 sepulchre,MRK,15,46,21,sepulchre,tomb,μνημείῳ
 sepulchre,MRK,15,46,38,sepulchre,tomb,μνημείου
@@ -2522,8 +2505,7 @@ will,LUK,9,23,10,will,wants to,θέλει
 will,LUK,9,24,3,will,wants to,θέλῃ
 raiment,LUK,9,29,14,raiment,clothing,ἱματισμός
 suffer,LUK,9,41,18,suffer,endure,ἀνέξομαι
-will,LUK,9,54,13,wilt,do,θέλεις
-will,LUK,9,54,14,thou,you want,θέλεις
+will,LUK,9,54,13,wilt,desire,θέλεις
 suffer,LUK,9,59,12,suffer,permit,ἐπίτρεψον
 scrip,LUK,10,4,5,scrip,bag,πήραν
 will,LUK,10,22,35,will,desires to,βούληται
@@ -2545,8 +2527,7 @@ meat,LUK,12,42,28,meat,food,σιτομέτριον
 hale,LUK,12,58,27,hale,drag,κατασύρῃ
 strait,LUK,13,24,7,strait,narrow,στενῆς
 will,LUK,13,31,21,will,wants to,θέλει
-would,LUK,13,34,18,would,did,ἠθέλησα
-would,LUK,13,34,19,I,I want,ἐπισυνάξαι
+would,LUK,13,34,18,would,desired,ἠθέλησα
 would,LUK,13,34,20,have,to,ἐπισυνάξαι
 would,LUK,13,34,21,gathered,gather,ἐπισυνάξαι
 room,LUK,14,7,21,rooms,places,πρωτοκλισίας
@@ -2567,8 +2548,7 @@ save,LUK,17,18,12,save,except,εἰ
 demand,LUK,17,20,5,demanded,asked,ἐπερωτηθείς
 suffer,LUK,18,16,9,Suffer,allow,ἄφετε
 save,LUK,18,19,14,save,except,εἰ
-will,LUK,18,41,3,wilt,do,θέλεις
-will,LUK,18,41,4,thou,you want,θέλεις
+will,LUK,18,41,3,wilt,desire,θέλεις
 napkin,LUK,19,20,19,napkin,cloth,σουδαρίῳ
 usury,LUK,19,23,22,usury,interest,τόκῳ
 would,LUK,19,27,6,would,desired,θελήσαντας
@@ -2581,8 +2561,7 @@ superscription,LUK,20,24,8,superscription,inscription,ἐπιγραφήν
 room,LUK,20,46,28,rooms,places,πρωτοκλισίας
 penury,LUK,21,4,19,penury,poverty,ὑστερήματος
 commune,LUK,22,4,7,communed,spoke,συνελάλησεν
-will,LUK,22,9,7,wilt,do,θέλεις
-will,LUK,22,9,8,thou,you want,θέλεις
+will,LUK,22,9,7,wilt,desire,θέλεις
 meat,LUK,22,27,9,meat,table,ἀνακείμενος
 meat,LUK,22,27,20,meat,table,ἀνακείμενος
 scrip,LUK,22,35,13,scrip,bag,πήρας
@@ -2611,8 +2590,7 @@ meat,JHN,4,8,12,meat,food,τροφάς
 meat,JHN,4,32,8,meat,food,βρῶσιν
 meat,JHN,4,34,6,meat,food,βρῶμα
 halt,JHN,5,3,12,halt,lame,χωλῶν
-will,JHN,5,6,23,Wilt,Do,θέλεις
-will,JHN,5,6,24,thou,you want,θέλεις
+will,JHN,5,6,23,Wilt,Desire,θέλεις
 will,JHN,5,6,25,be,to be,γενέσθαι
 wist,JHN,5,13,6,wist,knew,ἤδει
 would,JHN,6,11,35,would,wanted,ἤθελον
@@ -2621,26 +2599,24 @@ meat,JHN,6,27,5,meat,food,βρῶσιν
 meat,JHN,6,27,11,meat,food,βρῶσιν
 save,JHN,6,46,9,save,except,εἰ
 meat,JHN,6,55,5,meat,food,βρῶσις
-will,JHN,6,67,7,Will,Do,θέλετε
-will,JHN,6,67,10,go,want to go,ὑπάγειν
+will,JHN,6,67,7,Will,Desire,θέλετε
+will,JHN,6,67,10,go,to go,ὑπάγειν
 will,JHN,7,17,4,will,desires to,θέλῃ
 would,JHN,7,44,5,would,wanted,ἤθελον
 would,JHN,7,44,6,have,to,ἤθελον
 would,JHN,7,44,7,taken,take,πιάσαι
 will,JHN,8,44,15,will,want to,θέλετε
-would,JHN,9,27,15,would,do,θέλετε
-would,JHN,9,27,16,ye,you want,θέλετε
+would,JHN,9,27,15,would,desire,θέλετε
 would,JHN,9,27,17,hear,to hear,ἀκούειν
-will,JHN,9,27,20,will,do,θέλετε
-will,JHN,9,27,23,be,want to be,γενέσθαι
+will,JHN,9,27,20,will,desire,θέλετε
+will,JHN,9,27,23,be,to be,γενέσθαι
 napkin,JHN,11,44,22,napkin,cloth,σουδαρίῳ
 would,JHN,12,21,19,would,want to,θέλομεν
 corn,JHN,12,24,9,corn,grain,κόκκος
 save,JHN,13,10,11,save,except,ἤ
 husbandman,JHN,15,1,11,husbandman,vinedresser,γεωργός
 will,JHN,17,24,3,will,desire,θέλω
-will,JHN,18,39,16,will,do,βούλεσθε
-will,JHN,18,39,17,ye,you want,βούλεσθε
+will,JHN,18,39,16,will,desire,βούλεσθε
 raiment,JHN,19,24,31,raiment,garments,ἱμάτια
 vesture,JHN,19,24,37,vesture,clothing,ἱματισμόν
 sepulchre,JHN,19,41,19,sepulchre,tomb,μνημεῖον
@@ -2729,7 +2705,8 @@ would,ACT,24,6,16,judged,judge,κρίνειν
 allow,ACT,24,15,10,allow,accept,προσδέχονται
 commune,ACT,24,26,26,communed,spoke,ὡμίλει
 room,ACT,24,27,10,room,place,διάδοχον
-would,ACT,25,22,7,would,would like to,ἐβουλόμην
+would,ACT,25,22,7,would,want,ἐβουλόμην
+would,ACT,25,22,9,hear,to hear,ἀκοῦσαι
 strait,ACT,26,5,15,straitest,strictest,ἀκριβεστάτην
 coast,ACT,26,20,15,coasts,regions,χώραν
 meet,ACT,26,20,34,meet,fitting,ἄξια
@@ -2758,8 +2735,7 @@ would,ROM,7,21,9,would,desire to,θέλοντι
 wot,ROM,11,2,11,Wot,Know,οἴδατε
 would,ROM,11,25,3,would,desire,θέλω
 dissemble,ROM,12,9,5,dissimulation,hypocrisy,ἀνυπόκριτος
-will,ROM,13,3,14,Wilt,Do,θέλεις
-will,ROM,13,3,15,thou,you want,θέλεις
+will,ROM,13,3,14,Wilt,Desire,θέλεις
 will,ROM,13,3,18,be,to be,φοβεῖσθαι
 meat,ROM,14,15,9,meat,food,βρῶμα
 charity,ROM,14,15,14,charitably,lovingly,ἀγάπην
@@ -2773,8 +2749,7 @@ save,1CO,2,2,11,save,except,εἰ
 nought,1CO,2,6,27,nought,nothing,καταργουμένων
 save,1CO,2,11,10,save,except,εἰ
 suffer,1CO,4,12,15,suffer,endure,ἀνεχόμεθα
-will,1CO,4,21,2,will,do,θέλετε
-will,1CO,4,21,3,ye,you want,θέλετε
+will,1CO,4,21,2,will,desire,θέλετε
 suffer,1CO,6,7,30,suffer,allow,ἀποστερεῖσθε
 meat,1CO,6,13,1,Meats,foods,βρώματα
 meat,1CO,6,13,9,meats,foods,βρώμασιν
@@ -2832,8 +2807,7 @@ privily,GAL,2,4,13,privily,secretly,παρεισῆλθον
 would,GAL,2,10,3,would,desired,ἵνα
 dissemble,GAL,2,13,5,dissembled,pretended,συνυπεκρίθησαν
 dissemble,GAL,2,13,18,dissimulation,hypocrisy,ὑποκρίσει
-would,GAL,3,2,3,would,do,θέλω
-would,GAL,3,2,4,I,I want,μαθεῖν
+would,GAL,3,2,3,would,desire,θέλω
 would,GAL,3,2,5,learn,to learn,μαθεῖν
 disannul,GAL,3,15,23,disannulleth,annuls,ἀθετεῖ
 disannul,GAL,3,17,27,disannul,annul,ἀκυροῖ
@@ -2948,8 +2922,7 @@ suffer,HEB,13,22,6,suffer,bear,ἀνέχεσθε
 want,JAS,1,4,15,wanting,lacking,λειπόμενοι
 naughty,JAS,1,21,9,naughtiness,wickedness,κακίας
 raiment,JAS,2,2,27,raiment,clothing,ἐσθῆτι
-will,JAS,2,20,2,wilt,do,θέλεις
-will,JAS,2,20,3,thou,you want,θέλεις
+will,JAS,2,20,2,wilt,desire,θέλεις
 will,JAS,2,20,4,know,to know,γνῶναι
 similitude,JAS,3,9,18,similitude,likeness,ὁμοίωσιν
 endued,JAS,3,13,7,endued,endowed,ἐπιστήμων

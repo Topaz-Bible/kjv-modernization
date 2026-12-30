@@ -1,6 +1,6 @@
 # Every replaced word
 
-3029 places, from KJV package 1.4-primary.20261110.588.28. The King James words, with the replaced one in bold.
+3002 places, from KJV package 1.4-primary.20261110.588.29. The King James words, with the replaced one in bold.
 
 ## Meat (331)
 
@@ -512,20 +512,18 @@
 | Revelation 9:20 | … and idols of gold, and silver, and **brass**, and stone, and of wood: which … | bronze |
 | Revelation 18:12 | … vessels of most precious wood, and of **brass**, and iron, and marble, | bronze |
 
-## Would (143)
+## Would (137)
 
 | Place | King James | Shown as |
 |---|---|---|
 | Genesis 30:34 | And Laban said, Behold, I **would** it might be according to thy … | wish |
 | Numbers 22:29 | … ass, Because thou hast mocked me: I **would** there were a sword in mine … | wish |
-| Joshua 15:18 | … ass; and Caleb said unto her, What **wouldest** thou? | do |
-| Joshua 15:18 | … and Caleb said unto her, What wouldest **thou**? | you want |
+| Joshua 15:18 | … ass; and Caleb said unto her, What **wouldest** thou? | desire |
 | Joshua 17:12 | … inhabitants of those cities; but the Canaanites **would** dwell in that land. | resolved to |
 | Judges 1:27 | … Megiddo and her towns: but the Canaanites **would** dwell in that land. | resolved to |
 | Judges 1:35 | But the Amorites **would** dwell in mount Heres in Aijalon, … | resolved to |
 | 1 Samuel 2:25 | … voice of their father, because the LORD **would** slay them. | desired to |
-| 1 Kings 1:16 | … the king. And the king said, What **wouldest** thou? | do |
-| 1 Kings 1:16 | … king. And the king said, What wouldest **thou**? | you want |
+| 1 Kings 1:16 | … the king. And the king said, What **wouldest** thou? | desire |
 | 1 Kings 13:33 | … people priests of the high places: whosoever **would**, he consecrated him, and he became … | desired |
 | Nehemiah 9:24 | … they might do with them as they **would**. | desired |
 | Psalm 81:11 | … not hearken to my voice; and Israel **would** none of me. | wanted |
@@ -562,8 +560,7 @@
 | Matthew 14:5 | And when he **would** have put him to death, he … | wanted |
 | Matthew 14:5 | And when he would **have** put him to death, he feared … | to |
 | Matthew 18:23 | … heaven likened unto a certain king, which **would** take account of his servants. | wanted to |
-| Matthew 23:37 | … which are sent unto thee, how often **would** I have gathered thy children together, … | did |
-| Matthew 23:37 | … are sent unto thee, how often would **I** have gathered thy children together, even … | I want |
+| Matthew 23:37 | … which are sent unto thee, how often **would** I have gathered thy children together, … | desired |
 | Matthew 23:37 | … sent unto thee, how often would I **have** gathered thy children together, even as … | to |
 | Matthew 23:37 | … unto thee, how often would I have **gathered** thy children together, even as a … | gather |
 | Matthew 27:15 | … unto the people a prisoner, whom they **would**. | wanted |
@@ -576,11 +573,9 @@
 | Mark 6:48 | … walking upon the sea, and would have **passed** by them. | pass |
 | Mark 9:30 | … thence, and passed through Galilee; and he **would** not that any man should know … | desired |
 | Mark 10:35 | … Zebedee, come unto him, saying, Master, we **would** that thou shouldest do for us … | desire |
-| Mark 10:36 | And he said unto them, What **would** ye that I should do for … | do |
-| Mark 10:36 | And he said unto them, What would **ye** that I should do for you? | you want |
+| Mark 10:36 | And he said unto them, What **would** ye that I should do for … | desire |
 | Luke 6:31 | And as ye **would** that men should do to you, … | desire |
-| Luke 13:34 | … that are sent unto thee; how often **would** I have gathered thy children together, … | did |
-| Luke 13:34 | … are sent unto thee; how often would **I** have gathered thy children together, as … | I want |
+| Luke 13:34 | … that are sent unto thee; how often **would** I have gathered thy children together, … | desired |
 | Luke 13:34 | … sent unto thee; how often would I **have** gathered thy children together, as a … | to |
 | Luke 13:34 | … unto thee; how often would I have **gathered** thy children together, as a hen … | gather |
 | Luke 16:26 | … great gulf fixed: so that they which **would** pass from hence to you cannot; … | want to |
@@ -590,8 +585,7 @@
 | John 7:44 | And some of them **would** have taken him; but no man … | wanted |
 | John 7:44 | And some of them would **have** taken him; but no man laid … | to |
 | John 7:44 | And some of them would have **taken** him; but no man laid hands … | take |
-| John 9:27 | … already, and ye did not hear: wherefore **would** ye hear it again? will ye … | do |
-| John 9:27 | … and ye did not hear: wherefore would **ye** hear it again? will ye also … | you want |
+| John 9:27 | … already, and ye did not hear: wherefore **would** ye hear it again? will ye … | desire |
 | John 9:27 | … ye did not hear: wherefore would ye **hear** it again? will ye also be … | to hear |
 | John 12:21 | … Galilee, and desired him, saying, Sir, we **would** see Jesus. | want to |
 | John 21:18 | … thou girdedst thyself, and walkedst whither thou **wouldest**: but when thou shalt be old, … | desired |
@@ -618,7 +612,8 @@
 | Acts 24:6 | … profane the temple: whom we took, and **would** have judged according to our law. | wanted |
 | Acts 24:6 | … the temple: whom we took, and would **have** judged according to our law. | to |
 | Acts 24:6 | … temple: whom we took, and would have **judged** according to our law. | judge |
-| Acts 25:22 | Then Agrippa said unto Festus, I **would** also hear the man myself. To … | would like to |
+| Acts 25:22 | Then Agrippa said unto Festus, I **would** also hear the man myself. To … | want |
+| Acts 25:22 | … Agrippa said unto Festus, I would also **hear** the man myself. To morrow, said … | to hear |
 | Acts 28:18 | Who, when they had examined me, **would** have let me go, because there … | wanted |
 | Acts 28:18 | Who, when they had examined me, would **have** let me go, because there was … | to |
 | Romans 7:15 | … do I allow not: for what I **would**, that do I not; but what … | desire |
@@ -637,8 +632,7 @@
 | 2 Corinthians 12:20 | … be found unto you such as ye **would** not: lest there be debates, envyings, … | desire |
 | Galatians 1:7 | … there be some that trouble you, and **would** pervert the gospel of Christ. | want to |
 | Galatians 2:10 | Only they **would** that we should remember the poor; … | desired |
-| Galatians 3:2 | This only **would** I learn of you, Received ye … | do |
-| Galatians 3:2 | This only would **I** learn of you, Received ye the … | I want |
+| Galatians 3:2 | This only **would** I learn of you, Received ye … | desire |
 | Galatians 3:2 | This only would I **learn** of you, Received ye the Spirit … | to learn |
 | Galatians 4:17 | … affect you, but not well; yea, they **would** exclude you, that ye might affect … | want to |
 | Galatians 5:12 | I **would** they were even cut off which … | wish |
@@ -1114,104 +1108,6 @@
 | Revelation 2:20 | … a few things against thee, because thou **sufferest** that woman Jezebel, which calleth herself … | allow |
 | Revelation 11:9 | … days and an half, and shall not **suffer** their dead bodies to be put … | allow |
 
-## Will (93)
-
-| Place | King James | Shown as |
-|---|---|---|
-| Judges 1:14 | … ass; and Caleb said unto her, What **wilt** thou? | do |
-| Judges 1:14 | … and Caleb said unto her, What wilt **thou**? | you want |
-| Esther 5:3 | Then said the king unto her, What **wilt** thou, queen Esther? and what is … | do |
-| Esther 5:3 | … said the king unto her, What wilt **thou**, queen Esther? and what is thy … | you want |
-| Job 9:3 | If he **will** contend with him, he cannot answer … | wants to |
-| 1 Maccabees 10:33 | … any part of my kingdom, and I **will** that all my officers remit the … | desire |
-| 1 Maccabees 10:34 | Furthermore I **will** that all the feasts, and sabbaths, … | desire |
-| 1 Maccabees 10:37 | … kingdom, which are of trust: and I **will** that their overseers and governors be … | desire |
-| Matthew 5:40 | And if any man **will** sue thee at the law, and … | wants to |
-| Matthew 9:13 | … ye and learn what that meaneth, I **will** have mercy, and not sacrifice: for … | desire to |
-| Matthew 11:27 | … Son, and he to whomsoever the Son **will** reveal him. | desires to |
-| Matthew 12:7 | … ye had known what this meaneth, I **will** have mercy, and not sacrifice, ye … | desire to |
-| Matthew 13:28 | … done this. The servants said unto him, **Wilt** thou then that we go and … | Do |
-| Matthew 13:28 | … this. The servants said unto him, Wilt **thou** then that we go and gather … | you want |
-| Matthew 16:24 | … Jesus unto his disciples, If any man **will** come after me, let him deny … | wants to |
-| Matthew 16:25 | For whosoever **will** save his life shall lose it: … | wants to |
-| Matthew 19:17 | … one, that is, God: but if thou **wilt** enter into life, keep the commandments. | want to |
-| Matthew 19:21 | Jesus said unto him, If thou **wilt** be perfect, go and sell that … | want to |
-| Matthew 20:14 | … thine is, and go thy way: I **will** give unto this last, even as … | want to |
-| Matthew 20:21 | And he said unto her, What **wilt** thou? She saith unto him, Grant … | do |
-| Matthew 20:21 | And he said unto her, What wilt **thou**? She saith unto him, Grant that … | you want |
-| Matthew 20:26 | … not be so among you: but whosoever **will** be great among you, let him … | wants to |
-| Matthew 20:27 | And whosoever **will** be chief among you, let him … | wants to |
-| Matthew 20:32 | … still, and called them, and said, What **will** ye that I shall do unto … | do |
-| Matthew 20:32 | … and called them, and said, What will **ye** that I shall do unto you? | you want |
-| Matthew 26:17 | … came to Jesus, saying unto him, Where **wilt** thou that we prepare for thee … | do |
-| Matthew 26:17 | … to Jesus, saying unto him, Where wilt **thou** that we prepare for thee to … | you want |
-| Matthew 27:17 | … gathered together, Pilate said unto them, Whom **will** ye that I release unto you? … | do |
-| Matthew 27:17 | … together, Pilate said unto them, Whom will **ye** that I release unto you? Barabbas, … | you want |
-| Matthew 27:21 | … said unto them, Whether of the twain **will** ye that I release unto you? … | do |
-| Matthew 27:21 | … unto them, Whether of the twain will **ye** that I release unto you? They … | you want |
-| Matthew 27:43 | … let him deliver him now, if he **will** have him: for he said, I … | wants to |
-| Mark 6:25 | … unto the king, and asked, saying, I **will** that thou give me by and … | desire |
-| Mark 8:34 | … disciples also, he said unto them, Whosoever **will** come after me, let him deny … | wants to |
-| Mark 8:35 | For whosoever **will** save his life shall lose it; … | wants to |
-| Mark 10:43 | … it not be among you: but whosoever **will** be great among you, shall be … | wants to |
-| Mark 10:44 | And whosoever of you **will** be the chiefest, shall be servant … | wants to |
-| Mark 10:51 | … Jesus answered and said unto him, What **wilt** thou that I should do unto … | do |
-| Mark 10:51 | … answered and said unto him, What wilt **thou** that I should do unto thee? … | you want |
-| Mark 14:12 | … passover, his disciples said unto him, Where **wilt** thou that we go and prepare … | do |
-| Mark 14:12 | … his disciples said unto him, Where wilt **thou** that we go and prepare that … | you want |
-| Mark 15:9 | But Pilate answered them, saying, **Will** ye that I release unto you … | Do |
-| Mark 15:9 | But Pilate answered them, saying, Will **ye** that I release unto you the … | you want |
-| Mark 15:12 | … answered and said again unto them, What **will** ye then that I shall do … | do |
-| Mark 15:12 | … and said again unto them, What will **ye** then that I shall do unto … | you want |
-| Luke 9:23 | … said to them all, If any man **will** come after me, let him deny … | wants to |
-| Luke 9:24 | For whosoever **will** save his life shall lose it: … | wants to |
-| Luke 9:54 | … and John saw this, they said, Lord, **wilt** thou that we command fire to … | do |
-| Luke 9:54 | … John saw this, they said, Lord, wilt **thou** that we command fire to come … | you want |
-| Luke 10:22 | … Son, and he to whom the Son **will** reveal him. | desires to |
-| Luke 13:31 | … thee out, and depart hence: for Herod **will** kill thee. | wants to |
-| Luke 18:41 | Saying, What **wilt** thou that I shall do unto … | do |
-| Luke 18:41 | Saying, What wilt **thou** that I shall do unto thee? … | you want |
-| Luke 22:9 | And they said unto him, Where **wilt** thou that we prepare? | do |
-| Luke 22:9 | And they said unto him, Where wilt **thou** that we prepare? | you want |
-| John 5:6 | … in that case, he saith unto him, **Wilt** thou be made whole? | Do |
-| John 5:6 | … that case, he saith unto him, Wilt **thou** be made whole? | you want |
-| John 5:6 | … case, he saith unto him, Wilt thou **be** made whole? | to be |
-| John 6:67 | Then said Jesus unto the twelve, **Will** ye also go away? | Do |
-| John 6:67 | … Jesus unto the twelve, Will ye also **go** away? | want to go |
-| John 7:17 | If any man **will** do his will, he shall know … | desires to |
-| John 8:44 | … and the lusts of your father ye **will** do. He was a murderer from … | want to |
-| John 9:27 | … hear: wherefore would ye hear it again? **will** ye also be his disciples? | do |
-| John 9:27 | … ye hear it again? will ye also **be** his disciples? | want to be |
-| John 17:24 | Father, I **will** that they also, whom thou hast … | desire |
-| John 18:39 | … release unto you one at the passover: **will** ye therefore that I release unto … | do |
-| John 18:39 | … unto you one at the passover: will **ye** therefore that I release unto you … | you want |
-| John 21:22 | Jesus saith unto him, If I **will** that he tarry till I come, … | desire |
-| John 21:23 | … He shall not die; but, If I **will** that he tarry till I come, … | desire |
-| Romans 13:3 | … to good works, but to the evil. **Wilt** thou then not be afraid of … | Do |
-| Romans 13:3 | … good works, but to the evil. Wilt **thou** then not be afraid of the … | you want |
-| Romans 13:3 | … to the evil. Wilt thou then not **be** afraid of the power? do that … | to be |
-| 1 Corinthians 4:21 | What **will** ye? shall I come unto you … | do |
-| 1 Corinthians 4:21 | What will **ye**? shall I come unto you with … | you want |
-| 1 Corinthians 14:35 | And if they **will** learn any thing, let them ask … | want to |
-| 1 Corinthians 16:7 | For I **will** not see you now by the … | desire |
-| 1 Corinthians 16:7 | For I will not **see** you now by the way; but … | to see |
-| 1 Timothy 2:4 | Who **will** have all men to be saved, … | desires to |
-| 1 Timothy 2:8 | I **will** therefore that men pray every where, … | desire |
-| 1 Timothy 5:11 | … begun to wax wanton against Christ, they **will** marry; | desire to |
-| 1 Timothy 5:14 | I **will** therefore that the younger women marry, … | desire |
-| 1 Timothy 6:9 | But they that **will** be rich fall into temptation and … | want to |
-| 2 Timothy 3:12 | Yea, and all that **will** live godly in Christ Jesus shall … | desire to |
-| Titus 3:8 | … a faithful saying, and these things I **will** that thou affirm constantly, that they … | desire |
-| James 2:20 | But **wilt** thou know, O vain man, that … | do |
-| James 2:20 | But wilt **thou** know, O vain man, that faith … | you want |
-| James 2:20 | But wilt thou **know**, O vain man, that faith without … | to know |
-| James 4:4 | … world is enmity with God? whosoever therefore **will** be a friend of the world … | wants to |
-| 1 Peter 3:10 | For he that **will** love life, and see good days, … | desires to |
-| Jude 1:5 | I **will** therefore put you in remembrance, though … | want |
-| Jude 1:5 | I will therefore **put** you in remembrance, though ye once … | to put |
-| Revelation 11:5 | And if any man **will** hurt them, fire proceedeth out of … | wants to |
-| Revelation 11:5 | … devoureth their enemies: and if any man **will** hurt them, he must in this … | wants to |
-
 ## Sepulchre (75)
 
 | Place | King James | Shown as |
@@ -1292,6 +1188,84 @@
 | Acts 13:29 | … the tree, and laid him in a **sepulchre**. | tomb |
 | Romans 3:13 | Their throat is an open **sepulchre**; with their tongues they have used … | tomb |
 
+## Will (73)
+
+| Place | King James | Shown as |
+|---|---|---|
+| Judges 1:14 | … ass; and Caleb said unto her, What **wilt** thou? | desire |
+| Esther 5:3 | Then said the king unto her, What **wilt** thou, queen Esther? and what is … | desire |
+| Job 9:3 | If he **will** contend with him, he cannot answer … | wants to |
+| 1 Maccabees 10:33 | … any part of my kingdom, and I **will** that all my officers remit the … | desire |
+| 1 Maccabees 10:34 | Furthermore I **will** that all the feasts, and sabbaths, … | desire |
+| 1 Maccabees 10:37 | … kingdom, which are of trust: and I **will** that their overseers and governors be … | desire |
+| Matthew 5:40 | And if any man **will** sue thee at the law, and … | wants to |
+| Matthew 9:13 | … ye and learn what that meaneth, I **will** have mercy, and not sacrifice: for … | desire to |
+| Matthew 11:27 | … Son, and he to whomsoever the Son **will** reveal him. | desires to |
+| Matthew 12:7 | … ye had known what this meaneth, I **will** have mercy, and not sacrifice, ye … | desire to |
+| Matthew 13:28 | … done this. The servants said unto him, **Wilt** thou then that we go and … | Desire |
+| Matthew 16:24 | … Jesus unto his disciples, If any man **will** come after me, let him deny … | wants to |
+| Matthew 16:25 | For whosoever **will** save his life shall lose it: … | wants to |
+| Matthew 19:17 | … one, that is, God: but if thou **wilt** enter into life, keep the commandments. | want to |
+| Matthew 19:21 | Jesus said unto him, If thou **wilt** be perfect, go and sell that … | want to |
+| Matthew 20:14 | … thine is, and go thy way: I **will** give unto this last, even as … | want to |
+| Matthew 20:21 | And he said unto her, What **wilt** thou? She saith unto him, Grant … | desire |
+| Matthew 20:26 | … not be so among you: but whosoever **will** be great among you, let him … | wants to |
+| Matthew 20:27 | And whosoever **will** be chief among you, let him … | wants to |
+| Matthew 20:32 | … still, and called them, and said, What **will** ye that I shall do unto … | desire |
+| Matthew 26:17 | … came to Jesus, saying unto him, Where **wilt** thou that we prepare for thee … | desire |
+| Matthew 27:17 | … gathered together, Pilate said unto them, Whom **will** ye that I release unto you? … | desire |
+| Matthew 27:21 | … said unto them, Whether of the twain **will** ye that I release unto you? … | desire |
+| Matthew 27:43 | … let him deliver him now, if he **will** have him: for he said, I … | wants to |
+| Mark 6:25 | … unto the king, and asked, saying, I **will** that thou give me by and … | desire |
+| Mark 8:34 | … disciples also, he said unto them, Whosoever **will** come after me, let him deny … | wants to |
+| Mark 8:35 | For whosoever **will** save his life shall lose it; … | wants to |
+| Mark 10:43 | … it not be among you: but whosoever **will** be great among you, shall be … | wants to |
+| Mark 10:44 | And whosoever of you **will** be the chiefest, shall be servant … | wants to |
+| Mark 10:51 | … Jesus answered and said unto him, What **wilt** thou that I should do unto … | desire |
+| Mark 14:12 | … passover, his disciples said unto him, Where **wilt** thou that we go and prepare … | desire |
+| Mark 15:9 | But Pilate answered them, saying, **Will** ye that I release unto you … | Desire |
+| Mark 15:12 | … answered and said again unto them, What **will** ye then that I shall do … | desire |
+| Luke 9:23 | … said to them all, If any man **will** come after me, let him deny … | wants to |
+| Luke 9:24 | For whosoever **will** save his life shall lose it: … | wants to |
+| Luke 9:54 | … and John saw this, they said, Lord, **wilt** thou that we command fire to … | desire |
+| Luke 10:22 | … Son, and he to whom the Son **will** reveal him. | desires to |
+| Luke 13:31 | … thee out, and depart hence: for Herod **will** kill thee. | wants to |
+| Luke 18:41 | Saying, What **wilt** thou that I shall do unto … | desire |
+| Luke 22:9 | And they said unto him, Where **wilt** thou that we prepare? | desire |
+| John 5:6 | … in that case, he saith unto him, **Wilt** thou be made whole? | Desire |
+| John 5:6 | … case, he saith unto him, Wilt thou **be** made whole? | to be |
+| John 6:67 | Then said Jesus unto the twelve, **Will** ye also go away? | Desire |
+| John 6:67 | … Jesus unto the twelve, Will ye also **go** away? | to go |
+| John 7:17 | If any man **will** do his will, he shall know … | desires to |
+| John 8:44 | … and the lusts of your father ye **will** do. He was a murderer from … | want to |
+| John 9:27 | … hear: wherefore would ye hear it again? **will** ye also be his disciples? | desire |
+| John 9:27 | … ye hear it again? will ye also **be** his disciples? | to be |
+| John 17:24 | Father, I **will** that they also, whom thou hast … | desire |
+| John 18:39 | … release unto you one at the passover: **will** ye therefore that I release unto … | desire |
+| John 21:22 | Jesus saith unto him, If I **will** that he tarry till I come, … | desire |
+| John 21:23 | … He shall not die; but, If I **will** that he tarry till I come, … | desire |
+| Romans 13:3 | … to good works, but to the evil. **Wilt** thou then not be afraid of … | Desire |
+| Romans 13:3 | … to the evil. Wilt thou then not **be** afraid of the power? do that … | to be |
+| 1 Corinthians 4:21 | What **will** ye? shall I come unto you … | desire |
+| 1 Corinthians 14:35 | And if they **will** learn any thing, let them ask … | want to |
+| 1 Corinthians 16:7 | For I **will** not see you now by the … | desire |
+| 1 Corinthians 16:7 | For I will not **see** you now by the way; but … | to see |
+| 1 Timothy 2:4 | Who **will** have all men to be saved, … | desires to |
+| 1 Timothy 2:8 | I **will** therefore that men pray every where, … | desire |
+| 1 Timothy 5:11 | … begun to wax wanton against Christ, they **will** marry; | desire to |
+| 1 Timothy 5:14 | I **will** therefore that the younger women marry, … | desire |
+| 1 Timothy 6:9 | But they that **will** be rich fall into temptation and … | want to |
+| 2 Timothy 3:12 | Yea, and all that **will** live godly in Christ Jesus shall … | desire to |
+| Titus 3:8 | … a faithful saying, and these things I **will** that thou affirm constantly, that they … | desire |
+| James 2:20 | But **wilt** thou know, O vain man, that … | desire |
+| James 2:20 | But wilt thou **know**, O vain man, that faith without … | to know |
+| James 4:4 | … world is enmity with God? whosoever therefore **will** be a friend of the world … | wants to |
+| 1 Peter 3:10 | For he that **will** love life, and see good days, … | desires to |
+| Jude 1:5 | I **will** therefore put you in remembrance, though … | want |
+| Jude 1:5 | I will therefore **put** you in remembrance, though ye once … | to put |
+| Revelation 11:5 | And if any man **will** hurt them, fire proceedeth out of … | wants to |
+| Revelation 11:5 | … devoureth their enemies: and if any man **will** hurt them, he must in this … | wants to |
+
 ## Save (67)
 
 | Place | King James | Shown as |
@@ -1364,7 +1338,7 @@
 | Revelation 2:17 | … new name written, which no man knoweth **saving** he that receiveth it. | except |
 | Revelation 13:17 | … that no man might buy or sell, **save** he that had the mark, or … | except |
 
-## Want (67)
+## Want (66)
 
 | Place | King James | Shown as |
 |---|---|---|
@@ -1413,8 +1387,7 @@
 | Sirach 3:25 | Without eyes thou shalt **want** light: profess not the knowledge therefore … | lack |
 | Sirach 10:27 | … things, than he that boasteth himself, and **wanteth** bread. | lacks |
 | Sirach 11:12 | … is slow, and hath need of help, **wanting** ability, and full of poverty; yet … | lacking |
-| Sirach 13:6 | … will speak thee fair, and say, What **wantest** thou? | do |
-| Sirach 13:6 | … speak thee fair, and say, What wantest **thou**? | you need |
+| Sirach 13:6 | … will speak thee fair, and say, What **wantest** thou? | need |
 | Sirach 16:23 | He that **wanteth** understanding will think upon vain things: … | lacks |
 | Sirach 19:23 | … an abomination; and there is a fool **wanting** in wisdom. | lacking |
 | Sirach 19:28 | And if for **want** of power he be hindered from … | lack |
