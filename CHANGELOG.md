@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **“Want” no longer means “lack”** in the optional layer: all 66 places changed (“I shall not lack”, Psalm 23:1). That frees
+  the word, so 95 of the 157 *will/would* places below now say *want* in place of *desire*: “Do you want to be made whole?”
+  (John 5:6). The layer now replaces 3,029 words. KJV package 588.28.
 - **“Will” and “would” meaning “want”** in the optional layer ([false-friends/](false-friends/)): 157 places, found from
   the Greek and Hebrew underneath. They become *desire*, or *wish* for something that isn't so (7 places). “If any man
   will come after me” → “desires to come after me”; “would have passed by them” → “desired to pass by them”. 84 more were

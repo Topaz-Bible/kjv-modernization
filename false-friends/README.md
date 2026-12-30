@@ -30,8 +30,8 @@ choice is listed.
 2. **One word for one word.** Nothing is added or dropped around it, so every change can be traced. That
    rules out some natural phrasings: "let the children come" would need the KJV's "to" taken away, so
    "suffer" becomes "allow". The one exception is *will* and *would* meaning "want": today's verbs need a
-   "to", so *would pass* is *desired to pass*, and in *would have passed* the KJV's three words become
-   *desired*, *to*, *pass*.
+   "to", so *would pass* is *wanted to pass*, and in *would have passed* the KJV's three words become
+   *wanted*, *to*, *pass*. Questions take today's order: *what will ye* is *what do | you want*.
 3. **The place decides.** Every place was read in its verse, with the Hebrew or Greek word where it is linked.
 4. **Where today's meaning already fits, the word stays.**
 
@@ -42,14 +42,15 @@ choice is listed.
 |---|---:|---|
 | meat | 331 | food (161), grain (133), foods (16), table (15), eat (5), provision (1) |
 | brass | 169 | bronze (166), copper (3) |
-| would | 135 | desired (41), desire (22), to (22), desire to (11), wish (7), desired to (6), resolved to (3), take (2), gather (2), know (2), reign (1), see (1), devour (1), slay (1), to be (1), desires to (1), kill (1), pass (1), to hear (1), eat (1), do (1), enter (1), make (1), judge (1), to learn (1), retain (1), inherit (1) |
+| would | 143 | wanted (26), to (23), desire (16), desired (12), want to (9), wish (7), do (6), wanted to (5), you want (4), resolved to (3), i want (3), desired to (2), take (2), did (2), gather (2), know (2), reign (1), see (1), devour (1), slay (1), to be (1), wants to (1), kill (1), pass (1), to hear (1), eat (1), enter (1), make (1), judge (1), would like to (1), desire to (1), to learn (1), want (1), retain (1), inherit (1) |
 | suburbs | 117 | pastures (112), outskirts (5) |
 | coast | 111 | borders (37), border (36), territory (14), regions (12), territories (3), region (3), ends (3), bank (1), boundary (1), banks (1) |
 | corn | 107 | grain (106), grainfloor (1) |
 | suffer | 99 | allow (46), allowed (26), permit (6), endure (6), tolerate (4), allows (4), permitted (4), endured (1), allowing (1), bear (1) |
+| will | 93 | do (22), you want (20), wants to (17), desire (11), want to (6), desires to (5), desire to (4), to be (2), want to go (1), want to be (1), to see (1), to know (1), want (1), to put (1) |
 | sepulchre | 75 | tomb (59), tombs (16) |
-| will | 73 | desire (34), desires to (22), desire to (10), to be (3), to go (1), to see (1), to know (1), to put (1) |
 | save | 67 | except (66), less (1) |
+| want | 67 | lack (25), lacks (10), lacking (8), need (7), poverty (6), lacked (3), needs (2), missing (2), lost (1), do (1), you need (1), in need (1) |
 | raiment | 60 | clothing (51), garments (9) |
 | duke | 59 | chief (43), chiefs (15), commander (1) |
 | candlestick | 58 | lampstand (46), lampstands (12) |
@@ -150,7 +151,7 @@ choice is listed.
 | tale | 4 | number (3), count (1) |
 | nephew | 4 | grandson (2), grandsons (1), grandchildren (1) |
 | eschew | 4 | shuns (2), shunned (1), shun (1) |
-| penury | 4 | poverty (2), want (2) |
+| penury | 4 | poverty (2), scarcity (2) |
 | bewray | 4 | reveals (2), betray (1), betrays (1) |
 | latchet | 4 | strap (4) |
 | cockatrice | 4 | viper’s (2), viper (1), vipers (1) |
@@ -186,7 +187,7 @@ choice is listed.
 | quaternions | 1 | squads (1) |
 | sleight | 1 | trickery (1) |
 | admiration | 1 | amazement (1) |
-| **All** | **2934** | |
+| **All** | **3029** | |
 <!-- /counts -->
 
 ### Notes on the choices
@@ -209,11 +210,16 @@ choice is listed.
   or to an "if", so the sentence still makes sense and says something else. "Herod will kill thee" (Luke 13:31) is
   *Herod wants to*; "he would have passed by them" (Mark 6:48) is *he meant to*. The Greek shows which is which:
   every New Testament *will* and *would* standing on θέλω, βούλομαι or ὄφελον was read, and 123 of them changed.
-  - *Desire* is the usual choice, because the KJV already uses it for θέλω (Mark 9:35, Luke 20:46). *Want* would make
-    a new false friend: in the KJV it means *lack*.
+  - *Want* is the usual choice (95 places). The NKJV, NIV, BSB and World English Bible use it in most of them too.
+  - *Desire* stays (51) where most of those have it, as with God's own will ("who desires to have all men to be
+    saved", 1 Timothy 2:4), and where *want* won't fit the KJV's grammar: "I desire that men pray" (1 Timothy 2:8), "the
+    evil which I desire not" (Romans 7:19).
   - *Wish* is kept for longing after something that isn't so: "I wish you were cold or hot" (Revelation 3:15).
   - "Would not" meaning *refused* stays, and so do "I would have you know" and "whom he will". They still work.
   - Joshua 17:12 and Judges 1:27, 35 are *resolved to*: the Hebrew says the Canaanites were set on staying.
+- **Want** meant *lack*. Every one of the 66 changes, Psalm 23 included: "The LORD is my shepherd; I shall not lack."
+  It becomes *lack*, *need* or *poverty*, *missing* people (2 Kings 10:19) and *lost* friends (Proverbs 19:7). That
+  frees *want* for its everyday sense, above.
 - **Coast** meant a border or the land inside it, by the sea or not. It becomes *border*, *territory*, *region* and so
   on by place. Where the land really is beside the sea, it stays.
 - **Discover** becomes *uncover*, or *reveal* for a secret. Paul's ship "discovered" Cyprus, so there it is *sighted*.
